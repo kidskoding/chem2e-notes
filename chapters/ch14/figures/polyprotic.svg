@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="407.52pt" height="115.330909pt" viewBox="0 0 407.52 115.330909" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T08:16:38.737337</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 115.330909 
+L 407.52 115.330909 
+L 407.52 0 
+L 0 0 
+L 0 115.330909 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 10.967377 40.968935 
+L 67.839896 40.968935 
+Q 70.970494 40.968935 70.970494 37.838338 
+L 70.970494 14.880623 
+Q 70.970494 11.750026 67.839896 11.750026 
+L 10.967377 11.750026 
+Q 7.836779 11.750026 7.836779 14.880623 
+L 7.836779 37.838338 
+Q 7.836779 40.968935 10.967377 40.968935 
+z
+" clip-path="url(#p2166085ecc)" style="fill: #ffffff; stroke: #ec4647; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 120.538286 40.968935 
+L 177.410805 40.968935 
+Q 180.541403 40.968935 180.541403 37.838338 
+L 180.541403 14.880623 
+Q 180.541403 11.750026 177.410805 11.750026 
+L 120.538286 11.750026 
+Q 117.407688 11.750026 117.407688 14.880623 
+L 117.407688 37.838338 
+Q 117.407688 40.968935 120.538286 40.968935 
+z
+" clip-path="url(#p2166085ecc)" style="fill: #ffffff; stroke: #f47230; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 230.109195 40.968935 
+L 286.981714 40.968935 
+Q 290.112312 40.968935 290.112312 37.838338 
+L 290.112312 14.880623 
+Q 290.112312 11.750026 286.981714 11.750026 
+L 230.109195 11.750026 
+Q 226.978597 11.750026 226.978597 14.880623 
+L 226.978597 37.838338 
+Q 226.978597 40.968935 230.109195 40.968935 
+z
+" clip-path="url(#p2166085ecc)" style="fill: #ffffff; stroke: #f2a600; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 339.680104 40.968935 
+L 396.552623 40.968935 
+Q 399.683221 40.968935 399.683221 37.838338 
+L 399.683221 14.880623 
+Q 399.683221 11.750026 396.552623 11.750026 
+L 339.680104 11.750026 
+Q 336.549506 11.750026 336.549506 14.880623 
+L 336.549506 37.838338 
+Q 336.549506 40.968935 339.680104 40.968935 
+z
+" clip-path="url(#p2166085ecc)" style="fill: #ffffff; stroke: #008a17; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 73.318442 26.359481 
+Q 94.189091 26.359481 113.382689 26.359481 
+" clip-path="url(#p2166085ecc)" style="fill: none; stroke: #1f2430; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 108.582689 23.959481 
+L 113.382689 26.359481 
+L 108.582689 28.759481 
+z
+" clip-path="url(#p2166085ecc)" style="fill: #1f2430; stroke: #1f2430; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 182.889351 26.359481 
+Q 203.76 26.359481 222.953598 26.359481 
+" clip-path="url(#p2166085ecc)" style="fill: none; stroke: #1f2430; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 218.153598 23.959481 
+L 222.953598 26.359481 
+L 218.153598 28.759481 
+z
+" clip-path="url(#p2166085ecc)" style="fill: #1f2430; stroke: #1f2430; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 292.46026 26.359481 
+Q 313.330909 26.359481 332.524507 26.359481 
+" clip-path="url(#p2166085ecc)" style="fill: none; stroke: #1f2430; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 327.724507 23.959481 
+L 332.524507 26.359481 
+L 327.724507 28.759481 
+z
+" clip-path="url(#p2166085ecc)" style="fill: #1f2430; stroke: #1f2430; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="39.403636" y="30.727293" transform="rotate(-0 39.403636 30.727293)">H<tspan baseline-shift="-0.25em" font-size="72%">3</tspan>PO<tspan baseline-shift="-0.25em" font-size="72%">4</tspan></text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="148.974545" y="30.727293" transform="rotate(-0 148.974545 30.727293)">H<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>PO<tspan baseline-shift="-0.25em" font-size="72%">4</tspan><tspan baseline-shift="0.4em" font-size="72%">−</tspan></text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="258.545455" y="30.727293" transform="rotate(-0 258.545455 30.727293)">HPO<tspan baseline-shift="-0.25em" font-size="72%">4</tspan><tspan baseline-shift="0.4em" font-size="72%">2−</tspan></text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="368.116364" y="30.727293" transform="rotate(-0 368.116364 30.727293)">PO<tspan baseline-shift="-0.25em" font-size="72%">4</tspan><tspan baseline-shift="0.4em" font-size="72%">3−</tspan></text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="94.189091" y="14.61974" transform="rotate(-0 94.189091 14.61974)">− H<tspan baseline-shift="0.4em" font-size="72%">+</tspan></text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.6px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="94.189091" y="55.06853" transform="rotate(-0 94.189091 55.06853)">K<tspan baseline-shift="-0.25em" font-size="72%">a1</tspan> = 7.5 × 10<tspan baseline-shift="0.4em" font-size="72%">−3</tspan></text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="203.76" y="14.61974" transform="rotate(-0 203.76 14.61974)">− H<tspan baseline-shift="0.4em" font-size="72%">+</tspan></text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.6px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="203.76" y="55.06853" transform="rotate(-0 203.76 55.06853)">K<tspan baseline-shift="-0.25em" font-size="72%">a2</tspan> = 6.2 × 10<tspan baseline-shift="0.4em" font-size="72%">−8</tspan></text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="313.330909" y="14.61974" transform="rotate(-0 313.330909 14.61974)">− H<tspan baseline-shift="0.4em" font-size="72%">+</tspan></text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.6px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="313.330909" y="55.06853" transform="rotate(-0 313.330909 55.06853)">K<tspan baseline-shift="-0.25em" font-size="72%">a3</tspan> = 4.2 × 10<tspan baseline-shift="0.4em" font-size="72%">−13</tspan></text>
+   </g>
+   <g id="text_11">
+    <text style="font-style: italic; font-size: 8.8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(69.817125 88.28851)">each K<tspan baseline-shift="-0.25em" font-size="72%">a</tspan> is about 100,000 times smaller than the one before,</text>
+    <text style="font-style: italic; font-size: 8.8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(103.706062 99.665947)">so every H<tspan baseline-shift="0.4em" font-size="72%">+</tspan> is harder to pull off than the last</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2166085ecc">
+   <rect x="2.88" y="2.88" width="401.76" height="109.570909"/>
+  </clipPath>
+ </defs>
+</svg>
