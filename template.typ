@@ -66,11 +66,14 @@
   set page(paper: "us-letter", margin: 1in, numbering: "1")
   set text(font: "New Computer Modern", size: 11pt)
   set par(justify: true)
-  set heading(numbering: "1.1")
+  // Level 4 is for our own finer topics inside an OpenStax subsection, so it stays unnumbered and out of the TOC.
+  set heading(numbering: (..n) => if n.pos().len() < 4 { numbering("1.1", ..n) })
   set table(inset: 6pt, stroke: 0.5pt + luma(170), fill: (_, y) => if y == 0 { accent-soft })
 
   show heading: set block(above: 2em, below: 1em)
   show heading: set text(hyphenate: false)
+  show heading.where(level: 4): set block(above: 1.6em, below: 0.8em)
+  show heading.where(level: 4): set text(size: 11pt, style: "italic")
   show figure: set block(above: 2.5em, below: 2.5em)
   show outline.entry: set block(above: 0.55em)
   show outline.entry.where(level: 1): set block(above: 1.4em)
