@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="380.53855pt" height="205.344pt" viewBox="0 0 380.53855 205.344" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T08:10:03.009149</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 205.344 
+L 380.53855 205.344 
+L 380.53855 0 
+L 0 0 
+L 0 205.344 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 107.16264 177.516 
+L 108.16056 177.516 
+Q 113.15016 177.516 113.15016 172.5264 
+L 113.15016 37.8072 
+Q 113.15016 32.8176 108.16056 32.8176 
+L 107.16264 32.8176 
+Q 102.17304 32.8176 102.17304 37.8072 
+L 102.17304 172.5264 
+Q 102.17304 177.516 107.16264 177.516 
+z
+" clip-path="url(#pc480f12e04)" style="fill: #ffffff; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 186.99624 177.516 
+L 187.99416 177.516 
+Q 192.98376 177.516 192.98376 172.5264 
+L 192.98376 37.8072 
+Q 192.98376 32.8176 187.99416 32.8176 
+L 186.99624 32.8176 
+Q 182.00664 32.8176 182.00664 37.8072 
+L 182.00664 172.5264 
+Q 182.00664 177.516 186.99624 177.516 
+z
+" clip-path="url(#pc480f12e04)" style="fill: #ffffff; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 266.82984 177.516 
+L 267.82776 177.516 
+Q 272.81736 177.516 272.81736 172.5264 
+L 272.81736 37.8072 
+Q 272.81736 32.8176 267.82776 32.8176 
+L 266.82984 32.8176 
+Q 261.84024 32.8176 261.84024 37.8072 
+L 261.84024 172.5264 
+Q 261.84024 177.516 266.82984 177.516 
+z
+" clip-path="url(#pc480f12e04)" style="fill: #ffffff; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 95.1876 41.86125 
+L 279.8028 41.86125 
+" clip-path="url(#pc480f12e04)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #5b6170; stroke-width: 0.7"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 95.1876 98.836245 
+L 279.8028 98.836245 
+" clip-path="url(#pc480f12e04)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #5b6170; stroke-width: 0.7"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 95.1876 132.29775 
+L 279.8028 132.29775 
+" clip-path="url(#pc480f12e04)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #5b6170; stroke-width: 0.7"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 95.1876 168.47235 
+L 279.8028 168.47235 
+" clip-path="url(#pc480f12e04)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #ec4647; stroke-width: 0.7"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 107.6616 189.49104 
+C 110.175789 189.49104 112.587342 188.492142 114.365142 186.714342 
+C 116.142942 184.936542 117.14184 182.524989 117.14184 180.0108 
+C 117.14184 177.496611 116.142942 175.085058 114.365142 173.307258 
+C 112.587342 171.529458 110.175789 170.53056 107.6616 170.53056 
+C 105.147411 170.53056 102.735858 171.529458 100.958058 173.307258 
+C 99.180258 175.085058 98.18136 177.496611 98.18136 180.0108 
+C 98.18136 182.524989 99.180258 184.936542 100.958058 186.714342 
+C 102.735858 188.492142 105.147411 189.49104 107.6616 189.49104 
+z
+" clip-path="url(#pc480f12e04)" style="fill: #f47230; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #f47230" x="107.6616" y="198.7218" transform="rotate(-0 107.6616 198.7218)">Fahrenheit</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 187.4952 189.49104 
+C 190.009389 189.49104 192.420942 188.492142 194.198742 186.714342 
+C 195.976542 184.936542 196.97544 182.524989 196.97544 180.0108 
+C 196.97544 177.496611 195.976542 175.085058 194.198742 173.307258 
+C 192.420942 171.529458 190.009389 170.53056 187.4952 170.53056 
+C 184.981011 170.53056 182.569458 171.529458 180.791658 173.307258 
+C 179.013858 175.085058 178.01496 177.496611 178.01496 180.0108 
+C 178.01496 182.524989 179.013858 184.936542 180.791658 186.714342 
+C 182.569458 188.492142 184.981011 189.49104 187.4952 189.49104 
+z
+" clip-path="url(#pc480f12e04)" style="fill: #257de0; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #257de0" x="187.4952" y="198.7218" transform="rotate(-0 187.4952 198.7218)">Celsius</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 267.3288 189.49104 
+C 269.842989 189.49104 272.254542 188.492142 274.032342 186.714342 
+C 275.810142 184.936542 276.80904 182.524989 276.80904 180.0108 
+C 276.80904 177.496611 275.810142 175.085058 274.032342 173.307258 
+C 272.254542 171.529458 269.842989 170.53056 267.3288 170.53056 
+C 264.814611 170.53056 262.403058 171.529458 260.625258 173.307258 
+C 258.847458 175.085058 257.84856 177.496611 257.84856 180.0108 
+C 257.84856 182.524989 258.847458 184.936542 260.625258 186.714342 
+C 262.403058 188.492142 264.814611 189.49104 267.3288 189.49104 
+z
+" clip-path="url(#pc480f12e04)" style="fill: #6a4ce2; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #6a4ce2" x="267.3288" y="198.7218" transform="rotate(-0 267.3288 198.7218)">Kelvin</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="7.8696" y="44.06959" transform="rotate(-0 7.8696 44.06959)">water boils</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="116.3934" y="38.450815" transform="rotate(-0 116.3934 38.450815)">212 °F</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="196.227" y="38.450815" transform="rotate(-0 196.227 38.450815)">100 °C</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="276.0606" y="38.450815" transform="rotate(-0 276.0606 38.450815)">373.15 K</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="7.8696" y="101.044585" transform="rotate(-0 7.8696 101.044585)">body temperature</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="116.3934" y="95.42581" transform="rotate(-0 116.3934 95.42581)">98.6 °F</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="196.227" y="95.42581" transform="rotate(-0 196.227 95.42581)">37.0 °C</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="276.0606" y="95.42581" transform="rotate(-0 276.0606 95.42581)">310.15 K</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="7.8696" y="134.50609" transform="rotate(-0 7.8696 134.50609)">water freezes</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="116.3934" y="128.887315" transform="rotate(-0 116.3934 128.887315)">32 °F</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="196.227" y="128.887315" transform="rotate(-0 196.227 128.887315)">0 °C</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="276.0606" y="128.887315" transform="rotate(-0 276.0606 128.887315)">273.15 K</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #ec4647" x="7.8696" y="170.68069" transform="rotate(-0 7.8696 170.68069)">same on both!</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="116.3934" y="165.061915" transform="rotate(-0 116.3934 165.061915)">−40 °F</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="196.227" y="165.061915" transform="rotate(-0 196.227 165.061915)">−40 °C</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="276.0606" y="165.061915" transform="rotate(-0 276.0606 165.061915)">233.15 K</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(317.2248 65.990588)">100 °C steps</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(317.2248 75.59215)">= 180 °F steps</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(317.2248 85.193713)">= 100 K steps</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 105.1668 177.516 
+L 110.1564 177.516 
+L 110.1564 98.836245 
+L 105.1668 98.836245 
+z
+" clip-path="url(#pc480f12e04)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 185.0004 177.516 
+L 189.99 177.516 
+L 189.99 98.836245 
+L 185.0004 98.836245 
+z
+" clip-path="url(#pc480f12e04)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 264.834 177.516 
+L 269.8236 177.516 
+L 269.8236 98.836245 
+L 264.834 98.836245 
+z
+" clip-path="url(#pc480f12e04)" style="fill: #6a4ce2"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc480f12e04">
+   <rect x="2.88" y="2.88" width="369.2304" height="199.584"/>
+  </clipPath>
+ </defs>
+</svg>

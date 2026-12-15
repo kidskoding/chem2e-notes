@@ -3,4 +3,5 @@
 #show: book
 
 // One line per chapter, in order.
+#include "chapters/ch01/ch01.typ"
 #include "chapters/ch04/ch04.typ"
