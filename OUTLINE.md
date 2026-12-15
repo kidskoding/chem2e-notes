@@ -29,7 +29,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 | 17 | Electrochemistry | done | ap-ch4 p26-p30 (balancing in acid and base) |
 | 18 | Representative Metals, Metalloids, and Nonmetals | done | |
 | 19 | Transition Metals and Coordination Chemistry | not started | |
-| 20 | Organic Chemistry | not started | ap-ch8 p46 (carboxylic acids) |
+| 20 | Organic Chemistry | done | ap-ch8 p46 (carboxylic acids) |
 | 21 | Nuclear Chemistry | not started | |
 
 ## Chapters
@@ -211,7 +211,9 @@ Written in the CS 225 style, with colored figures and numbered tables. `chapters
 - 19.2 Coordination Chemistry of Transition Metals
 - 19.3 Spectroscopic and Magnetic Properties of Coordination Compounds
 
-### 20. Organic Chemistry (not started)
+### 20. Organic Chemistry (done)
+
+Written in the CS 225 style, with colored figures and numbered tables. The AP Unit 8 page on carboxylic acids (ap-ch8 p46-p47) is used in 20.3 and 20.4. `chapters/ch20/`.
 
 - 20.1 Hydrocarbons
 - 20.2 Alcohols and Ethers
