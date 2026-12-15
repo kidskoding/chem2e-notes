@@ -6,7 +6,6 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-15T08:10:01.579535</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -31,68 +30,71 @@ z
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 95.88398 73.532195 
-L 111.812839 73.532195 
-L 111.812839 34.994634 
-L 95.88398 34.994634 
+    <path d="M 95.417676 73.532195 
+L 111.346535 73.532195 
+L 111.346535 34.994634 
+L 95.417676 34.994634 
 z
-" clip-path="url(#p2a1100ceeb)" style="fill: #fdeee5; stroke: #f47230; stroke-linejoin: miter"/>
+" clip-path="url(#pd6498ca09c)" style="fill: #fdeee5; stroke: #f47230; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
     <path d="M 43.986732 78.670537 
 L 43.986732 83.808878 
 L 115.923512 83.808878 
 L 115.923512 78.670537 
-" clip-path="url(#p2a1100ceeb)" style="fill: none; stroke: #257de0; stroke-width: 1.2; stroke-linecap: square"/>
+" clip-path="url(#pd6498ca09c)" style="fill: none; stroke: #257de0; stroke-width: 1.2; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
     <path d="M 131.338537 78.670537 
 L 131.338537 83.808878 
 L 154.461073 83.808878 
 L 154.461073 78.670537 
-" clip-path="url(#p2a1100ceeb)" style="fill: none; stroke: #008a17; stroke-width: 1.2; stroke-linecap: square"/>
+" clip-path="url(#pd6498ca09c)" style="fill: none; stroke: #008a17; stroke-width: 1.2; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
-    <path d="M 103.84841 29.856293 
-Q 103.84841 31.783171 103.84841 32.592015 
-" clip-path="url(#p2a1100ceeb)" style="fill: none; stroke: #f47230; stroke-linecap: round"/>
-    <path d="M 105.44841 29.392015 
-L 103.84841 32.592015 
-L 102.24841 29.392015 
+    <path d="M 103.382105 29.856293 
+Q 103.382105 31.783171 103.382105 32.592015 
+" clip-path="url(#pd6498ca09c)" style="fill: none; stroke: #f47230; stroke-linecap: round"/>
+    <path d="M 104.982105 29.392015 
+L 103.382105 32.592015 
+L 101.782105 29.392015 
 z
-" clip-path="url(#p2a1100ceeb)" style="fill: #f47230; stroke: #f47230; stroke-linecap: round"/>
+" clip-path="url(#pd6498ca09c)" style="fill: #f47230; stroke: #f47230; stroke-linecap: round"/>
    </g>
    <g id="text_1">
-    <text style="font-size: 30px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="79.955122" y="62.056383" transform="rotate(-0 79.955122 62.056383)">6.72</text>
+    <text style="font-size: 30px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: end; fill: #1f2430" x="95.88398" y="63.443415" transform="rotate(-0 95.88398 63.443415)">6.7</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 30px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="142.899805" y="62.056383" transform="rotate(-0 142.899805 62.056383)">g</text>
+    <text style="font-size: 30px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="95.88398" y="63.443415" transform="rotate(-0 95.88398 63.443415)">2</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #257de0" x="79.955122" y="95.370146" transform="rotate(-0 79.955122 95.370146)">number (magnitude)</text>
+    <text style="font-size: 30px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="142.899805" y="63.264352" transform="rotate(-0 142.899805 63.264352)">g</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #008a17" x="142.899805" y="95.370146" transform="rotate(-0 142.899805 95.370146)">unit</text>
+    <text style="font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #257de0" x="79.955122" y="95.370146" transform="rotate(-0 79.955122 95.370146)">number (magnitude)</text>
    </g>
    <g id="text_5">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #f47230" x="103.84841" y="11.872098" transform="rotate(-0 103.84841 11.872098)">last digit is estimated, so it</text>
+    <text style="font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #008a17" x="142.899805" y="95.370146" transform="rotate(-0 142.899805 95.370146)">unit</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #f47230" x="103.84841" y="23.433366" transform="rotate(-0 103.84841 23.433366)">really means 6.72 ± 0.01 g (uncertainty)</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #f47230" x="103.84841" y="11.872098" transform="rotate(-0 103.84841 11.872098)">last digit is estimated, so it</text>
    </g>
    <g id="text_7">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #5b6170" x="187.860293" y="41.417561" transform="rotate(-0 187.860293 41.417561)">"100" alone is useless:</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #f47230" x="103.84841" y="23.433366" transform="rotate(-0 103.84841 23.433366)">really means 6.72 ± 0.01 g (uncertainty)</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #008a17" x="187.860293" y="55.548" transform="rotate(-0 187.860293 55.548)">100 mg of a drug = a normal dose</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #5b6170" x="187.860293" y="41.417561" transform="rotate(-0 187.860293 41.417561)">“100” alone is useless:</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #ec4647" x="187.860293" y="69.678439" transform="rotate(-0 187.860293 69.678439)">100 g of a drug = way past lethal</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #008a17" x="187.860293" y="55.548" transform="rotate(-0 187.860293 55.548)">100 mg of a drug = a normal dose</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #ec4647" x="187.860293" y="69.678439" transform="rotate(-0 187.860293 69.678439)">100 g of a drug = way past lethal</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p2a1100ceeb">
+  <clipPath id="pd6498ca09c">
    <rect x="2.88" y="2.88" width="333.992195" height="105.336"/>
   </clipPath>
  </defs>

@@ -6,7 +6,6 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-15T14:41:49.836475</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -41,7 +40,7 @@ Q 5.3748 31.7088 5.3748 35.0352
 L 5.3748 64.9728 
 Q 5.3748 68.2992 8.7012 68.2992 
 z
-" clip-path="url(#p83491974f1)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#p3d27788df8)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 86.3172 68.2992 
@@ -54,7 +53,7 @@ Q 82.9908 31.7088 82.9908 35.0352
 L 82.9908 64.9728 
 Q 82.9908 68.2992 86.3172 68.2992 
 z
-" clip-path="url(#p83491974f1)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#p3d27788df8)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 163.9332 68.2992 
@@ -67,7 +66,7 @@ Q 160.6068 31.7088 160.6068 35.0352
 L 160.6068 64.9728 
 Q 160.6068 68.2992 163.9332 68.2992 
 z
-" clip-path="url(#p83491974f1)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#p3d27788df8)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 241.5492 68.2992 
@@ -80,7 +79,7 @@ Q 238.2228 31.7088 238.2228 35.0352
 L 238.2228 64.9728 
 Q 238.2228 68.2992 241.5492 68.2992 
 z
-" clip-path="url(#p83491974f1)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#p3d27788df8)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 321.9372 68.2992 
@@ -93,57 +92,57 @@ Q 318.6108 31.7088 318.6108 35.0352
 L 318.6108 64.9728 
 Q 318.6108 68.2992 321.9372 68.2992 
 z
-" clip-path="url(#p83491974f1)" style="fill: #e6f4ea; stroke: #008a17; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#p3d27788df8)" style="fill: #e6f4ea; stroke: #008a17; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 61.092 50.004 
 Q 72.18 50.004 81.702752 50.004 
-" clip-path="url(#p83491974f1)" style="fill: none; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
+" clip-path="url(#p3d27788df8)" style="fill: none; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
     <path d="M 77.302752 47.804 
 L 81.702752 50.004 
 L 77.302752 52.204 
 z
-" clip-path="url(#p83491974f1)" style="fill: #f47230; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
+" clip-path="url(#p3d27788df8)" style="fill: #f47230; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
    </g>
    <g id="patch_8">
     <path d="M 138.708 50.004 
 Q 149.796 50.004 159.318752 50.004 
-" clip-path="url(#p83491974f1)" style="fill: none; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
+" clip-path="url(#p3d27788df8)" style="fill: none; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
     <path d="M 154.918752 47.804 
 L 159.318752 50.004 
 L 154.918752 52.204 
 z
-" clip-path="url(#p83491974f1)" style="fill: #f47230; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
+" clip-path="url(#p3d27788df8)" style="fill: #f47230; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
    </g>
    <g id="patch_9">
     <path d="M 216.324 50.004 
 Q 227.412 50.004 236.934752 50.004 
-" clip-path="url(#p83491974f1)" style="fill: none; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
+" clip-path="url(#p3d27788df8)" style="fill: none; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
     <path d="M 232.534752 47.804 
 L 236.934752 50.004 
 L 232.534752 52.204 
 z
-" clip-path="url(#p83491974f1)" style="fill: #f47230; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
+" clip-path="url(#p3d27788df8)" style="fill: #f47230; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
    </g>
    <g id="patch_10">
     <path d="M 293.94 50.004 
 Q 306.414 50.004 317.322752 50.004 
-" clip-path="url(#p83491974f1)" style="fill: none; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
+" clip-path="url(#p3d27788df8)" style="fill: none; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
     <path d="M 312.922752 47.804 
 L 317.322752 50.004 
 L 312.922752 52.204 
 z
-" clip-path="url(#p83491974f1)" style="fill: #f47230; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
+" clip-path="url(#p3d27788df8)" style="fill: #f47230; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
    </g>
    <g id="patch_11">
     <path d="M 349.38 69.408 
 Q 349.38 90.891 349.38 110.808752 
-" clip-path="url(#p83491974f1)" style="fill: none; stroke: #6a4ce2; stroke-width: 1.4; stroke-linecap: round"/>
+" clip-path="url(#p3d27788df8)" style="fill: none; stroke: #6a4ce2; stroke-width: 1.4; stroke-linecap: round"/>
     <path d="M 351.58 106.408752 
 L 349.38 110.808752 
 L 347.18 106.408752 
 z
-" clip-path="url(#p83491974f1)" style="fill: #6a4ce2; stroke: #6a4ce2; stroke-width: 1.4; stroke-linecap: round"/>
+" clip-path="url(#p3d27788df8)" style="fill: #6a4ce2; stroke: #6a4ce2; stroke-width: 1.4; stroke-linecap: round"/>
    </g>
    <g id="patch_12">
     <path d="M 319.1652 150.0732 
@@ -156,7 +155,7 @@ Q 315.8388 113.4828 315.8388 116.8092
 L 315.8388 146.7468 
 Q 315.8388 150.0732 319.1652 150.0732 
 z
-" clip-path="url(#p83491974f1)" style="fill: #fdeee5; stroke: #6a4ce2; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#p3d27788df8)" style="fill: #fdeee5; stroke: #6a4ce2; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_13">
     <path d="M 51.6672 150.0732 
@@ -169,68 +168,68 @@ Q 48.3408 113.4828 48.3408 116.8092
 L 48.3408 146.7468 
 Q 48.3408 150.0732 51.6672 150.0732 
 z
-" clip-path="url(#p83491974f1)" style="fill: #f2f3f6; stroke: #d9dce3; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#p3d27788df8)" style="fill: #f2f3f6; stroke: #d9dce3; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_14">
     <path d="M 270.378 131.778 
 Q 292.554 131.778 313.388359 131.778 
-" clip-path="url(#p83491974f1)" style="fill: none; stroke: #6a4ce2; stroke-width: 1.2; stroke-linecap: round"/>
+" clip-path="url(#p3d27788df8)" style="fill: none; stroke: #6a4ce2; stroke-width: 1.2; stroke-linecap: round"/>
     <path d="M 309.388359 129.778 
 L 313.388359 131.778 
 L 309.388359 133.778 
 z
-" clip-path="url(#p83491974f1)" style="fill: #6a4ce2; stroke: #6a4ce2; stroke-width: 1.2; stroke-linecap: round"/>
+" clip-path="url(#p3d27788df8)" style="fill: #6a4ce2; stroke: #6a4ce2; stroke-width: 1.2; stroke-linecap: round"/>
    </g>
    <g id="text_1">
-    <text style="font-size: 9.2px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(15.396063 46.426063)">percent</text>
-    <text style="font-size: 9.2px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(14.54075 58.227219)">by mass</text>
+    <text style="font-size: 9.2px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(18.536281 46.190313)">percent</text>
+    <text style="font-size: 9.2px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(17.226 58.003688)">by mass</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 9.2px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="110.988" y="51.435031" transform="rotate(-0 110.988 51.435031)">grams</text>
+    <text style="font-size: 9.2px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="110.988" y="51.140344" transform="rotate(-0 110.988 51.140344)">grams</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 9.2px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="188.604" y="53.433875" transform="rotate(-0 188.604 53.433875)">moles</text>
+    <text style="font-size: 9.2px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="188.604" y="53.141344" transform="rotate(-0 188.604 53.141344)">moles</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 9.2px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(254.894656 47.683875)">mole</text>
-    <text style="font-size: 9.2px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(255.189344 59.073188)">ratio</text>
+    <text style="font-size: 9.2px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(256.767 47.396375)">mole</text>
+    <text style="font-size: 9.2px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(256.748313 58.776344)">ratio</text>
    </g>
    <g id="text_5">
-    <text style="font-weight: 700; font-size: 9.2px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(324.922375 46.792625)">empirical</text>
-    <text style="font-weight: 700; font-size: 9.2px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(328.969656 59.183875)">formula</text>
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(328.103563 46.554)">empirical</text>
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(331.701625 58.946687)">formula</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #f47230" transform="translate(56.953125 18.37425)">assume</text>
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #f47230" transform="translate(60.713125 27.578)">100 g</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(59.695625 18.04175)">assume</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(62.848125 27.338)">100 g</text>
    </g>
    <g id="text_7">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #f47230" transform="translate(133.395375 19.2805)">÷ molar</text>
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #f47230" transform="translate(139.512875 27.57425)">mass</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(135.340375 19.0305)">÷ molar</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(141.311625 27.24175)">mass</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #f47230" transform="translate(216.237625 19.2805)">÷ the</text>
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #f47230" transform="translate(210.595125 28.4805)">smallest</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(217.412 19.0305)">÷ the</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(213.371375 28.226125)">smallest</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #f47230" transform="translate(292.472125 19.2805)">× until</text>
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #f47230" transform="translate(294.359 28.4805)">whole</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(293.854625 19.0305)">× until</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(296.414 28.2305)">whole</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #6a4ce2" transform="translate(278.8745 87.548625)">only if you know</text>
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #6a4ce2" transform="translate(282.91325 97.9805)">the molar mass</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #6a4ce2" transform="translate(286.99325 87.398)">only if you know</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #6a4ce2" transform="translate(291.7895 97.726125)">the molar mass</text>
    </g>
    <g id="text_11">
-    <text style="font-weight: 700; font-size: 9.2px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(323.473375 129.457875)">molecular</text>
-    <text style="font-weight: 700; font-size: 9.2px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(328.969656 140.957875)">formula</text>
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(326.92625 129.193375)">molecular</text>
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(331.701625 140.720687)">formula</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 8.8px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(57.246813 128.70625)">n = (molar mass) ÷ (empirical formula mass)</text>
-    <text style="font-size: 8.8px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(81.635188 139.643687)">then multiply every subscript by n</text>
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(69.742813 128.478)">n = (molar mass) ÷ (empirical formula mass)</text>
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(91.422438 139.429875)">then multiply every subscript by n</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p83491974f1">
+  <clipPath id="p3d27788df8">
    <rect x="2.88" y="2.88" width="388.08" height="166.32"/>
   </clipPath>
  </defs>

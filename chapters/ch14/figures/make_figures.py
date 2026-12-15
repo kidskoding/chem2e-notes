@@ -8,14 +8,19 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib import font_manager
 from matplotlib.patches import Circle, FancyArrowPatch, FancyBboxPatch, Polygon, Rectangle
 
 OUT = Path(__file__).resolve().parent
 
-# Text stays as text and is set in the book's font (New Computer Modern) when Typst places the SVG.
-# DejaVu Serif is only used here for layout metrics; see fix_svg().
+# Text stays as text and Typst sets it in New Computer Modern, so lay it out with that font's own metrics.
+# Otherwise multi-line labels, which matplotlib places line by line, land off-center or spill out of their boxes.
+# DejaVu only stands in for the Unicode sub/superscripts NCM lacks, at about the width fix_svg's tspans print them.
+for f in (OUT.parents[2] / "fonts").glob("*.otf"):
+    font_manager.fontManager.addfont(str(f))
 plt.rcParams.update({
-    "font.family": "DejaVu Serif",
+    "font.family": ["NewComputerModern10", "DejaVu Serif"],
+    "svg.hashsalt": "chem2e",
     "font.size": 10,
     "svg.fonttype": "none",
     "axes.edgecolor": "#5b6170",
@@ -94,13 +99,13 @@ def scripts(text):
 
 
 def fix_svg(path):
-    svg = path.read_text().replace("DejaVu Serif", "New Computer Modern")
+    svg = re.sub(r"NewComputerModern(10)?", "New Computer Modern", path.read_text())
     svg = re.sub(r"(<text[^>]*>)([^<]*)(</text>)", lambda m: m.group(1) + scripts(m.group(2)) + m.group(3), svg)
     path.write_text(svg)
 
 
 def save(fig, name):
-    fig.savefig(OUT / f"{name}.svg", bbox_inches="tight", pad_inches=0.04, transparent=True)
+    fig.savefig(OUT / f"{name}.svg", bbox_inches="tight", pad_inches=0.04, transparent=True, metadata={"Date": None})
     fix_svg(OUT / f"{name}.svg")
     if "--png" in sys.argv:
         fig.savefig(OUT / "_preview" / f"{name}.png", bbox_inches="tight", dpi=110, facecolor="white")
@@ -281,9 +286,9 @@ def fig_autoionization():
 # ---------------------------------------------------------------- 14.2
 
 def fig_ph_scale():
-    fig, ax = plt.subplots(figsize=(7.2, 3.3))
+    fig, ax = plt.subplots(figsize=(7.2, 3.1))
     ax.set_xlim(-1.6, 14.6)
-    ax.set_ylim(-3.1, 4.6)
+    ax.set_ylim(-3.1, 3.75)
     ax.axis("off")
     cmap = matplotlib.colors.LinearSegmentedColormap.from_list(
         "ph", ["#d7263d", "#f47230", "#f2a600", "#9ccc3c", "#2fa84f", "#1fa6a0", "#257de0", "#3b4cc0", "#6a4ce2"])
@@ -304,16 +309,17 @@ def fig_ph_scale():
     ax.text(3.0, 0.45, "acidic", ha="center", va="center", fontsize=9, color="white", fontweight="bold", zorder=3)
     ax.text(7.0, 0.45, "neutral", ha="center", va="center", fontsize=9, color="white", fontweight="bold", zorder=3)
     ax.text(11.0, 0.45, "basic", ha="center", va="center", fontsize=9, color="white", fontweight="bold", zorder=3)
-    stuff = [(1.5, "stomach acid"), (2.3, "lemon juice"), (2.9, "vinegar"), (5.0, "black coffee"),
-             (6.6, "milk"), (7.0, "pure water"), (7.4, "blood"), (8.1, "seawater"), (8.3, "baking soda"),
-             (11.6, "ammonia cleaner"), (12.6, "bleach"), (14.0, "1 M NaOH")]
-    levels = [1.3, 2.25, 3.2, 1.3, 1.3, 2.25, 3.2, 4.15, 1.3, 1.3, 2.25, 3.2]
-    stuff = [(0.0, "1 M HCl")] + stuff
-    levels = [3.2] + levels
-    for (v, lab), lv in zip(stuff, levels):
-        ax.plot([v, v], [0.9, lv - 0.15], color=MUTED, lw=0.6, zorder=0)
+    # (pH, label, label x, row): labels sit in two rows and slanted leaders keep every line clear of the labels below it.
+    stuff = [(0.0, "1 M HCl", 0.0, 1), (1.5, "stomach acid", 1.2, 2), (2.3, "lemon juice", 2.5, 3), (2.9, "vinegar", 3.0, 1),
+             (5.0, "black coffee", 5.0, 1), (6.6, "milk", 6.45, 1), (7.0, "pure water", 6.8, 2), (7.4, "blood", 7.5, 1),
+             (8.1, "seawater", 8.5, 2), (8.3, "baking soda", 9.4, 1), (11.6, "ammonia cleaner", 11.4, 2),
+             (12.6, "bleach", 12.65, 1), (14.0, "1 M NaOH", 13.9, 1)]
+    rows = {1: 1.45, 2: 2.3, 3: 3.15}
+    for v, lab, lx, row in stuff:
+        lv = rows[row]
+        ax.plot([v, lx], [0.9, lv - 0.12], color=MUTED, lw=0.6, zorder=0)
         ax.plot([v], [0.9], "o", ms=3, color=INK, zorder=3)
-        ax.text(v, lv, lab, ha="center", va="bottom", fontsize=7.8, color=INK)
+        ax.text(lx, lv, lab, ha="center", va="bottom", fontsize=7.8, color=INK)
     save(fig, "ph-scale")
 
 
@@ -378,7 +384,7 @@ def fig_percent_ionization():
     for c in (1.0, 0.10, 0.010):
         p = ((-ka + math.sqrt(ka * ka + 4 * ka * c)) / 2) / c * 100
         ax.plot([c], [p], "o", ms=6, color=ORANGE, mec="white", mew=1.2, zorder=5)
-        off = (-62, 10) if c == 1.0 else (8, 6)
+        off = {1.0: (-40, 16), 0.10: (6, 12), 0.010: (8, 6)}[c]
         ax.annotate(f"{c:.3g} M: {p:.2g}%", xy=(c, p), xytext=off, textcoords="offset points", fontsize=8.5)
     ax.set_xscale("log")
     ax.set_xlim(1e-3, 1.3)
@@ -442,16 +448,16 @@ def fig_salt_grid():
     ax.text(8.6, 7.0, "anion comes from a ...", ha="center", fontsize=9.5, color=MUTED, fontstyle="italic")
     ax.text(0.9, 3.0, "cation comes from a ...", rotation=90, ha="center", va="center", fontsize=9.5,
             color=MUTED, fontstyle="italic")
-    rbox(ax, 5.9, 6.2, 4.6, 0.8, "strong acid  (Cl⁻, NO₃⁻)", fc=SOFT_GRAY, ec=GRID, fs=9)
-    rbox(ax, 11.3, 6.2, 4.6, 0.8, "weak acid  (F⁻, CH₃COO⁻)", fc=SOFT_GRAY, ec=GRID, fs=9)
-    rbox(ax, 2.2, 4.4, 1.9, 1.9, "strong\nbase\n(Na⁺, K⁺)", fc=SOFT_GRAY, ec=GRID, fs=8.6)
-    rbox(ax, 2.2, 1.6, 1.9, 1.9, "weak\nbase\n(NH₄⁺)", fc=SOFT_GRAY, ec=GRID, fs=8.6)
+    rbox(ax, 5.9, 6.2, 4.9, 0.8, "strong acid  (Cl⁻, NO₃⁻)", fc=SOFT_GRAY, ec=GRID, fs=9)
+    rbox(ax, 11.3, 6.2, 4.9, 0.8, "weak acid  (F⁻, CH₃COO⁻)", fc=SOFT_GRAY, ec=GRID, fs=9)
+    rbox(ax, 2.3, 4.4, 2.1, 1.9, "strong\nbase\n(Na⁺, K⁺)", fc=SOFT_GRAY, ec=GRID, fs=8.6)
+    rbox(ax, 2.3, 1.6, 2.1, 1.9, "weak\nbase\n(NH₄⁺)", fc=SOFT_GRAY, ec=GRID, fs=8.6)
     cells = [(5.9, 4.4, "NEUTRAL\nNaCl, KNO₃", SOFT_GREEN, GREEN),
              (11.3, 4.4, "BASIC\nNaF, CH₃COONa\n(anion grabs H⁺ from water)", SOFT_BLUE, BLUE),
              (5.9, 1.6, "ACIDIC\nNH₄Cl\n(cation gives H⁺ to water)", SOFT_ORANGE, ORANGE),
              (11.3, 1.6, "DEPENDS\nNH₄F: compare Kₐ and Kb\n(bigger one wins)", "#f0ecfc", VIOLET)]
     for x, y, t, fc, ec in cells:
-        rbox(ax, x, y, 4.6, 2.2, t, fc=fc, ec=ec, fs=9)
+        rbox(ax, x, y, 4.9, 2.2, t, fc=fc, ec=ec, fs=9)
     save(fig, "salt-grid")
 
 
@@ -461,12 +467,12 @@ def fig_polyprotic():
     fig, ax = canvas(7.2, 2.1, (0, 15.4), (0.4, 4.6))
     sp = ["H₃PO₄", "H₂PO₄⁻", "HPO₄²⁻", "PO₄³⁻"]
     kas = ["Kₐ₁ = 7.5 × 10⁻³", "Kₐ₂ = 6.2 × 10⁻⁸", "Kₐ₃ = 4.2 × 10⁻¹³"]
-    xs = [1.4, 5.6, 9.8, 14.0]
+    xs = [1.5, 5.6, 9.7, 13.8]
     cols = [RED, ORANGE, YELLOW, GREEN]
     for x, t, c in zip(xs, sp, cols):
-        rbox(ax, x, 3.7, 2.3, 1.0, t, fs=12, fc="#ffffff", ec=c, lw=1.6)
+        rbox(ax, x, 3.7, 2.6, 1.0, t, fs=12, fc="#ffffff", ec=c, lw=1.6)
     for i in range(3):
-        arrow(ax, xs[i] + 1.3, 3.7, xs[i + 1] - 1.3, 3.7, lw=1.5)
+        arrow(ax, xs[i] + 1.45, 3.7, xs[i + 1] - 1.45, 3.7, lw=1.5)
         ax.text((xs[i] + xs[i + 1]) / 2, 4.15, "− H⁺", ha="center", fontsize=9, color=MUTED)
         ax.text((xs[i] + xs[i + 1]) / 2, 2.85, kas[i], ha="center", va="top", fontsize=8.6)
     ax.text(7.7, 1.2, "each Kₐ is about 100,000 times smaller than the one before,\nso every H⁺ is harder to pull off than the last",
@@ -540,9 +546,9 @@ def fig_hh_range():
     ax.axvspan(0.1, 10, color=AQUA, alpha=0.14, lw=0)
     ax.plot(r, pka + np.log10(r), color=BLUE, lw=2)
     ax.plot([1], [pka], "o", ms=7, color=ORANGE, mec="white", mew=1.4, zorder=5)
-    ax.annotate("[A⁻] = [HA]\npH = pKₐ = 4.74", xy=(1, pka), xytext=(1.6, 3.2), fontsize=8.5,
+    ax.annotate("[A⁻] = [HA]\npH = pKₐ = 4.74", xy=(1, pka), xytext=(0.025, 4.45), fontsize=8.5,
                 arrowprops=dict(arrowstyle="-", color=MUTED, lw=0.8))
-    ax.text(1.0, 6.55, "good buffer range\npKₐ ± 1", ha="center", fontsize=8.6, color="#00795f", linespacing=1.2)
+    ax.text(1.0, 6.3, "good buffer range\npKₐ ± 1", ha="center", fontsize=8.6, color="#00795f", linespacing=1.2)
     ax.text(0.012, 5.6, "more HA than A⁻\n(pH below pKₐ)", fontsize=8.3, color=MUTED, linespacing=1.2)
     ax.text(11, 3.2, "more A⁻ than HA\n(pH above pKₐ)", fontsize=8.3, color=MUTED, linespacing=1.2)
     ax.set_xscale("log")
@@ -654,7 +660,7 @@ def fig_weak_acid_curve():
             linespacing=1.2)
     ax.plot(vs, strong, color=MUTED, lw=1.2, ls="--", label="0.100 M HCl (for comparison)")
     ax.plot(vs, ys, color=ORANGE, lw=2.2, label="0.100 M CH₃COOH")
-    pts = [(0.0, ph_acid_titration(0.0, ka=1.8e-5), "start: pH 2.87", (1.2, 5.9)),
+    pts = [(0.0, ph_acid_titration(0.0, ka=1.8e-5), "start: pH 2.87", (4.0, 1.95)),
            (12.5, ph_acid_titration(12.5, ka=1.8e-5), "half-equivalence\n12.50 mL, pH = pKₐ = 4.74", (3.5, 8.0)),
            (25.0, ph_acid_titration(25.0, ka=1.8e-5), "equivalence point\n25.00 mL, pH 8.72", (30.0, 6.4)),
            (37.5, ph_acid_titration(37.5, ka=1.8e-5), "extra OH⁻: pH 12.30", (33.0, 13.3))]

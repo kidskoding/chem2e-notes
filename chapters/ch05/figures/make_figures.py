@@ -9,14 +9,19 @@ import matplotlib.patches
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib import font_manager
 from matplotlib.patches import Circle, FancyArrowPatch, FancyBboxPatch, Polygon, Rectangle
 
 OUT = Path(__file__).resolve().parent
 
-# Text stays as text and is set in the book's font (New Computer Modern) when Typst places the SVG.
-# DejaVu Serif is only used here for layout metrics; see fix_svg().
+# Text stays as text and Typst sets it in New Computer Modern, so lay it out with that font's own metrics.
+# Otherwise multi-line labels, which matplotlib places line by line, land off-center or spill out of their boxes.
+# DejaVu only stands in for the Unicode sub/superscripts NCM lacks, at about the width fix_svg's tspans print them.
+for f in (OUT.parents[2] / "fonts").glob("*.otf"):
+    font_manager.fontManager.addfont(str(f))
 plt.rcParams.update({
-    "font.family": "DejaVu Serif",
+    "font.family": ["NewComputerModern10", "DejaVu Serif"],
+    "svg.hashsalt": "chem2e",
     "font.size": 10,
     "svg.fonttype": "none",
     "axes.edgecolor": "#5b6170",
@@ -91,13 +96,13 @@ def scripts(text):
 
 
 def fix_svg(path):
-    svg = path.read_text().replace("DejaVu Serif", "New Computer Modern")
+    svg = re.sub(r"NewComputerModern(10)?", "New Computer Modern", path.read_text())
     svg = re.sub(r"(<text[^>]*>)([^<]*)(</text>)", lambda m: m.group(1) + scripts(m.group(2)) + m.group(3), svg)
     path.write_text(svg)
 
 
 def save(fig, name):
-    fig.savefig(OUT / f"{name}.svg", bbox_inches="tight", pad_inches=0.04, transparent=True)
+    fig.savefig(OUT / f"{name}.svg", bbox_inches="tight", pad_inches=0.04, transparent=True, metadata={"Date": None})
     fix_svg(OUT / f"{name}.svg")
     if "--png" in sys.argv:
         fig.savefig(OUT / "_preview" / f"{name}.png", bbox_inches="tight", dpi=110, facecolor="white")

@@ -8,14 +8,19 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib import font_manager
 from matplotlib.patches import Circle, FancyArrowPatch, FancyBboxPatch, Polygon, Rectangle
 
 OUT = Path(__file__).resolve().parent
 
-# Text stays as text and is set in the book's font (New Computer Modern) when Typst places the SVG.
-# DejaVu Serif is only used here for layout metrics; see fix_svg().
+# Text stays as text and Typst sets it in New Computer Modern, so lay it out with that font's own metrics.
+# Otherwise multi-line labels, which matplotlib places line by line, land off-center or spill out of their boxes.
+# DejaVu only stands in for the Unicode sub/superscripts NCM lacks, at about the width fix_svg's tspans print them.
+for f in (OUT.parents[2] / "fonts").glob("*.otf"):
+    font_manager.fontManager.addfont(str(f))
 plt.rcParams.update({
-    "font.family": "DejaVu Serif",
+    "font.family": ["NewComputerModern10", "DejaVu Serif"],
+    "svg.hashsalt": "chem2e",
     "font.size": 10,
     "svg.fonttype": "none",
     "axes.edgecolor": "#5b6170",
@@ -90,13 +95,13 @@ def scripts(text):
 
 
 def fix_svg(path):
-    svg = path.read_text().replace("DejaVu Serif", "New Computer Modern")
+    svg = re.sub(r"NewComputerModern(10)?", "New Computer Modern", path.read_text())
     svg = re.sub(r"(<text[^>]*>)([^<]*)(</text>)", lambda m: m.group(1) + scripts(m.group(2)) + m.group(3), svg)
     path.write_text(svg)
 
 
 def save(fig, name):
-    fig.savefig(OUT / f"{name}.svg", bbox_inches="tight", pad_inches=0.04, transparent=True)
+    fig.savefig(OUT / f"{name}.svg", bbox_inches="tight", pad_inches=0.04, transparent=True, metadata={"Date": None})
     fix_svg(OUT / f"{name}.svg")
     if "--png" in sys.argv:
         fig.savefig(OUT / "_preview" / f"{name}.png", bbox_inches="tight", dpi=110, facecolor="white")
@@ -471,12 +476,12 @@ def fig_fe_ratio():
     ax.set_xticks(list(xs))
     ax.set_xticklabels(groups, fontsize=9)
     ax.set_ylabel("moles (relative)")
-    ax.set_ylim(0, 4.8)
+    ax.set_ylim(0, 5.1)
     clean_axes(ax)
     ax.legend(frameon=False, fontsize=9, loc="upper left")
     ax.annotate("1.333 isn't whole,\nso multiply by 3", (1 + w / 2, 1.5), (1.25, 2.9), fontsize=8.5, color=ORANGE,
                 ha="center", arrowprops=dict(arrowstyle="-|>", color=ORANGE, lw=1.0))
-    ax.text(2, 4.5, "Fe₃O₄", ha="center", va="center", fontsize=11, color=GREEN, fontweight="bold")
+    ax.text(2, 4.85, "Fe₃O₄", ha="center", va="center", fontsize=11, color=GREEN, fontweight="bold")
     save(fig, "fe-ratio")
 
 
@@ -540,7 +545,7 @@ def fig_solution():
 def balance(ax, cx, y0):
     ax.add_patch(FancyBboxPatch((cx - 1.15, y0), 2.3, 0.55, boxstyle="round,pad=0,rounding_size=0.1",
                                 facecolor=SOFT_GRAY, edgecolor=INK, lw=1.2))
-    ax.add_patch(Rectangle((cx - 0.75, y0 + 0.12), 0.95, 0.3, facecolor="#dff3e4", edgecolor=INK, lw=0.7))
+    ax.add_patch(Rectangle((cx - 0.8, y0 + 0.1), 1.05, 0.34, facecolor="#dff3e4", edgecolor=INK, lw=0.7))
     ax.text(cx - 0.28, y0 + 0.27, "7.31 g", ha="center", va="center", fontsize=7, color=GREEN)
     ax.plot([cx - 0.8, cx + 0.8], [y0 + 0.62, y0 + 0.62], color=INK, lw=1.6)
     ax.add_patch(Polygon([(cx - 0.45, y0 + 0.66), (cx + 0.45, y0 + 0.66), (cx, y0 + 1.05)], closed=True,

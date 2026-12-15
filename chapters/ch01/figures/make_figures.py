@@ -8,14 +8,19 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib import font_manager
 from matplotlib.patches import Circle, FancyArrowPatch, FancyBboxPatch, Polygon, Rectangle
 
 OUT = Path(__file__).resolve().parent
 
-# Text stays as text and is set in the book's font (New Computer Modern) when Typst places the SVG.
-# DejaVu Serif is only used here for layout metrics; see fix_svg().
+# Text stays as text and Typst sets it in New Computer Modern, so lay it out with that font's own metrics.
+# Otherwise multi-line labels, which matplotlib places line by line, land off-center or spill out of their boxes.
+# DejaVu only stands in for the Unicode sub/superscripts NCM lacks, at about the width fix_svg's tspans print them.
+for f in (OUT.parents[2] / "fonts").glob("*.otf"):
+    font_manager.fontManager.addfont(str(f))
 plt.rcParams.update({
-    "font.family": "DejaVu Serif",
+    "font.family": ["NewComputerModern10", "DejaVu Serif"],
+    "svg.hashsalt": "chem2e",
     "font.size": 10,
     "svg.fonttype": "none",
     "axes.edgecolor": "#5b6170",
@@ -90,13 +95,13 @@ def scripts(text):
 
 
 def fix_svg(path):
-    svg = path.read_text().replace("DejaVu Serif", "New Computer Modern")
+    svg = re.sub(r"NewComputerModern(10)?", "New Computer Modern", path.read_text())
     svg = re.sub(r"(<text[^>]*>)([^<]*)(</text>)", lambda m: m.group(1) + scripts(m.group(2)) + m.group(3), svg)
     path.write_text(svg)
 
 
 def save(fig, name):
-    fig.savefig(OUT / f"{name}.svg", bbox_inches="tight", pad_inches=0.04, transparent=True)
+    fig.savefig(OUT / f"{name}.svg", bbox_inches="tight", pad_inches=0.04, transparent=True, metadata={"Date": None})
     fix_svg(OUT / f"{name}.svg")
     if "--png" in sys.argv:
         fig.savefig(OUT / "_preview" / f"{name}.png", bbox_inches="tight", dpi=110, facecolor="white")
@@ -189,10 +194,10 @@ def fig_central():
 def fig_method():
     fig, ax = canvas(7.2, 3.4, (0, 16.4), (0, 7))
     rbox(ax, 1.6, 5.5, 2.8, 1.0, "observation\nor question", fc=SOFT_GRAY, ec=MUTED)
-    rbox(ax, 5.6, 5.5, 3.6, 1.0, "hypothesis\n(a guess you can test)", fc=SOFT_BLUE, ec=BLUE)
+    rbox(ax, 5.6, 5.5, 3.9, 1.0, "hypothesis\n(a guess you can test)", fc=SOFT_BLUE, ec=BLUE)
     rbox(ax, 9.9, 5.5, 2.6, 1.0, "prediction", fc=SOFT_BLUE, ec=BLUE)
     rbox(ax, 13.8, 5.5, 2.6, 1.0, "experiment", fc=SOFT_BLUE, ec=BLUE)
-    for a, b in ((3.05, 3.75), (7.45, 8.55), (11.25, 12.45)):
+    for a, b in ((3.1, 3.55), (7.65, 8.55), (11.25, 12.45)):
         arrow(ax, a, 5.5, b, 5.5)
     ax.text(13.8, 4.15, "do the results\nmatch?", ha="center", va="center", fontsize=8.5, color=INK)
     arrow(ax, 13.8, 4.95, 13.8, 4.6)
@@ -578,17 +583,22 @@ def fig_ptable():
 
 def fig_measure():
     fig, ax = canvas(6.0, 1.9, (0, 13), (0, 4.1))
-    ax.text(3.0, 2.1, "6.72", fontsize=30, ha="center", va="center")
+    ax.text(3.62, 2.1, "6.7", fontsize=30, ha="right", va="center")
+    two = ax.text(3.62, 2.1, "2", fontsize=30, ha="left", va="center")
     ax.text(5.45, 2.1, "g", fontsize=30, ha="center", va="center")
-    ax.add_patch(Rectangle((3.62, 1.35), 0.62, 1.5, facecolor=SOFT_ORANGE, edgecolor=ORANGE, lw=1, zorder=0))
+    # Size the highlight from the digit itself so it always sits on the "2".
+    fig.canvas.draw()
+    bb = two.get_window_extent().transformed(ax.transData.inverted())
+    cx = (bb.x0 + bb.x1) / 2
+    ax.add_patch(Rectangle((cx - 0.31, 1.35), 0.62, 1.5, facecolor=SOFT_ORANGE, edgecolor=ORANGE, lw=1, zorder=0))
     ax.plot([1.6, 1.6, 4.4, 4.4], [1.15, 0.95, 0.95, 1.15], color=BLUE, lw=1.2)
     ax.text(3.0, 0.5, "number (magnitude)", ha="center", fontsize=9, color=BLUE)
     ax.plot([5.0, 5.0, 5.9, 5.9], [1.15, 0.95, 0.95, 1.15], color=GREEN, lw=1.2)
     ax.text(5.45, 0.5, "unit", ha="center", fontsize=9, color=GREEN)
     ax.text(3.93, 3.75, "last digit is estimated, so it", ha="center", fontsize=8.5, color=ORANGE)
     ax.text(3.93, 3.3, "really means 6.72 ± 0.01 g (uncertainty)", ha="center", fontsize=8.5, color=ORANGE)
-    arrow(ax, 3.93, 3.05, 3.93, 2.9, color=ORANGE, lw=1, ms=8)
-    ax.text(7.2, 2.6, "\"100\" alone is useless:", fontsize=8.5, color=MUTED)
+    arrow(ax, cx, 3.05, cx, 2.9, color=ORANGE, lw=1, ms=8)
+    ax.text(7.2, 2.6, "“100” alone is useless:", fontsize=8.5, color=MUTED)
     ax.text(7.2, 2.05, "100 mg of a drug = a normal dose", fontsize=8.5, color=GREEN)
     ax.text(7.2, 1.5, "100 g of a drug = way past lethal", fontsize=8.5, color=RED)
     save(fig, "measure")
@@ -633,7 +643,8 @@ def fig_liter():
     ax.text(2.6, -0.55, "10 cm = 1 dm", ha="center", fontsize=8.5)
     ax.text(9.0, 5.6, "1 dm³ = 1 L", ha="center", fontsize=11, color=BLUE, fontweight="bold")
     arrow(ax, 1.9, 1.0, 1.05, 0.55, color=ORANGE, lw=1, ms=8)
-    ax.text(2.0, 1.1, "1 cm³ = 1 mL", fontsize=8.5, color=ORANGE, fontweight="bold", va="center")
+    ax.text(2.0, 1.1, "1 cm³ = 1 mL", fontsize=8.5, color=ORANGE, fontweight="bold", va="center", zorder=5,
+            bbox=dict(facecolor="white", edgecolor="none", pad=1.5))
     lines = ["1 L = 1 dm³", "1 L = 1000 mL", "1 mL = 1 cm³ (also written cc)",
              "so 1000 of the little cubes fill the big one", "", "1 m³ = 1000 L (way bigger!)"]
     for i, t in enumerate(lines):
@@ -649,10 +660,11 @@ def fig_density():
     xs = range(len(data))
     ax.bar(xs, [d - 1e-4 for _, d, _ in data], bottom=1e-4, color=[c for _, _, c in data], edgecolor=INK, lw=0.6, width=0.68)
     for x, (_, d, _) in zip(xs, data):
-        ax.text(x, d * 1.25, f"{d:g}" if d >= 0.01 else f"{d:.6f}".rstrip("0"), ha="center", fontsize=7.5)
+        ax.text(x, d * 1.25, f"{d:g}" if d >= 0.01 else f"{d:.6f}".rstrip("0"), ha="center", fontsize=7.5, zorder=4,
+                bbox=dict(facecolor="white", edgecolor="none", pad=0.8))
     ax.axhline(1.0, color=BLUE, ls="--", lw=0.9)
     ax.text(-0.45, 40, "water line at 1.00 g/cm³: less dense floats on water, more dense sinks", fontsize=7.5, color=BLUE, va="center")
-    ax.set_xticks(list(xs), [n for n, _, _ in data], rotation=35, ha="right", fontsize=8.5)
+    ax.set_xticks(list(xs), [n for n, _, _ in data], rotation=40, ha="right", rotation_mode="anchor", fontsize=8.5)
     ax.set_ylabel("density (g/cm³, log scale)")
     ax.set_yscale("log")
     ax.set_ylim(1e-4, 80)
@@ -722,12 +734,12 @@ def fig_meniscus():
         ax.plot([x, x + (1.0 if big else 0.6 if mid else 0.35)], [ypos(v)] * 2, color=INK, lw=0.9 if big else 0.6, zorder=6)
         if big:
             ax.text(x - 0.15, ypos(v), f"{v:g} mL", ha="right", va="center", fontsize=8.5)
-    ax.plot([0.3, 9.0], [ypos(level)] * 2, color=ORANGE, lw=1, ls="--", zorder=7)
+    ax.plot([0.3, 10.7], [ypos(level)] * 2, color=ORANGE, lw=1, ls="--", zorder=7)
     ax.text(6.0, ypos(level) - 0.35, "read here: bottom of the meniscus", fontsize=8.5, color=ORANGE)
     ax.text(6.0, ypos(level) + 0.95, "meniscus (curved surface)", fontsize=8.5, color=BLUE)
     arrow(ax, 5.95, ypos(level) + 0.95, 5.3, edge - 0.05, color=BLUE, lw=1, ms=8)
-    ax.text(9.2, ypos(level), "21.6 mL", fontsize=11, color=ORANGE, fontweight="bold", va="center")
-    ax.text(6.0, 2.1, "21 is certain (it's past the 21 line)", fontsize=8.5, color=INK)
+    ax.text(10.9, ypos(level), "21.6 mL", fontsize=11, color=ORANGE, fontweight="bold", va="center")
+    ax.text(6.0, 2.1, "21 is certain (it’s past the 21 line)", fontsize=8.5, color=INK)
     ax.text(6.0, 1.55, "the 6 is estimated between the lines", fontsize=8.5, color=INK)
     ax.text(6.0, 1.0, "so it has 3 significant figures", fontsize=8.5, color=INK)
     save(fig, "meniscus")

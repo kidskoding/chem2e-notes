@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="380.53855pt" height="205.344pt" viewBox="0 0 380.53855 205.344" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="374.9904pt" height="205.344pt" viewBox="0 0 374.9904 205.344" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-15T08:10:03.009149</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -22,8 +21,8 @@
  <g id="figure_1">
   <g id="patch_1">
    <path d="M 0 205.344 
-L 380.53855 205.344 
-L 380.53855 0 
+L 374.9904 205.344 
+L 374.9904 0 
 L 0 0 
 L 0 205.344 
 z
@@ -41,7 +40,7 @@ Q 102.17304 32.8176 102.17304 37.8072
 L 102.17304 172.5264 
 Q 102.17304 177.516 107.16264 177.516 
 z
-" clip-path="url(#pc480f12e04)" style="fill: #ffffff; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#pb9479e1bea)" style="fill: #ffffff; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 186.99624 177.516 
@@ -54,7 +53,7 @@ Q 182.00664 32.8176 182.00664 37.8072
 L 182.00664 172.5264 
 Q 182.00664 177.516 186.99624 177.516 
 z
-" clip-path="url(#pc480f12e04)" style="fill: #ffffff; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#pb9479e1bea)" style="fill: #ffffff; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 266.82984 177.516 
@@ -67,27 +66,27 @@ Q 261.84024 32.8176 261.84024 37.8072
 L 261.84024 172.5264 
 Q 261.84024 177.516 266.82984 177.516 
 z
-" clip-path="url(#pc480f12e04)" style="fill: #ffffff; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#pb9479e1bea)" style="fill: #ffffff; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
     <path d="M 95.1876 41.86125 
 L 279.8028 41.86125 
-" clip-path="url(#pc480f12e04)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #5b6170; stroke-width: 0.7"/>
+" clip-path="url(#pb9479e1bea)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #5b6170; stroke-width: 0.7"/>
    </g>
    <g id="line2d_2">
     <path d="M 95.1876 98.836245 
 L 279.8028 98.836245 
-" clip-path="url(#pc480f12e04)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #5b6170; stroke-width: 0.7"/>
+" clip-path="url(#pb9479e1bea)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #5b6170; stroke-width: 0.7"/>
    </g>
    <g id="line2d_3">
     <path d="M 95.1876 132.29775 
 L 279.8028 132.29775 
-" clip-path="url(#pc480f12e04)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #5b6170; stroke-width: 0.7"/>
+" clip-path="url(#pb9479e1bea)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #5b6170; stroke-width: 0.7"/>
    </g>
    <g id="line2d_4">
     <path d="M 95.1876 168.47235 
 L 279.8028 168.47235 
-" clip-path="url(#pc480f12e04)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #ec4647; stroke-width: 0.7"/>
+" clip-path="url(#pb9479e1bea)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #ec4647; stroke-width: 0.7"/>
    </g>
    <g id="patch_5">
     <path d="M 107.6616 189.49104 
@@ -100,10 +99,10 @@ C 99.180258 175.085058 98.18136 177.496611 98.18136 180.0108
 C 98.18136 182.524989 99.180258 184.936542 100.958058 186.714342 
 C 102.735858 188.492142 105.147411 189.49104 107.6616 189.49104 
 z
-" clip-path="url(#pc480f12e04)" style="fill: #f47230; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#pb9479e1bea)" style="fill: #f47230; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #f47230" x="107.6616" y="198.7218" transform="rotate(-0 107.6616 198.7218)">Fahrenheit</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #f47230" x="107.6616" y="198.7218" transform="rotate(-0 107.6616 198.7218)">Fahrenheit</text>
    </g>
    <g id="patch_6">
     <path d="M 187.4952 189.49104 
@@ -116,10 +115,10 @@ C 179.013858 175.085058 178.01496 177.496611 178.01496 180.0108
 C 178.01496 182.524989 179.013858 184.936542 180.791658 186.714342 
 C 182.569458 188.492142 184.981011 189.49104 187.4952 189.49104 
 z
-" clip-path="url(#pc480f12e04)" style="fill: #257de0; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#pb9479e1bea)" style="fill: #257de0; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="text_2">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #257de0" x="187.4952" y="198.7218" transform="rotate(-0 187.4952 198.7218)">Celsius</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #257de0" x="187.4952" y="198.7218" transform="rotate(-0 187.4952 198.7218)">Celsius</text>
    </g>
    <g id="patch_7">
     <path d="M 267.3288 189.49104 
@@ -132,63 +131,63 @@ C 258.847458 175.085058 257.84856 177.496611 257.84856 180.0108
 C 257.84856 182.524989 258.847458 184.936542 260.625258 186.714342 
 C 262.403058 188.492142 264.814611 189.49104 267.3288 189.49104 
 z
-" clip-path="url(#pc480f12e04)" style="fill: #6a4ce2; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
+" clip-path="url(#pb9479e1bea)" style="fill: #6a4ce2; stroke: #1f2430; stroke-width: 1.2; stroke-linejoin: miter"/>
    </g>
    <g id="text_3">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #6a4ce2" x="267.3288" y="198.7218" transform="rotate(-0 267.3288 198.7218)">Kelvin</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #6a4ce2" x="267.3288" y="198.7218" transform="rotate(-0 267.3288 198.7218)">Kelvin</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="7.8696" y="44.06959" transform="rotate(-0 7.8696 44.06959)">water boils</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="7.8696" y="44.46225" transform="rotate(-0 7.8696 44.46225)">water boils</text>
    </g>
    <g id="text_5">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="116.3934" y="38.450815" transform="rotate(-0 116.3934 38.450815)">212 °F</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="116.3934" y="38.82069" transform="rotate(-0 116.3934 38.82069)">212 °F</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="196.227" y="38.450815" transform="rotate(-0 196.227 38.450815)">100 °C</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="196.227" y="38.82069" transform="rotate(-0 196.227 38.82069)">100 °C</text>
    </g>
    <g id="text_7">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="276.0606" y="38.450815" transform="rotate(-0 276.0606 38.450815)">373.15 K</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="276.0606" y="38.82069" transform="rotate(-0 276.0606 38.82069)">373.15 K</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="7.8696" y="101.044585" transform="rotate(-0 7.8696 101.044585)">body temperature</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="7.8696" y="101.390495" transform="rotate(-0 7.8696 101.390495)">body temperature</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="116.3934" y="95.42581" transform="rotate(-0 116.3934 95.42581)">98.6 °F</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="116.3934" y="95.795685" transform="rotate(-0 116.3934 95.795685)">98.6 °F</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="196.227" y="95.42581" transform="rotate(-0 196.227 95.42581)">37.0 °C</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="196.227" y="95.795685" transform="rotate(-0 196.227 95.795685)">37.0 °C</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="276.0606" y="95.42581" transform="rotate(-0 276.0606 95.42581)">310.15 K</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="276.0606" y="95.795685" transform="rotate(-0 276.0606 95.795685)">310.15 K</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="7.8696" y="134.50609" transform="rotate(-0 7.8696 134.50609)">water freezes</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="7.8696" y="134.89875" transform="rotate(-0 7.8696 134.89875)">water freezes</text>
    </g>
    <g id="text_13">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="116.3934" y="128.887315" transform="rotate(-0 116.3934 128.887315)">32 °F</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="116.3934" y="129.25719" transform="rotate(-0 116.3934 129.25719)">32 °F</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="196.227" y="128.887315" transform="rotate(-0 196.227 128.887315)">0 °C</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="196.227" y="129.25719" transform="rotate(-0 196.227 129.25719)">0 °C</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="276.0606" y="128.887315" transform="rotate(-0 276.0606 128.887315)">273.15 K</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="276.0606" y="129.25719" transform="rotate(-0 276.0606 129.25719)">273.15 K</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #ec4647" x="7.8696" y="170.68069" transform="rotate(-0 7.8696 170.68069)">same on both!</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #ec4647" x="7.8696" y="171.07335" transform="rotate(-0 7.8696 171.07335)">same on both!</text>
    </g>
    <g id="text_17">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="116.3934" y="165.061915" transform="rotate(-0 116.3934 165.061915)">−40 °F</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="116.3934" y="165.43179" transform="rotate(-0 116.3934 165.43179)">−40 °F</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="196.227" y="165.061915" transform="rotate(-0 196.227 165.061915)">−40 °C</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="196.227" y="165.43179" transform="rotate(-0 196.227 165.43179)">−40 °C</text>
    </g>
    <g id="text_19">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="276.0606" y="165.061915" transform="rotate(-0 276.0606 165.061915)">233.15 K</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="276.0606" y="165.43179" transform="rotate(-0 276.0606 165.43179)">233.15 K</text>
    </g>
    <g id="text_20">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(317.2248 65.990588)">100 °C steps</text>
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(317.2248 75.59215)">= 180 °F steps</text>
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(317.2248 85.193713)">= 100 K steps</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(317.2248 66.361275)">100 °C steps</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(317.2248 75.961775)">= 180 °F steps</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(317.2248 85.562275)">= 100 K steps</text>
    </g>
    <g id="patch_8">
     <path d="M 105.1668 177.516 
@@ -196,7 +195,7 @@ L 110.1564 177.516
 L 110.1564 98.836245 
 L 105.1668 98.836245 
 z
-" clip-path="url(#pc480f12e04)" style="fill: #f47230"/>
+" clip-path="url(#pb9479e1bea)" style="fill: #f47230"/>
    </g>
    <g id="patch_9">
     <path d="M 185.0004 177.516 
@@ -204,7 +203,7 @@ L 189.99 177.516
 L 189.99 98.836245 
 L 185.0004 98.836245 
 z
-" clip-path="url(#pc480f12e04)" style="fill: #257de0"/>
+" clip-path="url(#pb9479e1bea)" style="fill: #257de0"/>
    </g>
    <g id="patch_10">
     <path d="M 264.834 177.516 
@@ -212,12 +211,12 @@ L 269.8236 177.516
 L 269.8236 98.836245 
 L 264.834 98.836245 
 z
-" clip-path="url(#pc480f12e04)" style="fill: #6a4ce2"/>
+" clip-path="url(#pb9479e1bea)" style="fill: #6a4ce2"/>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pc480f12e04">
+  <clipPath id="pb9479e1bea">
    <rect x="2.88" y="2.88" width="369.2304" height="199.584"/>
   </clipPath>
  </defs>

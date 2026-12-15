@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="404.000631pt" height="188.712pt" viewBox="0 0 404.000631 188.712" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="397.8pt" height="188.712pt" viewBox="0 0 397.8 188.712" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-15T07:31:45.216169</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -22,8 +21,8 @@
  <g id="figure_1">
   <g id="patch_1">
    <path d="M 0 188.712 
-L 404.000631 188.712 
-L 404.000631 0 
+L 397.8 188.712 
+L 397.8 0 
 L 0 0 
 L 0 188.712 
 z
@@ -31,122 +30,122 @@ z
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 125.647191 37.11816 
-L 284.554071 37.11816 
-Q 287.690391 37.11816 287.690391 33.98184 
-L 287.690391 13.59576 
-Q 287.690391 10.45944 284.554071 10.45944 
-L 125.647191 10.45944 
-Q 122.510871 10.45944 122.510871 13.59576 
-L 122.510871 33.98184 
-Q 122.510871 37.11816 125.647191 37.11816 
+    <path d="M 119.44656 37.11816 
+L 278.35344 37.11816 
+Q 281.48976 37.11816 281.48976 33.98184 
+L 281.48976 13.59576 
+Q 281.48976 10.45944 278.35344 10.45944 
+L 119.44656 10.45944 
+Q 116.31024 10.45944 116.31024 13.59576 
+L 116.31024 33.98184 
+Q 116.31024 37.11816 119.44656 37.11816 
 z
-" clip-path="url(#pa47cdabee4)" style="fill: #1f2430; stroke: #1f2430; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#p8ff576559c)" style="fill: #1f2430; stroke: #1f2430; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
-    <path d="M 205.100631 36.8568 
-Q 138.453831 46.6578 71.807031 56.4588 
-" clip-path="url(#pa47cdabee4)" style="fill: none; stroke: #5b6170; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 198.9 36.8568 
+Q 132.2532 46.6578 65.6064 56.4588 
+" clip-path="url(#p8ff576559c)" style="fill: none; stroke: #5b6170; stroke-width: 1.1; stroke-linecap: round"/>
    </g>
    <g id="patch_4">
-    <path d="M 17.182791 80.89596 
-L 126.431271 80.89596 
-Q 129.567591 80.89596 129.567591 77.75964 
-L 129.567591 58.68036 
-Q 129.567591 55.54404 126.431271 55.54404 
-L 17.182791 55.54404 
-Q 14.046471 55.54404 14.046471 58.68036 
-L 14.046471 77.75964 
-Q 14.046471 80.89596 17.182791 80.89596 
+    <path d="M 10.98216 80.89596 
+L 120.23064 80.89596 
+Q 123.36696 80.89596 123.36696 77.75964 
+L 123.36696 58.68036 
+Q 123.36696 55.54404 120.23064 55.54404 
+L 10.98216 55.54404 
+Q 7.84584 55.54404 7.84584 58.68036 
+L 7.84584 77.75964 
+Q 7.84584 80.89596 10.98216 80.89596 
 z
-" clip-path="url(#pa47cdabee4)" style="fill: #fdeee5; stroke: #f47230; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#p8ff576559c)" style="fill: #fdeee5; stroke: #f47230; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
-    <path d="M 205.100631 36.8568 
-Q 205.100631 46.6578 205.100631 56.4588 
-" clip-path="url(#pa47cdabee4)" style="fill: none; stroke: #5b6170; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 198.9 36.8568 
+Q 198.9 46.6578 198.9 56.4588 
+" clip-path="url(#p8ff576559c)" style="fill: none; stroke: #5b6170; stroke-width: 1.1; stroke-linecap: round"/>
    </g>
    <g id="patch_6">
-    <path d="M 150.476391 80.89596 
-L 259.724871 80.89596 
-Q 262.861191 80.89596 262.861191 77.75964 
-L 262.861191 58.68036 
-Q 262.861191 55.54404 259.724871 55.54404 
-L 150.476391 55.54404 
-Q 147.340071 55.54404 147.340071 58.68036 
-L 147.340071 77.75964 
-Q 147.340071 80.89596 150.476391 80.89596 
+    <path d="M 144.27576 80.89596 
+L 253.52424 80.89596 
+Q 256.66056 80.89596 256.66056 77.75964 
+L 256.66056 58.68036 
+Q 256.66056 55.54404 253.52424 55.54404 
+L 144.27576 55.54404 
+Q 141.13944 55.54404 141.13944 58.68036 
+L 141.13944 77.75964 
+Q 141.13944 80.89596 144.27576 80.89596 
 z
-" clip-path="url(#pa47cdabee4)" style="fill: #e3f6f1; stroke: #00b894; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#p8ff576559c)" style="fill: #e3f6f1; stroke: #00b894; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
-    <path d="M 205.100631 36.8568 
-Q 271.747431 46.6578 338.394231 56.4588 
-" clip-path="url(#pa47cdabee4)" style="fill: none; stroke: #5b6170; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 198.9 36.8568 
+Q 265.5468 46.6578 332.1936 56.4588 
+" clip-path="url(#p8ff576559c)" style="fill: none; stroke: #5b6170; stroke-width: 1.1; stroke-linecap: round"/>
    </g>
    <g id="patch_8">
-    <path d="M 283.769991 80.89596 
-L 393.018471 80.89596 
-Q 396.154791 80.89596 396.154791 77.75964 
-L 396.154791 58.68036 
-Q 396.154791 55.54404 393.018471 55.54404 
-L 283.769991 55.54404 
-Q 280.633671 55.54404 280.633671 58.68036 
-L 280.633671 77.75964 
-Q 280.633671 80.89596 283.769991 80.89596 
+    <path d="M 277.56936 80.89596 
+L 386.81784 80.89596 
+Q 389.95416 80.89596 389.95416 77.75964 
+L 389.95416 58.68036 
+Q 389.95416 55.54404 386.81784 55.54404 
+L 277.56936 55.54404 
+Q 274.43304 55.54404 274.43304 58.68036 
+L 274.43304 77.75964 
+Q 274.43304 80.89596 277.56936 80.89596 
 z
-" clip-path="url(#pa47cdabee4)" style="fill: #eeeafc; stroke: #6a4ce2; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#p8ff576559c)" style="fill: #eeeafc; stroke: #6a4ce2; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #ffffff" x="205.100631" y="27.516925" transform="rotate(-0 205.100631 27.516925)">Chemical reactions in Ch. 4</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="198.9" y="27.219269" transform="rotate(-0 198.9 27.219269)">Chemical reactions in Ch. 4</text>
    </g>
    <g id="text_2">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="71.807031" y="70.979375" transform="rotate(-0 71.807031 70.979375)">Precipitation</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="65.6064" y="70.679375" transform="rotate(-0 65.6064 70.679375)">Precipitation</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 8.8px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(23.029594 93.22355)">two solutions mix and</text>
-    <text style="font-size: 8.8px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(18.588344 104.66355)">an insoluble solid forms</text>
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(23.147087 92.943737)">two solutions mix and</text>
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(20.17365 104.431862)">an insoluble solid forms</text>
    </g>
    <g id="text_4">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #f47230" x="71.807031" y="126.750642" transform="rotate(-0 71.807031 126.750642)">Ag<tspan baseline-shift="0.4em" font-size="72%">+</tspan> + Cl<tspan baseline-shift="0.4em" font-size="72%">−</tspan> → AgCl(s)</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #f47230" x="65.6064" y="126.918619" transform="rotate(-0 65.6064 126.918619)">Ag<tspan baseline-shift="0.4em" font-size="72%">+</tspan> + Cl<tspan baseline-shift="0.4em" font-size="72%">−</tspan> → AgCl(s)</text>
    </g>
    <g id="text_5">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="205.100631" y="71.948125" transform="rotate(-0 205.100631 71.948125)">Acid–base</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="198.9" y="71.680156" transform="rotate(-0 198.9 71.680156)">Acid–base</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 8.8px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(156.277819 93.22355)">an H<tspan baseline-shift="0.4em" font-size="72%">+</tspan> ion moves from</text>
-    <text style="font-size: 8.8px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(161.063506 104.66355)">the acid to the base</text>
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(156.336187 92.991862)">an H<tspan baseline-shift="0.4em" font-size="72%">+</tspan> ion moves from</text>
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(160.747187 104.383737)">the acid to the base</text>
    </g>
    <g id="text_7">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #00b894" x="205.100631" y="126.750291" transform="rotate(-0 205.100631 126.750291)">H<tspan baseline-shift="-0.25em" font-size="72%">3</tspan>O<tspan baseline-shift="0.4em" font-size="72%">+</tspan> + OH<tspan baseline-shift="0.4em" font-size="72%">−</tspan> → 2H<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>O</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #00b894" x="198.9" y="127.1664" transform="rotate(-0 198.9 127.1664)">H<tspan baseline-shift="-0.25em" font-size="72%">3</tspan>O<tspan baseline-shift="0.4em" font-size="72%">+</tspan> + OH<tspan baseline-shift="0.4em" font-size="72%">−</tspan> → 2H<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>O</text>
    </g>
    <g id="text_8">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="338.394231" y="71.948125" transform="rotate(-0 338.394231 71.948125)">Oxidation–reduction</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="332.1936" y="71.650469" transform="rotate(-0 332.1936 71.650469)">Oxidation–reduction</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 8.8px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(296.689106 92.686612)">electrons move, so</text>
-    <text style="font-size: 8.8px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(279.163356 103.748487)">oxidation numbers change</text>
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(297.309162 92.147612)">electrons move, so</text>
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(282.043225 103.53055)">oxidation numbers change</text>
    </g>
    <g id="text_10">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #6a4ce2" x="338.394231" y="126.750291" transform="rotate(-0 338.394231 126.750291)">Zn + Cu<tspan baseline-shift="0.4em" font-size="72%">2+</tspan> → Zn<tspan baseline-shift="0.4em" font-size="72%">2+</tspan> + Cu</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #6a4ce2" x="332.1936" y="127.1664" transform="rotate(-0 332.1936 127.1664)">Zn + Cu<tspan baseline-shift="0.4em" font-size="72%">2+</tspan> → Zn<tspan baseline-shift="0.4em" font-size="72%">2+</tspan> + Cu</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(173.550358 148.192306)">neutralization:</text>
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(147.158522 159.242306)">acid + base → salt + water</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(171.963633 147.926681)">neutralization:</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(147.024102 158.679181)">acid + base → salt + water</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(284.739973 148.192306)">includes combustion and</text>
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(295.409466 158.358439)">single displacement</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(286.456295 147.922033)">includes combustion and</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(296.378717 158.147931)">single displacement</text>
    </g>
    <g id="text_13">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(2.88 147.368869)">also called double displacement</text>
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(42.397031 159.242306)">or metathesis</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(7.360814 147.1484)">also called double displacement</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(40.759837 158.972033)">or metathesis</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pa47cdabee4">
-   <rect x="9.080631" y="2.88" width="392.04" height="182.952"/>
+  <clipPath id="p8ff576559c">
+   <rect x="2.88" y="2.88" width="392.04" height="182.952"/>
   </clipPath>
  </defs>
 </svg>

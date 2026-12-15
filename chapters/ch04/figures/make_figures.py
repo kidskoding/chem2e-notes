@@ -8,14 +8,19 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib import font_manager
 from matplotlib.patches import Circle, FancyArrowPatch, FancyBboxPatch, Polygon, Rectangle
 
 OUT = Path(__file__).resolve().parent
 
-# Text stays as text and is set in the book's font (New Computer Modern) when Typst places the SVG.
-# DejaVu Serif is only used here for layout metrics; see fix_svg().
+# Text stays as text and Typst sets it in New Computer Modern, so lay it out with that font's own metrics.
+# Otherwise multi-line labels, which matplotlib places line by line, land off-center or spill out of their boxes.
+# DejaVu only stands in for the Unicode sub/superscripts NCM lacks, at about the width fix_svg's tspans print them.
+for f in (OUT.parents[2] / "fonts").glob("*.otf"):
+    font_manager.fontManager.addfont(str(f))
 plt.rcParams.update({
-    "font.family": "DejaVu Serif",
+    "font.family": ["NewComputerModern10", "DejaVu Serif"],
+    "svg.hashsalt": "chem2e",
     "font.size": 10,
     "svg.fonttype": "none",
     "axes.edgecolor": "#5b6170",
@@ -90,13 +95,13 @@ def scripts(text):
 
 
 def fix_svg(path):
-    svg = path.read_text().replace("DejaVu Serif", "New Computer Modern")
+    svg = re.sub(r"NewComputerModern(10)?", "New Computer Modern", path.read_text())
     svg = re.sub(r"(<text[^>]*>)([^<]*)(</text>)", lambda m: m.group(1) + scripts(m.group(2)) + m.group(3), svg)
     path.write_text(svg)
 
 
 def save(fig, name):
-    fig.savefig(OUT / f"{name}.svg", bbox_inches="tight", pad_inches=0.04, transparent=True)
+    fig.savefig(OUT / f"{name}.svg", bbox_inches="tight", pad_inches=0.04, transparent=True, metadata={"Date": None})
     fix_svg(OUT / f"{name}.svg")
     if "--png" in sys.argv:
         fig.savefig(OUT / "_preview" / f"{name}.png", bbox_inches="tight", dpi=110, facecolor="white")
@@ -226,7 +231,7 @@ def fig_methane_particles():
 
 
 def fig_ionic_beakers():
-    fig, ax = canvas(7.4, 3.3, (0, 16), (-1.3, 5.6))
+    fig, ax = canvas(6.6, 3.3, (0, 14.3), (-1.3, 5.6))
     rng = [(0.5, 3.0), (1.3, 1.3), (2.2, 2.6), (0.8, 0.6), (2.6, 0.9), (1.7, 3.6), (0.6, 2.0), (2.5, 1.9),
            (1.5, 0.5), (1.3, 2.3)]
     # left beaker: CaCl2 + AgNO3 just mixed
@@ -234,18 +239,18 @@ def fig_ionic_beakers():
     spots = [(0.8, 3.1), (1.6, 3.3), (2.5, 3.0), (3.2, 3.3), (0.8, 2.0), (1.6, 1.9), (2.4, 2.1), (3.2, 1.9),
              (0.9, 0.8), (1.7, 0.6), (2.5, 0.9), (3.2, 0.7)]
     kinds = ["Ca", "Cl", "Ag", "NO3", "Cl", "Ag", "NO3", "Cl", "Ag", "NO3", "Cl", "Ca"]
-    style = {"Ca": ("Ca²⁺", "#8f8f8f", 0.30), "Cl": ("Cl⁻", "#3fbf4f", 0.27), "Ag": ("Ag⁺", "#9aa0ab", 0.27),
-             "NO3": ("NO₃⁻", BLUE, 0.31)}
+    style = {"Ca": ("Ca²⁺", "#8f8f8f", 0.36), "Cl": ("Cl⁻", "#3fbf4f", 0.33), "Ag": ("Ag⁺", "#9aa0ab", 0.33),
+             "NO3": ("NO₃⁻", BLUE, 0.38)}
     for (x, y), k in zip(spots, kinds):
         lab, col, r = style[k]
-        ion(ax, lab, x, y, col, r=r, fs=6.5)
+        ion(ax, lab, x, y, col, r=r, fs=7.5)
     arrow(ax, 4.3, 2.4, 5.7, 2.4, lw=2, ms=16)
     # right beaker: AgCl solid at bottom, spectators still floating
     beaker(ax, 6.3, 0, 3.4, 4.6, label="after mixing")
     for (x, y), k in zip([(6.8, 3.2), (7.7, 3.4), (8.7, 3.1), (9.2, 2.2), (7.2, 2.0), (8.2, 2.3)],
                          ["Ca", "NO3", "NO3", "Ca", "NO3", "NO3"]):
         lab, col, r = style[k]
-        ion(ax, lab, x, y, col, r=r, fs=6.5)
+        ion(ax, lab, x, y, col, r=r, fs=7.5)
     for i in range(6):
         x = 6.75 + i * 0.5
         ax.add_patch(Rectangle((x - 0.2, 0.08), 0.42, 0.42, facecolor="#f4f4f4", edgecolor=INK, lw=0.8, zorder=3))
@@ -561,8 +566,8 @@ def fig_titration_curve():
     xs = [i * 0.02 for i in range(0, 3001)]
     ys = [ph_curve(v) for v in xs]
     ax.axhspan(8.2, 10.0, color=MAGENTA, alpha=0.18, lw=0)
-    ax.text(52.5, 9.1, "phenolphthalein\nturns pink\n(pH 8.2–10)", fontsize=8, color="#b3477a", va="center",
-            ha="center", linespacing=1.2)
+    ax.text(50.5, 9.1, "phenolphthalein turns pink\n(pH 8.2–10)", fontsize=7.8, color="#b3477a", va="center",
+            ha="center", linespacing=1.1)
     ax.plot(xs, ys, color=BLUE, lw=2)
     ax.axvline(veq, color=MUTED, lw=1, ls="--")
     ax.plot([veq], [7], "o", ms=7, color=ORANGE, mec="white", mew=1.5, zorder=5)

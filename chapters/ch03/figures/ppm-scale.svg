@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="440.493438pt" height="122.184pt" viewBox="0 0 440.493438 122.184" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="418.376094pt" height="122.184pt" viewBox="0 0 418.376094 122.184" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-15T14:41:50.425536</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -22,8 +21,8 @@
  <g id="figure_1">
   <g id="patch_1">
    <path d="M 0 122.184 
-L 440.493438 122.184 
-L 440.493438 0 
+L 418.376094 122.184 
+L 418.376094 0 
 L 0 0 
 L 0 122.184 
 z
@@ -31,11 +30,11 @@ z
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 43.185328 119.304 
-L 411.465328 119.304 
-L 411.465328 2.88 
-L 43.185328 2.88 
-L 43.185328 119.304 
+    <path d="M 40.152203 119.304 
+L 408.432203 119.304 
+L 408.432203 2.88 
+L 40.152203 2.88 
+L 40.152203 119.304 
 z
 " style="fill: none"/>
    </g>
@@ -43,104 +42,104 @@ z
     <g id="xtick_1">
      <g id="line2d_1">
       <defs>
-       <path id="m3ba80e7c76" d="M 0 0 
+       <path id="m6e0d269fa2" d="M 0 0 
 L 0 3.5 
 " style="stroke: #5b6170; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m3ba80e7c76" x="80.013328" y="65.25" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+       <use xlink:href="#m6e0d269fa2" x="76.980203" y="65.25" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="80.013328" y="79.847656" transform="rotate(-0 80.013328 79.847656)">10<tspan baseline-shift="0.4em" font-size="72%">−9</tspan></text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="76.980203" y="80.31" transform="rotate(-0 76.980203 80.31)">10<tspan baseline-shift="0.4em" font-size="72%">−9</tspan></text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_2">
       <g>
-       <use xlink:href="#m3ba80e7c76" x="190.497328" y="65.25" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+       <use xlink:href="#m6e0d269fa2" x="187.464203" y="65.25" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="190.497328" y="79.847656" transform="rotate(-0 190.497328 79.847656)">10<tspan baseline-shift="0.4em" font-size="72%">−6</tspan></text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="187.464203" y="80.31" transform="rotate(-0 187.464203 80.31)">10<tspan baseline-shift="0.4em" font-size="72%">−6</tspan></text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_3">
       <g>
-       <use xlink:href="#m3ba80e7c76" x="300.981328" y="65.25" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+       <use xlink:href="#m6e0d269fa2" x="297.948203" y="65.25" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="300.981328" y="79.847656" transform="rotate(-0 300.981328 79.847656)">10<tspan baseline-shift="0.4em" font-size="72%">−3</tspan></text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="297.948203" y="80.31" transform="rotate(-0 297.948203 80.31)">10<tspan baseline-shift="0.4em" font-size="72%">−3</tspan></text>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_4">
       <g>
-       <use xlink:href="#m3ba80e7c76" x="337.809328" y="65.25" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+       <use xlink:href="#m6e0d269fa2" x="334.776203" y="65.25" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="337.809328" y="79.847656" transform="rotate(-0 337.809328 79.847656)">10<tspan baseline-shift="0.4em" font-size="72%">−2</tspan></text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="334.776203" y="80.31" transform="rotate(-0 334.776203 80.31)">10<tspan baseline-shift="0.4em" font-size="72%">−2</tspan></text>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_5">
       <g>
-       <use xlink:href="#m3ba80e7c76" x="411.465328" y="65.25" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+       <use xlink:href="#m6e0d269fa2" x="408.432203" y="65.25" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="411.465328" y="79.847656" transform="rotate(-0 411.465328 79.847656)">1</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="408.432203" y="80.31" transform="rotate(-0 408.432203 80.31)">1</text>
      </g>
     </g>
    </g>
    <g id="line2d_6">
-    <path d="M 337.809328 65.25 
-L 337.809328 46.539 
-" clip-path="url(#pc9eab1b858)" style="fill: none; stroke: #257de0; stroke-width: 1.2; stroke-linecap: square"/>
+    <path d="M 334.776203 65.25 
+L 334.776203 46.539 
+" clip-path="url(#pb097cb2e7c)" style="fill: none; stroke: #257de0; stroke-width: 1.2; stroke-linecap: square"/>
    </g>
    <g id="line2d_7">
-    <path d="M 190.497328 65.25 
-L 190.497328 46.539 
-" clip-path="url(#pc9eab1b858)" style="fill: none; stroke: #f47230; stroke-width: 1.2; stroke-linecap: square"/>
+    <path d="M 187.464203 65.25 
+L 187.464203 46.539 
+" clip-path="url(#pb097cb2e7c)" style="fill: none; stroke: #f47230; stroke-width: 1.2; stroke-linecap: square"/>
    </g>
    <g id="line2d_8">
-    <path d="M 80.013328 65.25 
-L 80.013328 46.539 
-" clip-path="url(#pc9eab1b858)" style="fill: none; stroke: #6a4ce2; stroke-width: 1.2; stroke-linecap: square"/>
+    <path d="M 76.980203 65.25 
+L 76.980203 46.539 
+" clip-path="url(#pb097cb2e7c)" style="fill: none; stroke: #6a4ce2; stroke-width: 1.2; stroke-linecap: square"/>
    </g>
    <g id="patch_3">
-    <path d="M 43.185328 65.25 
-L 411.465328 65.25 
+    <path d="M 40.152203 65.25 
+L 408.432203 65.25 
 " style="fill: none; stroke: #5b6170; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_6">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(2.88 86.3015)">fraction of</text>
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(5.823125 95.9015)">the mass</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(2.88 86.09525)">fraction of</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(5.523125 95.647125)">the mass</text>
    </g>
    <g id="text_7">
-    <text style="font-size: 8.3px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(309.13218 18.079281)">1 percent (%)</text>
-    <text style="font-size: 8.3px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(297.561461 28.039281)">1 part per hundred</text>
-    <text style="font-size: 8.3px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(312.78418 37.940273)">10 g in 1 kg</text>
+    <text style="font-size: 8.3px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(309.867125 17.864)">1 percent (%)</text>
+    <text style="font-size: 8.3px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(300.149641 27.824)">1 part per hundred</text>
+    <text style="font-size: 8.3px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(313.222141 37.734719)">10 g in 1 kg</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 8.3px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(177.289305 18.006008)">1 ppm</text>
-    <text style="font-size: 8.3px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(153.605125 28.039281)">1 part per million</text>
-    <text style="font-size: 8.3px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(164.17725 37.940273)">1 mg in 1 kg</text>
+    <text style="font-size: 8.3px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(175.936282 17.747281)">1 ppm</text>
+    <text style="font-size: 8.3px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(155.273821 27.824)">1 part per million</text>
+    <text style="font-size: 8.3px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(164.528321 37.734719)">1 mg in 1 kg</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 8.3px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(68.084024 18.079281)">1 ppb</text>
-    <text style="font-size: 8.3px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(44.399844 28.039281)">1 part per billion</text>
-    <text style="font-size: 8.3px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(54.931766 37.940273)">1 µg in 1 kg</text>
+    <text style="font-size: 8.3px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(66.601961 17.864)">1 ppb</text>
+    <text style="font-size: 8.3px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(45.9395 27.824)">1 part per billion</text>
+    <text style="font-size: 8.3px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #1f2430" transform="translate(55.194 37.734719)">1 µg in 1 kg</text>
    </g>
    <g id="text_10">
-    <text style="font-style: italic; font-size: 8.2px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="264.153328" y="104.802398" transform="rotate(-0 264.153328 104.802398)">for dilute water solutions, 1 kg is about 1 L, so 1 ppm ≈ 1 mg/L and 1 ppb ≈ 1 µg/L</text>
+    <text style="font-style: italic; font-size: 8.2px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="261.120203" y="104.9516" transform="rotate(-0 261.120203 104.9516)">for dilute water solutions, 1 kg is about 1 L, so 1 ppm ≈ 1 mg/L and 1 ppb ≈ 1 µg/L</text>
    </g>
    <g id="line2d_9">
     <defs>
-     <path id="m3cde0d4bc3" d="M 0 4 
+     <path id="m264c3b090d" d="M 0 4 
 C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
 C 3.578535 2.078319 4 1.060812 4 0 
 C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
@@ -152,13 +151,13 @@ C -2.078319 3.578535 -1.060812 4 0 4
 z
 " style="stroke: #1f2430; stroke-width: 0.6"/>
     </defs>
-    <g clip-path="url(#pc9eab1b858)">
-     <use xlink:href="#m3cde0d4bc3" x="337.809328" y="65.25" style="fill: #257de0; stroke: #1f2430; stroke-width: 0.6"/>
+    <g clip-path="url(#pb097cb2e7c)">
+     <use xlink:href="#m264c3b090d" x="334.776203" y="65.25" style="fill: #257de0; stroke: #1f2430; stroke-width: 0.6"/>
     </g>
    </g>
    <g id="line2d_10">
     <defs>
-     <path id="m2fcce4b63c" d="M 0 4 
+     <path id="m817269e4be" d="M 0 4 
 C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
 C 3.578535 2.078319 4 1.060812 4 0 
 C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
@@ -170,13 +169,13 @@ C -2.078319 3.578535 -1.060812 4 0 4
 z
 " style="stroke: #1f2430; stroke-width: 0.6"/>
     </defs>
-    <g clip-path="url(#pc9eab1b858)">
-     <use xlink:href="#m2fcce4b63c" x="190.497328" y="65.25" style="fill: #f47230; stroke: #1f2430; stroke-width: 0.6"/>
+    <g clip-path="url(#pb097cb2e7c)">
+     <use xlink:href="#m817269e4be" x="187.464203" y="65.25" style="fill: #f47230; stroke: #1f2430; stroke-width: 0.6"/>
     </g>
    </g>
    <g id="line2d_11">
     <defs>
-     <path id="m70689f7387" d="M 0 4 
+     <path id="m0f98f814f3" d="M 0 4 
 C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
 C 3.578535 2.078319 4 1.060812 4 0 
 C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
@@ -188,15 +187,15 @@ C -2.078319 3.578535 -1.060812 4 0 4
 z
 " style="stroke: #1f2430; stroke-width: 0.6"/>
     </defs>
-    <g clip-path="url(#pc9eab1b858)">
-     <use xlink:href="#m70689f7387" x="80.013328" y="65.25" style="fill: #6a4ce2; stroke: #1f2430; stroke-width: 0.6"/>
+    <g clip-path="url(#pb097cb2e7c)">
+     <use xlink:href="#m0f98f814f3" x="76.980203" y="65.25" style="fill: #6a4ce2; stroke: #1f2430; stroke-width: 0.6"/>
     </g>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pc9eab1b858">
-   <rect x="43.185328" y="2.88" width="368.28" height="116.424"/>
+  <clipPath id="pb097cb2e7c">
+   <rect x="40.152203" y="2.88" width="368.28" height="116.424"/>
   </clipPath>
  </defs>
 </svg>

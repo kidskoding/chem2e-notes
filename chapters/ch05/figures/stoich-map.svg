@@ -6,7 +6,6 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-15T14:47:28.653765</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -41,7 +40,7 @@ Q 10.069389 38.615495 10.069389 41.152926
 L 10.069389 66.104337 
 Q 10.069389 68.641768 12.606821 68.641768 
 z
-" clip-path="url(#p99c9eb2b19)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#pbe02de0884)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 154.280084 68.641768 
@@ -54,7 +53,7 @@ Q 151.742653 38.615495 151.742653 41.152926
 L 151.742653 66.104337 
 Q 151.742653 68.641768 154.280084 68.641768 
 z
-" clip-path="url(#p99c9eb2b19)" style="fill: #1f2430; stroke: #1f2430; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#pbe02de0884)" style="fill: #1f2430; stroke: #1f2430; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 331.900295 68.641768 
@@ -67,51 +66,51 @@ Q 329.362863 38.615495 329.362863 41.152926
 L 329.362863 66.104337 
 Q 329.362863 68.641768 331.900295 68.641768 
 z
-" clip-path="url(#p99c9eb2b19)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#pbe02de0884)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 77.945684 53.628632 
 Q 113.892632 53.628632 147.827118 53.628632 
-" clip-path="url(#p99c9eb2b19)" style="fill: none; stroke: #257de0; stroke-width: 1.8; stroke-linecap: round"/>
+" clip-path="url(#pbe02de0884)" style="fill: none; stroke: #257de0; stroke-width: 1.8; stroke-linecap: round"/>
     <path d="M 143.027118 51.228632 
 L 147.827118 53.628632 
 L 143.027118 56.028632 
 z
-" clip-path="url(#p99c9eb2b19)" style="fill: #257de0; stroke: #257de0; stroke-width: 1.8; stroke-linecap: round"/>
+" clip-path="url(#pbe02de0884)" style="fill: #257de0; stroke: #257de0; stroke-width: 1.8; stroke-linecap: round"/>
    </g>
    <g id="patch_6">
     <path d="M 219.618947 53.628632 
 Q 273.539368 53.628632 325.000115 53.628632 
-" clip-path="url(#p99c9eb2b19)" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: round"/>
+" clip-path="url(#pbe02de0884)" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: round"/>
     <path d="M 319.000115 50.628632 
 L 325.000115 53.628632 
 L 319.000115 56.628632 
 z
-" clip-path="url(#p99c9eb2b19)" style="fill: #f47230; stroke: #f47230; stroke-width: 2.2; stroke-linecap: round"/>
+" clip-path="url(#pbe02de0884)" style="fill: #f47230; stroke: #f47230; stroke-width: 2.2; stroke-linecap: round"/>
    </g>
    <g id="text_1">
-    <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="43.056" y="56.316913" transform="rotate(-0 43.056 56.316913)">grams of A</text>
+    <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="43.056" y="56.178632" transform="rotate(-0 43.056 56.178632)">grams of A</text>
    </g>
    <g id="text_2">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #ffffff" x="184.729263" y="57.356757" transform="rotate(-0 184.729263 57.356757)">moles of A</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="184.729263" y="57.098944" transform="rotate(-0 184.729263 57.098944)">moles of A</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="362.349474" y="56.388007" transform="rotate(-0 362.349474 56.388007)">kJ of heat</text>
+    <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="362.349474" y="57.043475" transform="rotate(-0 362.349474 57.043475)">kJ of heat</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 8.8px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #257de0" x="113.892632" y="45.170526" transform="rotate(-0 113.892632 45.170526)">÷ molar mass</text>
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #257de0" x="113.892632" y="45.170526" transform="rotate(-0 113.892632 45.170526)">÷ molar mass</text>
    </g>
    <g id="text_5">
-    <text style="font-weight: 700; font-size: 8.8px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #f47230" x="273.539368" y="45.170526" transform="rotate(-0 273.539368 45.170526)">× ΔH ÷ coefficient of A</text>
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #f47230" x="273.539368" y="45.170526" transform="rotate(-0 273.539368 45.170526)">× ΔH ÷ coefficient of A</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(220.466243 69.302987)">(from the thermochemical</text>
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(254.218118 78.694237)">equation)</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(228.074993 68.886737)">(from the thermochemical</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(256.979368 78.486737)">equation)</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p99c9eb2b19">
+  <clipPath id="pbe02de0884">
    <rect x="2.88" y="2.88" width="401.76" height="93.039158"/>
   </clipPath>
  </defs>
