@@ -6,7 +6,6 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-15T14:41:27.546992</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -31,60 +30,60 @@ z
   </g>
   <g id="axes_1">
    <g id="text_1">
-    <text style="font-size: 46px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="151.908923" y="89.345477" transform="rotate(-0 151.908923 89.345477)">Al</text>
+    <text style="font-size: 46px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="151.908923" y="91.470462" transform="rotate(-0 151.908923 91.470462)">Al</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 18px; font-family: 'New Computer Modern'; text-anchor: end; fill: #257de0" x="118.643538" y="58.119166" transform="rotate(-0 118.643538 58.119166)">27</text>
+    <text style="font-size: 18px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: end; fill: #257de0" x="118.643538" y="58.951385" transform="rotate(-0 118.643538 58.951385)">27</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 18px; font-family: 'New Computer Modern'; text-anchor: end; fill: #008a17" x="118.643538" y="107.351935" transform="rotate(-0 118.643538 107.351935)">13</text>
+    <text style="font-size: 18px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: end; fill: #008a17" x="118.643538" y="108.184154" transform="rotate(-0 118.643538 108.184154)">13</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 18px; font-family: 'New Computer Modern'; text-anchor: start; fill: #ec4647" x="185.174308" y="56.78855" transform="rotate(-0 185.174308 56.78855)">3+</text>
+    <text style="font-size: 18px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #ec4647" x="185.174308" y="57.620769" transform="rotate(-0 185.174308 57.620769)">3+</text>
    </g>
    <g id="patch_2">
-    <path d="M 73.356973 32.233591 
-Q 85.215249 40.918041 97.073524 49.602491 
+    <path d="M 70.177606 32.413037 
+Q 83.59058 41.056074 97.003554 49.699111 
 " style="fill: none; stroke: #257de0; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_5">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #257de0" transform="translate(8.202462 15.954894)">mass number (A)</text>
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #257de0" transform="translate(8.202462 26.156555)">= protons + neutrons</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #257de0" transform="translate(8.202462 16.067619)">mass number (A)</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #257de0" transform="translate(8.202462 26.828619)">= protons + neutrons</text>
    </g>
    <g id="patch_3">
-    <path d="M 71.504777 125.222073 
-Q 84.286655 115.870784 97.068532 106.519494 
+    <path d="M 68.199977 125.038773 
+Q 82.603005 115.730396 97.006032 106.422019 
 " style="fill: none; stroke: #008a17; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_6">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #008a17" transform="translate(8.202462 135.709947)">atomic number (Z)</text>
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #008a17" transform="translate(8.202462 145.912271)">= number of protons</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #008a17" transform="translate(8.202462 135.823004)">atomic number (Z)</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #008a17" transform="translate(8.202462 146.584004)">= number of protons</text>
    </g>
    <g id="patch_4">
-    <path d="M 257.267578 31.783451 
-Q 234.126474 40.915792 210.98537 50.048134 
+    <path d="M 253.157166 31.887099 
+Q 232.059052 40.940787 210.960938 49.994475 
 " style="fill: none; stroke: #ec4647; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_7">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #ec4647" transform="translate(242.390769 15.954562)">charge</text>
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #ec4647" transform="translate(242.390769 26.156887)">= protons − electrons</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #ec4647" transform="translate(242.390769 16.297385)">charge</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #ec4647" transform="translate(242.390769 26.598853)">= protons − electrons</text>
    </g>
    <g id="patch_5">
-    <path d="M 253.219532 118.481538 
-Q 211.507666 106.204181 169.795801 93.926825 
+    <path d="M 248.927289 118.409186 
+Q 209.357798 106.180951 169.788307 93.952715 
 " style="fill: none; stroke: #1f2430; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_8">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="242.390769" y="127.504955" transform="rotate(-0 242.390769 127.504955)">element symbol</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="242.390769" y="127.850865" transform="rotate(-0 242.390769 127.850865)">element symbol</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="242.390769" y="74.733231" transform="rotate(-0 242.390769 74.733231)">13 protons</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="242.390769" y="74.733231" transform="rotate(-0 242.390769 74.733231)">13 protons</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="242.390769" y="86.708769" transform="rotate(-0 242.390769 86.708769)">27 − 13 = 14 neutrons</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="242.390769" y="86.708769" transform="rotate(-0 242.390769 86.708769)">27 − 13 = 14 neutrons</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="242.390769" y="98.684308" transform="rotate(-0 242.390769 98.684308)">13 − 3 = 10 electrons</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="242.390769" y="98.684308" transform="rotate(-0 242.390769 98.684308)">13 − 3 = 10 electrons</text>
    </g>
   </g>
  </g>

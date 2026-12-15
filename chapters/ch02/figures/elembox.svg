@@ -6,7 +6,6 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-15T14:41:28.917722</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -36,56 +35,56 @@ L 123.408 120.787826
 L 123.408 15.98087 
 L 29.081739 15.98087 
 z
-" clip-path="url(#p6faae01aaf)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#p9d22463369)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
-    <text style="font-size: 14px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="76.24487" y="34.028545" transform="rotate(-0 76.24487 34.028545)">6</text>
+    <text style="font-size: 14px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="76.24487" y="34.675826" transform="rotate(-0 76.24487 34.675826)">6</text>
    </g>
    <g id="text_2">
-    <text style="font-weight: 700; font-size: 34px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="76.24487" y="73.286118" transform="rotate(-0 76.24487 73.286118)">C</text>
+    <text style="font-weight: 700; font-size: 34px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="76.24487" y="74.858087" transform="rotate(-0 76.24487 74.858087)">C</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="76.24487" y="97.184134" transform="rotate(-0 76.24487 97.184134)">carbon</text>
+    <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="76.24487" y="97.646087" transform="rotate(-0 76.24487 97.646087)">carbon</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="76.24487" y="111.5947" transform="rotate(-0 76.24487 111.5947)">12.011</text>
+    <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="76.24487" y="112.057043" transform="rotate(-0 76.24487 112.057043)">12.011</text>
    </g>
    <g id="patch_3">
-    <path d="M 137.75505 27.343914 
-Q 118.478041 28.7929 99.201032 30.241886 
+    <path d="M 137.755055 27.058087 
+Q 118.478043 28.642956 99.201032 30.227825 
 " style="fill: none; stroke: #008a17; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_5">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #008a17" x="141.749217" y="23.429557" transform="rotate(-0 141.749217 23.429557)">atomic number (number of protons)</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #008a17" x="141.749217" y="23.541717" transform="rotate(-0 141.749217 23.541717)">atomic number (number of protons)</text>
    </g>
    <g id="patch_4">
-    <path d="M 137.772768 58.232381 
-Q 118.47867 61.191526 99.184571 64.150672 
+    <path d="M 137.77571 58.002876 
+Q 118.477736 61.071572 99.179763 64.140268 
 " style="fill: none; stroke: #1f2430; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_6">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="141.749217" y="57.491818" transform="rotate(-0 141.749217 57.491818)">symbol</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="141.749217" y="57.837728" transform="rotate(-0 141.749217 57.837728)">symbol</text>
    </g>
    <g id="patch_5">
-    <path d="M 137.77201 87.985431 
-Q 118.475796 91.125215 99.179583 94.264998 
+    <path d="M 137.777518 87.753985 
+Q 118.478684 91.003862 99.17985 94.253739 
 " style="fill: none; stroke: #1f2430; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_7">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="141.749217" y="87.623486" transform="rotate(-0 141.749217 87.623486)">name</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="141.749217" y="88.016478" transform="rotate(-0 141.749217 88.016478)">name</text>
    </g>
    <g id="patch_6">
-    <path d="M 137.751523 111.040797 
-Q 118.47619 110.069191 99.200858 109.097585 
+    <path d="M 137.750047 111.225222 
+Q 118.475416 110.165939 99.200785 109.106657 
 " style="fill: none; stroke: #ec4647; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_8">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #ec4647" x="141.749217" y="116.445731" transform="rotate(-0 141.749217 116.445731)">average atomic mass (amu)</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #ec4647" x="141.749217" y="116.557891" transform="rotate(-0 141.749217 116.557891)">average atomic mass (amu)</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p6faae01aaf">
+  <clipPath id="p9d22463369">
    <rect x="2.88" y="2.88" width="301.32" height="131.008696"/>
   </clipPath>
  </defs>

@@ -6,7 +6,6 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-15T14:41:27.898740</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -35,31 +34,31 @@ z
 L 139.239242 117.225 
 L 131.055242 96.435 
 z
-" clip-path="url(#p4ccbeb92b7)" style="fill: #ec4647; stroke: #1f2430; stroke-width: 0.6; stroke-linejoin: miter"/>
+" clip-path="url(#p67a1c51755)" style="fill: #ec4647; stroke: #1f2430; stroke-width: 0.6; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
     <path d="M 23.34 94.356 
 L 350.7 94.356 
-" clip-path="url(#p4ccbeb92b7)" style="fill: none; stroke: #1f2430; stroke-width: 2.2; stroke-linecap: round"/>
+" clip-path="url(#p67a1c51755)" style="fill: none; stroke: #1f2430; stroke-width: 2.2; stroke-linecap: round"/>
    </g>
    <g id="line2d_2">
     <path d="M 84.72 99.3456 
 L 84.72 89.3664 
-" clip-path="url(#p4ccbeb92b7)" style="fill: none; stroke: #1f2430; stroke-linecap: square"/>
+" clip-path="url(#p67a1c51755)" style="fill: none; stroke: #1f2430; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
     <path d="M 187.02 99.3456 
 L 187.02 89.3664 
-" clip-path="url(#p4ccbeb92b7)" style="fill: none; stroke: #1f2430; stroke-linecap: square"/>
+" clip-path="url(#p67a1c51755)" style="fill: none; stroke: #1f2430; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
     <path d="M 289.32 99.3456 
 L 289.32 89.3664 
-" clip-path="url(#p4ccbeb92b7)" style="fill: none; stroke: #1f2430; stroke-linecap: square"/>
+" clip-path="url(#p67a1c51755)" style="fill: none; stroke: #1f2430; stroke-linecap: square"/>
    </g>
    <g id="line2d_5">
     <defs>
-     <path id="mf236bbde87" d="M 0 15 
+     <path id="mc9f11caefc" d="M 0 15 
 C 3.978047 15 7.793698 13.419505 10.606602 10.606602 
 C 13.419505 7.793698 15 3.978047 15 0 
 C 15 -3.978047 13.419505 -7.793698 10.606602 -10.606602 
@@ -71,13 +70,13 @@ C -7.793698 13.419505 -3.978047 15 0 15
 z
 " style="stroke: #1f2430; stroke-width: 0.8"/>
     </defs>
-    <g clip-path="url(#p4ccbeb92b7)">
-     <use xlink:href="#mf236bbde87" x="81.533355" y="68.5764" style="fill: #008a17; stroke: #1f2430; stroke-width: 0.8"/>
+    <g clip-path="url(#p67a1c51755)">
+     <use xlink:href="#mc9f11caefc" x="81.533355" y="68.5764" style="fill: #008a17; stroke: #1f2430; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="line2d_6">
     <defs>
-     <path id="m16028ae678" d="M 0 8 
+     <path id="m12327a6a3f" d="M 0 8 
 C 2.121625 8 4.156639 7.15707 5.656854 5.656854 
 C 7.15707 4.156639 8 2.121625 8 0 
 C 8 -2.121625 7.15707 -4.156639 5.656854 -5.656854 
@@ -89,32 +88,32 @@ C -4.156639 7.15707 -2.121625 8 0 8
 z
 " style="stroke: #1f2430; stroke-width: 0.8"/>
     </defs>
-    <g clip-path="url(#p4ccbeb92b7)">
-     <use xlink:href="#m16028ae678" x="285.83157" y="79.3872" style="fill: #00b894; stroke: #1f2430; stroke-width: 0.8"/>
+    <g clip-path="url(#p67a1c51755)">
+     <use xlink:href="#m12327a6a3f" x="285.83157" y="79.3872" style="fill: #00b894; stroke: #1f2430; stroke-width: 0.8"/>
     </g>
    </g>
    <g id="text_1">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="84.72" y="114.987125" transform="rotate(-0 84.72 114.987125)">35</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="84.72" y="115.357" transform="rotate(-0 84.72 115.357)">35</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="187.02" y="114.987125" transform="rotate(-0 187.02 114.987125)">36</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="187.02" y="115.357" transform="rotate(-0 187.02 115.357)">36</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="289.32" y="114.987125" transform="rotate(-0 289.32 114.987125)">37</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="289.32" y="115.357" transform="rotate(-0 289.32 115.357)">37</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #008a17" x="81.533355" y="34.065" transform="rotate(-0 81.533355 34.065)"><tspan baseline-shift="0.4em" font-size="72%">35</tspan>Cl: 34.969 amu, 75.76%</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #008a17" x="81.533355" y="34.065" transform="rotate(-0 81.533355 34.065)"><tspan baseline-shift="0.4em" font-size="72%">35</tspan>Cl: 34.969 amu, 75.76%</text>
    </g>
    <g id="text_5">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #00b894" x="285.83157" y="52.776" transform="rotate(-0 285.83157 52.776)"><tspan baseline-shift="0.4em" font-size="72%">37</tspan>Cl: 36.966 amu, 24.24%</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #00b894" x="285.83157" y="52.776" transform="rotate(-0 285.83157 52.776)"><tspan baseline-shift="0.4em" font-size="72%">37</tspan>Cl: 36.966 amu, 24.24%</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #ec4647" x="143.331242" y="127.74934" transform="rotate(-0 143.331242 127.74934)">balance point = average = 35.45 amu</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #ec4647" x="143.331242" y="128.091266" transform="rotate(-0 143.331242 128.091266)">balance point = average = 35.45 amu</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p4ccbeb92b7">
+  <clipPath id="p67a1c51755">
    <rect x="2.88" y="2.88" width="368.28" height="133.056"/>
   </clipPath>
  </defs>

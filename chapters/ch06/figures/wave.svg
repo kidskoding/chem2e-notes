@@ -6,7 +6,6 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-15T14:44:26.774725</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -33,47 +32,47 @@ z
    <g id="line2d_1">
     <path d="M 6.347184 65.45414 
 L 353.065631 65.45414 
-" clip-path="url(#p457372ada4)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #d9dce3"/>
+" clip-path="url(#p98aee9e207)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #d9dce3"/>
    </g>
    <g id="line2d_2">
     <path d="M 41.019029 41.387163 
 L 41.019029 35.370419 
-" clip-path="url(#p457372ada4)" style="fill: none; stroke: #5b6170; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#p98aee9e207)" style="fill: none; stroke: #5b6170; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
     <path d="M 179.706408 41.387163 
 L 179.706408 35.370419 
-" clip-path="url(#p457372ada4)" style="fill: none; stroke: #5b6170; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#p98aee9e207)" style="fill: none; stroke: #5b6170; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="patch_2">
     <path d="M 42.137063 32.963721 
 Q 110.362718 32.963721 178.588374 32.963721 
-" clip-path="url(#p457372ada4)" style="fill: none; stroke: #1f2430; stroke-linecap: round"/>
+" clip-path="url(#p98aee9e207)" style="fill: none; stroke: #1f2430; stroke-linecap: round"/>
     <path d="M 45.737063 34.763721 
 L 42.137063 32.963721 
 L 45.737063 31.163721 
 z
-" clip-path="url(#p457372ada4)" style="fill: #1f2430; stroke: #1f2430; stroke-linecap: round"/>
+" clip-path="url(#p98aee9e207)" style="fill: #1f2430; stroke: #1f2430; stroke-linecap: round"/>
     <path d="M 174.988374 31.163721 
 L 178.588374 32.963721 
 L 174.988374 34.763721 
 z
-" clip-path="url(#p457372ada4)" style="fill: #1f2430; stroke: #1f2430; stroke-linecap: round"/>
+" clip-path="url(#p98aee9e207)" style="fill: #1f2430; stroke: #1f2430; stroke-linecap: round"/>
    </g>
    <g id="patch_3">
     <path d="M 249.050097 64.336106 
 Q 249.050097 53.420651 249.050097 42.505197 
-" clip-path="url(#p457372ada4)" style="fill: none; stroke: #257de0; stroke-linecap: round"/>
+" clip-path="url(#p98aee9e207)" style="fill: none; stroke: #257de0; stroke-linecap: round"/>
     <path d="M 250.850097 60.736106 
 L 249.050097 64.336106 
 L 247.250097 60.736106 
 z
-" clip-path="url(#p457372ada4)" style="fill: #257de0; stroke: #257de0; stroke-linecap: round"/>
+" clip-path="url(#p98aee9e207)" style="fill: #257de0; stroke: #257de0; stroke-linecap: round"/>
     <path d="M 247.250097 46.105197 
 L 249.050097 42.505197 
 L 250.850097 46.105197 
 z
-" clip-path="url(#p457372ada4)" style="fill: #257de0; stroke: #257de0; stroke-linecap: round"/>
+" clip-path="url(#p98aee9e207)" style="fill: #257de0; stroke: #257de0; stroke-linecap: round"/>
    </g>
    <g id="line2d_4">
     <path d="M 6.347184 65.45414 
@@ -189,48 +188,48 @@ L 344.966535 56.820147
 L 349.59459 61.685082 
 L 353.065631 65.45414 
 L 353.065631 65.45414 
-" clip-path="url(#p457372ada4)" style="fill: none; stroke: #ec4647; stroke-width: 2.2; stroke-linecap: square"/>
+" clip-path="url(#p98aee9e207)" style="fill: none; stroke: #ec4647; stroke-width: 2.2; stroke-linecap: square"/>
    </g>
    <g id="text_1">
-    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="110.362718" y="27.191565" transform="rotate(-0 110.362718 27.191565)">one wavelength, λ</text>
+    <text style="font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="110.362718" y="27.500237" transform="rotate(-0 110.362718 27.500237)">one wavelength, λ</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: start; fill: #257de0" x="255.291029" y="55.758893" transform="rotate(-0 255.291029 55.758893)">amplitude</text>
+    <text style="font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #257de0" x="255.291029" y="56.17437" transform="rotate(-0 255.291029 56.17437)">amplitude</text>
    </g>
    <g id="text_3">
-    <text style="font-style: italic; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: end; fill: #ec4647" x="358.266408" y="11.234986" transform="rotate(-0 358.266408 11.234986)">long wavelength, low frequency, low energy</text>
+    <text style="font-style: italic; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: end; fill: #ec4647" x="358.266408" y="11.601244" transform="rotate(-0 358.266408 11.601244)">long wavelength, low frequency, low energy</text>
    </g>
   </g>
   <g id="axes_2">
    <g id="line2d_5">
     <path d="M 6.347184 169.242977 
 L 353.065631 169.242977 
-" clip-path="url(#pf0c0c412cf)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #d9dce3"/>
+" clip-path="url(#p318aa93e4e)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #d9dce3"/>
    </g>
    <g id="line2d_6">
     <path d="M 75.690874 145.176 
 L 75.690874 139.159256 
-" clip-path="url(#pf0c0c412cf)" style="fill: none; stroke: #5b6170; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#p318aa93e4e)" style="fill: none; stroke: #5b6170; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_7">
     <path d="M 131.165825 145.176 
 L 131.165825 139.159256 
-" clip-path="url(#pf0c0c412cf)" style="fill: none; stroke: #5b6170; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#p318aa93e4e)" style="fill: none; stroke: #5b6170; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="patch_4">
     <path d="M 76.808908 136.752558 
 Q 103.42835 136.752558 130.047791 136.752558 
-" clip-path="url(#pf0c0c412cf)" style="fill: none; stroke: #1f2430; stroke-linecap: round"/>
+" clip-path="url(#p318aa93e4e)" style="fill: none; stroke: #1f2430; stroke-linecap: round"/>
     <path d="M 80.408908 138.552558 
 L 76.808908 136.752558 
 L 80.408908 134.952558 
 z
-" clip-path="url(#pf0c0c412cf)" style="fill: #1f2430; stroke: #1f2430; stroke-linecap: round"/>
+" clip-path="url(#p318aa93e4e)" style="fill: #1f2430; stroke: #1f2430; stroke-linecap: round"/>
     <path d="M 126.447791 134.952558 
 L 130.047791 136.752558 
 L 126.447791 138.552558 
 z
-" clip-path="url(#pf0c0c412cf)" style="fill: #1f2430; stroke: #1f2430; stroke-linecap: round"/>
+" clip-path="url(#p318aa93e4e)" style="fill: #1f2430; stroke: #1f2430; stroke-linecap: round"/>
    </g>
    <g id="line2d_8">
     <path d="M 6.347184 169.242977 
@@ -473,21 +472,21 @@ L 351.908617 145.382354
 L 352.67996 145.198957 
 L 353.065631 145.176 
 L 353.065631 145.176 
-" clip-path="url(#pf0c0c412cf)" style="fill: none; stroke: #6a4ce2; stroke-width: 2.2; stroke-linecap: square"/>
+" clip-path="url(#p318aa93e4e)" style="fill: none; stroke: #6a4ce2; stroke-width: 2.2; stroke-linecap: square"/>
    </g>
    <g id="text_4">
-    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="103.42835" y="130.980402" transform="rotate(-0 103.42835 130.980402)">one wavelength, λ</text>
+    <text style="font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="103.42835" y="131.289074" transform="rotate(-0 103.42835 131.289074)">one wavelength, λ</text>
    </g>
    <g id="text_5">
-    <text style="font-style: italic; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: end; fill: #6a4ce2" x="358.266408" y="115.023824" transform="rotate(-0 358.266408 115.023824)">short wavelength, high frequency, high energy</text>
+    <text style="font-style: italic; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: end; fill: #6a4ce2" x="358.266408" y="115.390081" transform="rotate(-0 358.266408 115.390081)">short wavelength, high frequency, high energy</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p457372ada4">
+  <clipPath id="p98aee9e207">
    <rect x="2.88" y="2.88" width="357.12" height="90.251163"/>
   </clipPath>
-  <clipPath id="pf0c0c412cf">
+  <clipPath id="p318aa93e4e">
    <rect x="2.88" y="106.668837" width="357.12" height="90.251163"/>
   </clipPath>
  </defs>

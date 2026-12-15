@@ -8,14 +8,19 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib import font_manager
 from matplotlib.patches import Circle, FancyArrowPatch, FancyBboxPatch, Polygon, Rectangle
 
 OUT = Path(__file__).resolve().parent
 
-# Text stays as text and is set in the book's font (New Computer Modern) when Typst places the SVG.
-# DejaVu Serif is only used here for layout metrics; see fix_svg().
+# Text stays as text and Typst sets it in New Computer Modern, so lay it out with that font's own metrics.
+# Otherwise multi-line labels, which matplotlib places line by line, land off-center or spill out of their boxes.
+# DejaVu only stands in for the Unicode sub/superscripts NCM lacks, at about the width fix_svg's tspans print them.
+for f in (OUT.parents[2] / "fonts").glob("*.otf"):
+    font_manager.fontManager.addfont(str(f))
 plt.rcParams.update({
-    "font.family": "DejaVu Serif",
+    "font.family": ["NewComputerModern10", "DejaVu Serif"],
+    "svg.hashsalt": "chem2e",
     "font.size": 10,
     "svg.fonttype": "none",
     "axes.edgecolor": "#5b6170",
@@ -94,13 +99,13 @@ def scripts(text):
 
 
 def fix_svg(path):
-    svg = path.read_text().replace("DejaVu Serif", "New Computer Modern")
+    svg = re.sub(r"NewComputerModern(10)?", "New Computer Modern", path.read_text())
     svg = re.sub(r"(<text[^>]*>)([^<]*)(</text>)", lambda m: m.group(1) + scripts(m.group(2)) + m.group(3), svg)
     path.write_text(svg)
 
 
 def save(fig, name):
-    fig.savefig(OUT / f"{name}.svg", bbox_inches="tight", pad_inches=0.04, transparent=True)
+    fig.savefig(OUT / f"{name}.svg", bbox_inches="tight", pad_inches=0.04, transparent=True, metadata={"Date": None})
     fix_svg(OUT / f"{name}.svg")
     if "--png" in sys.argv:
         fig.savefig(OUT / "_preview" / f"{name}.png", bbox_inches="tight", dpi=110, facecolor="white")
@@ -757,7 +762,7 @@ def fig_hund():
 
 
 def fig_ptable_blocks():
-    fig, ax = canvas(7.0, 4.4, (-0.9, 18.2), (-10.6, 1.9))
+    fig, ax = canvas(7.0, 4.1, (-0.9, 18.2), (-10.2, 1.2))
     soft = {"s": "#d6e6fa", "p": "#fde0d0", "d": "#ccefe6", "f": "#e1d9f8"}
     edge = {"s": BLUE, "p": ORANGE, "d": AQUA, "f": VIOLET}
     for z in range(1, 119):
@@ -769,14 +774,14 @@ def fig_ptable_blocks():
         ax.text(x + 0.5, y + 0.24, str(z), ha="center", va="center", fontsize=4.8, color=MUTED)
     for p in range(1, 8):
         ax.text(-0.25, -p + 0.5, str(p), ha="right", va="center", fontsize=8, color=MUTED)
-    for (x0, x1, lab, b, ytop) in ((0, 2, "s block: ns", "s", 1.15), (2, 12, "d block: (n−1)d", "d", -2.85),
+    for (x0, x1, lab, b, ytop) in ((0, 2, "s block: ns", "s", 0.25), (2, 12, "d block: (n−1)d", "d", -2.85),
                                    (12, 17, "p block: np", "p", -0.85)):
         ax.plot([x0 + 0.05, x0 + 0.05, x1 - 0.05, x1 - 0.05], [ytop - 0.15, ytop, ytop, ytop - 0.15], color=edge[b],
                 lw=1.1)
         ax.text((x0 + x1) / 2, ytop + 0.1, lab, ha="center", va="bottom", fontsize=8.5, color=edge[b])
-    ax.text(10.0, -10.25, "f block: (n−2)f", ha="center", va="center", fontsize=8.5, color=edge["f"])
-    ax.text(1.9, -8.9, "lanthanides", ha="right", va="center", fontsize=7.5, color=MUTED)
-    ax.text(1.9, -9.9, "actinides", ha="right", va="center", fontsize=7.5, color=MUTED)
+    ax.text(10.0, -9.85, "f block: (n−2)f", ha="center", va="center", fontsize=8.5, color=edge["f"])
+    ax.text(1.9, -7.9, "lanthanides", ha="right", va="center", fontsize=7.5, color=MUTED)
+    ax.text(1.9, -8.9, "actinides", ha="right", va="center", fontsize=7.5, color=MUTED)
     save(fig, "ptable-blocks")
 
 
