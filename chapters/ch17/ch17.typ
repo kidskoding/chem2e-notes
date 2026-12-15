@@ -22,8 +22,6 @@ The big ideas in this chapter are *galvanic cells* (redox reactions making elect
 
 == Review of Redox Chemistry
 
-Everything in this chapter is a redox reaction, so let's go back over the Chapter 4 stuff first.
-
 A *redox reaction* is any reaction where one or more elements change oxidation number. One thing loses electrons and another thing gains them, at the same time.
 
 - *Oxidation* - losing electrons. The oxidation number goes *up*
@@ -125,7 +123,7 @@ If you put a copper wire in a silver nitrate solution, silver crystals start gro
 
 The blue is the #ce("Cu^2+") going into the solution. This reaction is spontaneous, but all the energy just comes out as a little bit of heat, since the electrons jump directly from Cu atoms to #ce("Ag^+") ions right on the surface of the wire.
 
-The trick is to *separate* the two halves so the electrons can't jump across directly. Put the copper in one beaker and the silver ions in another, and connect them with a wire. Now the only way for the electrons to get from the Cu to the #ce("Ag^+") is through the wire, and electrons moving through a wire is an electric current. This setup is shown in @fig17-galvanic.
+To use that energy, we *separate* the two halves so the electrons can't jump across directly. Put the copper in one beaker and the silver ions in another, and connect them with a wire. Now the only way for the electrons to get from the Cu to the #ce("Ag^+") is through the wire, and electrons moving through a wire is an electric current. This setup is shown in @fig17-galvanic.
 
 #fig("figures/galvanic.svg", [A galvanic cell made from copper and silver. Copper is oxidized at the anode, the electrons go through the wire to the silver cathode, and #ce("Ag^+") is reduced there. Ions move through the salt bridge to keep each beaker neutral], width: 95%) <fig17-galvanic>
 
@@ -255,7 +253,7 @@ Both values are the *reduction* potentials straight from the table. You don't fl
 
 That's exactly what the voltmeter reads.
 
-One thing to watch out for: in the overall reaction the silver half-reaction is multiplied by 2 (#ce("2Ag^+ + 2e^- -> 2Ag")), but you do *NOT* multiply its $E^degree$ by 2. A potential is energy *per coulomb*, so it doesn't matter how many electrons there are. It's like how the temperature of a cup of water doesn't double when you pour in a second cup.
+In the overall reaction the silver half-reaction is multiplied by 2 (#ce("2Ag^+ + 2e^- -> 2Ag")), but you do *NOT* multiply its $E^degree$ by 2. A potential is energy *per coulomb*, so it doesn't matter how many electrons there are. It's like how the temperature of a cup of water doesn't double when you pour in a second cup.
 
 *Ex.* What's #Ecell for the nickel and cobalt reaction from 17.1?
 
@@ -311,7 +309,7 @@ This also explains which metals dissolve in acid. Any metal with a *negative* $E
 
 == Potential, Free Energy, and Equilibrium
 
-By now we have three different ways to say whether a reaction is spontaneous: the sign of #Ecell from this chapter, the sign of $Delta G^degree$ from Chapter 16, and the size of K from Chapter 13. They're all really saying the same thing, and this section connects them.
+By now we have three different ways to say whether a reaction is spontaneous: the sign of #Ecell from this chapter, the sign of $Delta G^degree$ from Chapter 16, and the size of K from Chapter 13. They're all really saying the same thing.
 
 === E° and ΔG°
 
@@ -326,7 +324,7 @@ $ Delta G^degree = -n F E^degree_"cell" $
 - $n$ - the moles of electrons transferred in the balanced equation (the number that cancels when you add the half-reactions)
 - $F$ - 96,485 C/mol #ce("e^-"), and remember that 1 C·V = 1 J
 
-The minus sign is the important part. A positive #Ecell gives a negative $Delta G^degree$, so they agree: both say "spontaneous". @tab17-signs has all three side by side.
+Because of the minus sign, a positive #Ecell gives a negative $Delta G^degree$, so they agree: both say "spontaneous". @tab17-signs has all three side by side.
 
 #figure(
   table(
@@ -488,7 +486,7 @@ A *fuel cell* is a galvanic cell where the reactants are fed in constantly from 
 #rxn("O2(g) + 4H^+(aq) + 4e^- -> 2H2O(g)")
 ]
 
-The overall reaction is #ce("2H2(g) + O2(g) -> 2H2O(g)"), and it makes about 1.2 V. The only product is water, so there's no pollution at the cell itself. Fuel cells also turn more of the reaction's energy into useful work than an engine that burns the fuel, because burning loses a lot of the energy as heat. The catch is that the electrodes need expensive catalysts (like platinum), and hydrogen is hard to store.
+The overall reaction is #ce("2H2(g) + O2(g) -> 2H2O(g)"), and it makes about 1.2 V. The only product is water, so there's no pollution at the cell itself. Fuel cells also turn more of the reaction's energy into useful work than an engine that burns the fuel, because burning loses a lot of the energy as heat. But the electrodes need expensive catalysts (like platinum), and hydrogen is hard to store.
 
 #figure(
   table(
@@ -513,7 +511,7 @@ The overall reaction is #ce("2H2(g) + O2(g) -> 2H2O(g)"), and it makes about 1.2
 
 The Statue of Liberty is made of copper, and it was originally a shiny reddish-brown. In the air, the copper slowly oxidized, first to red #ce("Cu2O") and then to black CuO. Then those reacted with #ce("CO2"), water and sulfur pollution in the air to make green and blue copper compounds like #ce("Cu2CO3(OH)2") and #ce("Cu4SO4(OH)6"). That green coating is called a *patina*.
 
-The cool thing is that the patina actually protects the copper underneath. It sticks to the surface and keeps air and water off the metal, so the corrosion stops. A metal that protects itself with a coating like this is *passivated*.
+The patina actually protects the copper underneath. It sticks to the surface and keeps air and water off the metal, so the corrosion stops. A metal that protects itself with a coating like this is *passivated*.
 
 ==== Rusting of Iron
 

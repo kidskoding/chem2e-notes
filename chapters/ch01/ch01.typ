@@ -300,7 +300,7 @@ This setup is drawn in @fig1-displace. The iron pushes 4.0 mL of water out of th
 
 #fig("figures/displace.svg", [Finding the volume of a piece of iron by water displacement. The water level rises by 4.0 mL, which is the volume of the iron], width: 80%) <fig1-displace>
 
-Let's do one more. A piece of wood with a mass of 1.95 g is held just under the water, and the water level rises by 3.0 mL. Its density is 1.95 g / 3.0 mL = #ans[0.65 g/mL]. That's less than 1.00 g/mL, so when you let go of it, the wood floats.
+A piece of wood with a mass of 1.95 g is held just under the water, and the water level rises by 3.0 mL. Its density is 1.95 g / 3.0 mL = #ans[0.65 g/mL]. That's less than 1.00 g/mL, so when you let go of it, the wood floats.
 
 == Measurement Uncertainty, Accuracy, and Precision
 

@@ -10,7 +10,7 @@
 
 = Kinetics
 
-Up until now we've only asked two questions about a reaction: what does it make, and how much of it? This chapter asks a new one, which is *how fast?* Some reactions are basically instant, like an explosion or two solutions of ions making a precipitate. Others take forever. Iron rusts over years, and the diamond in a ring is technically turning into graphite, just so slowly that nobody will ever see it happen. *Chemical kinetics* is the study of how fast reactions go and why.
+Up until now we've only asked two questions about a reaction: what does it make, and how much of it? The new question is *how fast?* Some reactions are basically instant, like an explosion or two solutions of ions making a precipitate. Others take forever. Iron rusts over years, and the diamond in a ring is technically turning into graphite, just so slowly that nobody will ever see it happen. *Chemical kinetics* is the study of how fast reactions go and why.
 
 The chapter goes in this order. First we define a reaction rate and learn how to measure one. Then we look at the things that make a reaction faster or slower. After that we write rate laws, which connect the rate to concentrations, and integrated rate laws, which tell us how much is left after some amount of time. Then we explain *why* reactions have the speeds they do with collision theory and activation energy. Last, we look at the actual steps a reaction takes (its mechanism) and at catalysts, which speed reactions up without getting used up.
 
@@ -26,7 +26,7 @@ $ "rate" = -(Delta [A])/(Delta t) $
 
 The minus sign is there because [A] is *going down*, so Δ[A] is negative, and we want rates to be positive numbers. For a product the concentration goes up, so there's no minus sign.
 
-Let's do a real one. Hydrogen peroxide breaks down into water and oxygen:
+For example, hydrogen peroxide breaks down into water and oxygen:
 
 #rxn("2 H2O2(aq) -> 2 H2O(l) + O2(g)")
 
@@ -112,11 +112,11 @@ At 500 s, the #ce("NH3") is going down at 1.94 × 10#super[−6] M/s. #ce("N2") 
 
 == Factors Affecting Reaction Rates <sec12-factors>
 
-There are five main things that change how fast a reaction goes. Every one of them comes back to the same idea we'll prove in @sec12-collision: *molecules have to run into each other to react*. Anything that makes them collide more often, or hit harder, speeds the reaction up.
+There are five main things that change how fast a reaction goes. Every one of them works because of the same idea we'll prove in @sec12-collision: *molecules have to run into each other to react*. Anything that makes them collide more often, or hit harder, speeds the reaction up.
 
 === The Chemical Nature of the Reacting Substances
 
-Some substances just react faster than others. Sodium and iron both react with the oxygen in air, but sodium turns into a white crust within seconds of being cut, while iron takes days or years to rust. It comes down to which bonds have to break and which ones form, and how easily the atoms give up or share electrons.
+Some substances just react faster than others. Sodium and iron both react with the oxygen in air, but sodium turns into a white crust within seconds of being cut, while iron takes days or years to rust. It depends on which bonds have to break and which ones form, and how easily the atoms give up or share electrons.
 
 In general, reactions between ions in water are really fast, because no bonds have to break. The ions just have to find each other. When strong covalent bonds have to break, reactions are usually slower.
 
@@ -269,7 +269,7 @@ Look at the units on k in the last two examples. They're different! The rate alw
   caption: [Units of the rate constant for each overall order. For overall order x, the units are L#super[x−1] mol#super[1−x] s#super[−1]],
 ) <tab12-units>
 
-This is actually a useful shortcut. If a problem just gives you k, you can tell the overall order from its units. A k in s#super[−1] means a first-order reaction.
+If a problem just gives you k, you can tell the overall order from its units. A k in s#super[−1] means a first-order reaction.
 
 == Integrated Rate Laws
 
@@ -452,7 +452,7 @@ Everything from this section is put together in @tab12-summary. *This table is o
 
 == Collision Theory <sec12-collision>
 
-Now we explain *why* all of these rate patterns happen. The explanation is called *collision theory*, and it has three main ideas:
+*Collision theory* explains *why* all of these rate patterns happen, and it has three main ideas:
 
 #block(breakable: false)[
 + Atoms, molecules or ions have to *collide* to react. So anything that makes collisions happen more often (higher concentration, more surface area) speeds up the reaction
@@ -487,7 +487,7 @@ So why does temperature matter so much? At any temperature, the molecules don't 
 
 #fig("figures/mb.svg", [The fraction of molecules with each kinetic energy. The shaded area is the fraction with enough energy to react. (a) A lower $E_a$ lets more of them react. (b) A higher temperature gives more of them enough energy], width: 95%) <fig12-mb>
 
-This is why the rate goes up so much with temperature. It's not mostly because the collisions happen more often. It's because a much bigger fraction of them are strong enough to get over the hill.
+This is why the rate goes up so much with temperature. The collisions do happen more often, but mostly it's because a much bigger fraction of them are strong enough to get over the hill.
 
 All of this is put together in the *Arrhenius equation*:
 
@@ -573,7 +573,7 @@ For example, ozone breaks down into oxygen, #ce("2 O3(g) -> 3 O2(g)"), in two st
 
 Adding the steps gives the overall equation. The O atom made in step 1 gets used up in step 2, so it cancels and is an intermediate.
 
-The big difference between an elementary step and an overall equation is this: *for an elementary step, you CAN write the rate law straight from the coefficients.* An elementary step is exactly what collides, so if two particles have to collide, the rate depends on both of their concentrations. (This only works for elementary steps, never for an overall equation!)
+Unlike an overall equation, *for an elementary step, you CAN write the rate law straight from the coefficients.* An elementary step is exactly what collides, so if two particles have to collide, the rate depends on both of their concentrations. (This only works for elementary steps, never for an overall equation!)
 
 === Unimolecular Elementary Reactions
 
@@ -655,7 +655,7 @@ What rate law does it predict?
 
 == Catalysis <sec12-catalysis>
 
-We said a catalyst speeds up a reaction without getting used up. Now we can say *how*. A catalyst gives the reaction a different mechanism with a lower activation energy. The catalyst gets used in one step and made again in a later step, so overall there's just as much of it at the end as at the start.
+A catalyst speeds up a reaction by giving it a different mechanism with a lower activation energy. The catalyst gets used in one step and made again in a later step, so overall there's just as much of it at the end as at the start.
 
 You can see this in @fig12-catalyst. Without the catalyst, there's one tall hill. With the catalyst, the reaction takes a different path through two smaller hills, and the tallest one is a lot lower than the original. Lower $E_a$ means more collisions have enough energy to react, so the reaction is faster.
 
@@ -731,7 +731,7 @@ The catalysts can be "poisoned" by lead, which sticks to the metal and blocks th
 - *Substrate* - the molecule an enzyme acts on
 - *Active site* - the pocket on the enzyme where the substrate binds and the reaction happens
 
-Enzymes are amazing catalysts. They can make reactions go millions of times faster, and each one usually only works on one specific substrate. The catalase that broke down #ce("H2O2") on a cut back in the second section is an enzyme.
+Enzymes can make reactions go millions of times faster, and each one usually only works on one specific substrate. The catalase that broke down #ce("H2O2") on a cut back in the second section is an enzyme.
 
 There are two models for how a substrate fits into an enzyme, compared in @fig12-enzyme:
 

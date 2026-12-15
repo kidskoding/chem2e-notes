@@ -21,7 +21,7 @@
 
 = Advanced Theories of Covalent Bonding
 
-In Chapter 7 we drew Lewis structures and used VSEPR to predict the shapes of molecules. That works really well, but it never actually says *why* two atoms sharing electrons hold together, or what the shared electrons are doing. This chapter answers that with two models. *Valence bond theory* says a bond is two atomic orbitals overlapping, and it gives us hybrid orbitals and σ and π bonds. *Molecular orbital theory* says the electrons in a molecule live in orbitals that spread over the whole molecule, and it explains things valence bond theory can't, like why liquid oxygen sticks to a magnet.
+In Chapter 7 we drew Lewis structures and used VSEPR to predict the shapes of molecules. That works really well, but it never actually says *why* two atoms sharing electrons hold together, or what the shared electrons are doing. Two models answer that. *Valence bond theory* says a bond is two atomic orbitals overlapping, and it gives us hybrid orbitals and σ and π bonds. *Molecular orbital theory* says the electrons in a molecule live in orbitals that spread over the whole molecule, and it explains things valence bond theory can't, like why liquid oxygen sticks to a magnet.
 
 Both are just models. Neither one is "the right one", and chemists use whichever one explains the thing they're looking at more easily.
 
@@ -32,7 +32,7 @@ Both are just models. Neither one is "the right one", and chemists use whichever
 - *Bond length* - the distance between the two nuclei when the energy is as low as it gets
 - *Bond energy* - the energy it takes to break the bond (the depth of the energy well)
 
-The best way to see how a bond forms is to follow two hydrogen atoms as they get closer, which is exactly what @fig8-h2curve does. When the atoms are far apart, they don't interact at all, so the energy is zero. As they move closer, each electron starts feeling the other atom's nucleus, the 1s orbitals start to overlap, and the energy drops. At 74 pm the energy hits its lowest point, −436 kJ/mol. That's the H–H bond! If we push them even closer, the two nuclei (both positive) start repelling each other, and the energy shoots up.
+To see how a bond forms, follow two hydrogen atoms as they get closer in @fig8-h2curve. When the atoms are far apart, they don't interact at all, so the energy is zero. As they move closer, each electron starts feeling the other atom's nucleus, the 1s orbitals start to overlap, and the energy drops. At 74 pm the energy hits its lowest point, −436 kJ/mol. That's the H–H bond! If we push them even closer, the two nuclei (both positive) start repelling each other, and the energy shoots up.
 
 #fig("figures/h2-curve.svg", [Energy of two H atoms as the distance between them changes. The bottom of the well is the H–H bond: the bond length is 74 pm, and it takes 436 kJ/mol to pull the atoms apart again], width: 90%) <fig8-h2curve>
 
@@ -88,13 +88,13 @@ These are the rules hybrid orbitals follow:
 - Hybrid orbitals make σ bonds or hold lone pairs. They *don't* make π bonds
 - Leftover p orbitals that didn't get mixed in are the ones that make π bonds
 
-The five sets of hybrid orbitals we use are in @fig8-shapes. Their shapes are exactly the electron-pair geometries from Chapter 7, and that's not a coincidence. Hybridization is how valence bond theory explains the shapes VSEPR predicts.
+The five sets of hybrid orbitals we use are in @fig8-shapes. Their shapes are exactly the electron-pair geometries from Chapter 7, because hybridization is how valence bond theory explains the shapes VSEPR predicts.
 
 #fig("figures/hybrid-shapes.svg", [The five sets of hybrid orbitals and the geometry each one makes. These match the VSEPR electron-pair geometries for 2, 3, 4, 5 and 6 electron regions], width: 88%) <fig8-shapes>
 
 === sp Hybridization
 
-Let's start with beryllium chloride, #ce("BeCl2"). As a gas, it's a linear molecule with a 180° Cl–Be–Cl angle. Be is 1s#super[2] 2s#super[2], so its 2s orbital is full and its 2p orbitals are empty, and it doesn't have any half-filled orbitals to bond with.
+Take beryllium chloride, #ce("BeCl2"). As a gas, it's a linear molecule with a 180° Cl–Be–Cl angle. Be is 1s#super[2] 2s#super[2], so its 2s orbital is full and its 2p orbitals are empty, and it doesn't have any half-filled orbitals to bond with.
 
 When Be bonds, its 2s orbital mixes with one 2p orbital and makes two *sp hybrid orbitals*. Each sp orbital is lopsided: a big lobe on one side and a tiny lobe on the other. That's because the 2s orbital adds to one lobe of the p orbital and cancels the other one. In @fig8-spmix you can see this happen. Mixing "s + p" gives a hybrid pointing right, and mixing "s − p" gives one pointing left, so the two sp orbitals point exactly opposite ways, 180° apart.
 
@@ -104,7 +104,7 @@ Be's two valence electrons go one into each sp orbital (that's the left panel of
 
 #fig("figures/hyb-energy.svg", [Orbital energy diagrams for hybridization. Be mixes its 2s with one 2p (sp), B with two 2p (sp#super[2]) and C with all three 2p (sp#super[3]). The hybrids sit between the 2s and 2p in energy, and any p orbitals not used stay behind], width: 98%) <fig8-hybenergy>
 
-Hybridizing isn't something an isolated atom does by itself. It only makes sense when the atom is bonding, because the energy released by making the bonds is what pays for it.
+An atom only hybridizes when it's bonding, because the energy released by making the bonds is what pays for it.
 
 === sp#super[2] Hybridization
 
@@ -168,7 +168,7 @@ We never have to figure out hybridization from scratch, because the number of el
 + #ce("SO2"). The Lewis structure has one S=O, one S–O and one lone pair on S. 2 bonds + 1 lone pair = 3 regions (the double bond counts once!), so S is #ans[sp#super[2]]
 + #ce("I3^-"). The central I has 2 bonds and 3 lone pairs, which is 5 regions, so it's #ans[sp#super[3]d]. The three lone pairs sit around the middle of the trigonal bipyramid, and the two bonds point up and down, which is why #ce("I3^-") is linear
 
-Hybridization isn't just for central atoms. Any atom with more than one electron region can be described this way.
+Non-central atoms get a hybridization too. Any atom with more than one electron region can be described this way.
 
 *Ex.* Give the hybridization of each C and each O in acetic acid, #ce("CH3COOH") (the acid in vinegar). The Lewis structure has a #ce("CH3") group bonded to a C that has a double bond to one O and a single bond to an OH.
 
@@ -183,9 +183,9 @@ Hybridization isn't just for central atoms. Any atom with more than one electron
 
 == Multiple Bonds
 
-Now we can finally see what a double or triple bond looks like using hybrid orbitals. The trick is the leftover p orbitals.
+Now we can finally see what a double or triple bond looks like using hybrid orbitals: the leftover p orbitals make the extra bonds.
 
-Let's start with ethene, #ce("C2H4") (#ce("H2C=CH2")). Each carbon has three electron regions (two C–H bonds and the C=C), so each one is sp#super[2]. The three sp#super[2] orbitals on each C make three σ bonds: two to H atoms and one to the other C. All of these σ bonds lie in one flat plane.
+Take ethene, #ce("C2H4") (#ce("H2C=CH2")). Each carbon has three electron regions (two C–H bonds and the C=C), so each one is sp#super[2]. The three sp#super[2] orbitals on each C make three σ bonds: two to H atoms and one to the other C. All of these σ bonds lie in one flat plane.
 
 Each C still has one 2p orbital that wasn't hybridized, with one electron in it. That p orbital points straight up and down, perpendicular to the plane. The two p orbitals are right next to each other and parallel, so they overlap side by side and make a π bond, as shown in @fig8-ethene. So the C=C double bond is one σ bond (sp#super[2] + sp#super[2]) and one π bond (p + p).
 
@@ -217,7 +217,7 @@ A double bond also can't twist. Around a single bond, the two ends spin freely, 
 
 #fig("figures/rotation.svg", [Why double bonds don't rotate. The π bond needs the two p orbitals to be parallel, so twisting one carbon 90° breaks the π bond], width: 90%) <fig8-rotation>
 
-Resonance from Chapter 7 makes more sense with π bonds. Benzene, #ce("C6H6"), has two resonance structures with alternating single and double bonds. Each C has 3 regions, so all six carbons are sp#super[2], and the ring is flat. Every C has one leftover p orbital sticking up and down. Those six p orbitals are all parallel and right next to each other, so each one overlaps with *both* of its neighbors, not just one.
+Resonance from Chapter 7 makes more sense with π bonds. Benzene, #ce("C6H6"), has two resonance structures with alternating single and double bonds. Each C has 3 regions, so all six carbons are sp#super[2], and the ring is flat. Every C has one leftover p orbital sticking up and down. Those six p orbitals are all parallel and right next to each other, so each one overlaps with *both* of its neighbors.
 
 This means the 6 π electrons aren't stuck in three separate double bonds. They're spread out (*delocalized*) over all six carbons, in a ring of density above the plane and another ring below it, as shown in @fig8-benzene. That's why all six C–C bonds in benzene are the same length (139 pm), somewhere between a single and a double bond. It's also why benzene is often drawn as a hexagon with a circle in it.
 
@@ -271,7 +271,7 @@ The 2p orbitals combine in two ways, as shown in @fig8-mo2p. The two p orbitals 
 
 #align(center, ans[#ppx (π antibonding) orbital])
 
-The two theories are summed up in @tab8-compare. MO theory is better at describing what the electrons are doing, but valence bond theory is easier to use for shapes and big molecules. So we use both.
+The two theories are summed up in @tab8-compare. MO theory is better at describing what the electrons are doing, but valence bond theory is easier to use for shapes and big molecules.
 
 #figure(
   table(
@@ -332,7 +332,7 @@ You only need to remember the one swap: #sp and #pp trade places between N and O
 
 ==== The Diatomic Molecules of the Second Period
 
-Now let's finally fix oxygen. Each O has 6 valence electrons, so #ce("O2") has 12. We use the right-hand order (no s–p mixing) and fill from the bottom, as shown in @fig8-o2.
+Now we can finally fix oxygen. Each O has 6 valence electrons, so #ce("O2") has 12. We use the right-hand order (no s–p mixing) and fill from the bottom, as shown in @fig8-o2.
 
 #fig("figures/o2-mo.svg", [Valence MO diagram for #ce("O2"). The last two electrons go into the two #ppx orbitals one at a time (Hund's rule), so #ce("O2") has two unpaired electrons and is paramagnetic], width: 85%) <fig8-o2>
 

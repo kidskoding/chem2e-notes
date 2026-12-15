@@ -45,7 +45,7 @@ A good way to picture it is two jugglers throwing clubs back and forth. Each one
 
 ==== Physical Equilibria
 
-Equilibrium isn't only for chemical reactions. Phase changes are reversible too. If you put liquid bromine in a sealed tube, some of it evaporates:
+Phase changes are reversible too, so they reach equilibrium just like chemical reactions do. If you put liquid bromine in a sealed tube, some of it evaporates:
 
 #rxn("Br2(l) <=> Br2(g)")
 
@@ -53,7 +53,7 @@ At first the gas builds up. But the more vapor there is, the faster it condenses
 
 == Equilibrium Constants
 
-Now we need a way to put a number on "how far" a reaction goes before it reaches equilibrium. That number is the equilibrium constant, K.
+The equilibrium constant, K, puts a number on "how far" a reaction goes before it reaches equilibrium.
 
 ==== The Reaction Quotient
 
@@ -81,7 +81,7 @@ When the reaction is at equilibrium, Q has one specific value, and that value is
 
 $ Q_c = K_c "(only at equilibrium)" $
 
-The cool thing is that K is the same no matter what you start with. You can start with all reactants, all products or some random mix, and once it hits equilibrium, Q always comes out to the same K (at a given temperature). The only thing that changes K is the *temperature*.
+K is the same no matter what you start with. You can start with all reactants, all products or some random mix, and once it hits equilibrium, Q always comes out to the same K (at a given temperature). The only thing that changes K is the *temperature*.
 
 Technically K doesn't have units. It's really built from ratios to a standard concentration (1 M), so the units cancel out. You just plug in the molarities and write the number.
 
@@ -107,14 +107,14 @@ The size of K tells you what the equilibrium mixture looks like. Since products 
     [$10^(-3) < K < 10^3$], [a good amount of both reactants and products], [#ce("H2 + I2 <=> 2 HI"), $K = 50.0$],
     [$K < 10^(-3)$], [mostly reactants (barely reacts)], [#ce("N2 + O2 <=> 2 NO"), $K = 4.1 times 10^(-4)$ at 2000 °C],
   ),
-  caption: [What the size of K tells you. The cutoffs are rules of thumb, not exact lines],
+  caption: [What the size of K tells you. The cutoffs are only rules of thumb],
 ) <tab13-magnitude>
 
 K only tells you *where* the reaction ends up, not *how fast* it gets there. A reaction can have a huge K and still be really slow. That's kinetics (Chapter 12), which is a totally separate question.
 
 ==== Predicting the Direction of a Reaction
 
-This is where Q gets Very Useful. If you know K and you know the concentrations right now, you can calculate Q and compare it to K to find out which way the reaction has to go to reach equilibrium. The reaction always moves to make Q equal to K, as shown in @fig13-q-k.
+Q is Very Useful here. If you know K and you know the concentrations right now, you can calculate Q and compare it to K to find out which way the reaction has to go to reach equilibrium. The reaction always moves to make Q equal to K, as shown in @fig13-q-k.
 
 - *Q < K* - there's too much reactant and not enough product, so the reaction goes *forward* (shifts right, toward products)
 - *Q > K* - there's too much product, so the reaction goes in *reverse* (shifts left, toward reactants)
@@ -187,7 +187,7 @@ If $Delta n = 0$ (same number of gas moles on both sides), then $K_P = K_c$.
 + Plug into the formula:
   $ K_P = K_c (R T)^(Delta n) = (0.28)(96.26)^(-2) = #ans[$3.0 times 10^(-5)$] $
 
-The negative $Delta n$ is the part that's easy to mess up. A negative exponent means you *divide* by $(R T)^2$, so $K_P$ is way smaller than $K_c$ here.
+The negative $Delta n$ is easy to mess up. A negative exponent means you *divide* by $(R T)^2$, so $K_P$ is way smaller than $K_c$ here.
 
 === Heterogeneous Equilibria
 
@@ -351,7 +351,7 @@ Heat it up and it shifts right, toward more brown #ce("NO2"). Cool it down (like
 
 === Effect of a Catalyst
 
-A catalyst speeds up a reaction by giving it a different path with a lower activation energy. The important part is that it lowers the energy hill by the *same amount in both directions*, as shown in @fig13-catalyst. So the forward and reverse reactions both speed up by the same factor.
+A catalyst speeds up a reaction by giving it a different path with a lower activation energy. It lowers the energy hill by the *same amount in both directions*, as shown in @fig13-catalyst. So the forward and reverse reactions both speed up by the same factor.
 
 #fig("figures/catalyst.svg", [The energy diagram for a reaction with and without a catalyst. The catalyst lowers the activation energy for both the forward and the reverse reaction, and ΔH stays the same], width: 80%) <fig13-catalyst>
 
@@ -396,13 +396,13 @@ The US makes about two billion pounds of ammonia a year this way, mostly for fer
 
 == Equilibrium Calculations
 
-Now for the math. Almost every equilibrium problem is one of three kinds: find K from concentrations, find one missing concentration from K, or find all the equilibrium concentrations from the starting ones. The tool for the last two is the *ICE table*.
+Almost every equilibrium problem is one of three kinds: find K from concentrations, find one missing concentration from K, or find all the equilibrium concentrations from the starting ones. The tool for the last two is the *ICE table*.
 
 ==== Relative Changes in Concentration
 
 - *ICE table* - a table with a row for the #strong[I]nitial concentrations, the #strong[C]hange in each one, and the #strong[E]quilibrium concentrations
 
-The key to the C row is that the changes aren't random. They have to follow the *coefficients* of the balanced equation. If one thing changes by x, everything else changes by x times its coefficient, with a minus sign for whatever gets used up and a plus sign for whatever gets made.
+The changes in the C row have to follow the *coefficients* of the balanced equation. If one thing changes by x, everything else changes by x times its coefficient, with a minus sign for whatever gets used up and a plus sign for whatever gets made.
 
 *Ex.* For #ce("C2H2(g) + 2 Br2(g) <=> C2H2Br4(g)"), the change in #ce("[C2H2]") is −x. What are the changes for #ce("Br2") and #ce("C2H2Br4")?
 
@@ -445,18 +445,18 @@ You can always check this kind of answer by plugging everything back into K. $(3
 
 === Calculation of Equilibrium Concentrations from Initial Concentrations
 
-This is the big one. You know K and where you start, and you want everything at equilibrium. The steps are:
+You know K and where you start, and you want everything at equilibrium. The steps are:
 
 + If the starting mixture has both reactants and products, calculate Q and compare it to K to find out which way it goes. That tells you which side gets −x and which gets +x
 + Make an ICE table, with the C row following the coefficients
 + Plug the E row into the K expression and solve for x
 + Use x to get every equilibrium concentration, then check by plugging them back into K
 
-The hard part is step 3. Depending on the problem, there are three ways the algebra goes.
+Step 3 takes the most work. Depending on the problem, there are three ways the algebra goes.
 
 ==== Perfect Squares
 
-Sometimes both sides of the K expression are perfect squares, and you can just take the square root of both sides. No quadratic needed.
+Sometimes both sides of the K expression are perfect squares, and you can just take the square root of both sides, so you don't need the quadratic formula.
 
 *Ex.* For #ce("CH3CO2H + C2H5OH <=> CH3CO2C2H5 + H2O") (acetic acid + ethanol make ethyl acetate + water, all dissolved in a solvent), $K_c = 4.0$. A mixture starts with 0.15 M of each reactant and 0.40 M of each product. What are the equilibrium concentrations?
 

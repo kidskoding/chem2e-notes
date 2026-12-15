@@ -23,7 +23,7 @@ Chapter 13 set up the equilibrium tools (K, Q, ICE tables, Le Châtelier) and Ch
 - *Lewis acids and bases* - reactions where an electron pair gets shared, including metal ions grabbing onto molecules to make *complex ions*
 - *Coupled equilibria* - two or more equilibria that share a species, so one of them pushes the other one along
 
-Nothing here is a brand new kind of math. It's still "write the K expression, set up an ICE table, solve for x". The new part is knowing what the K means for each reaction type.
+The math is the same as before: "write the K expression, set up an ICE table, solve for x". You just need to know what the K means for each reaction type.
 
 == Precipitation and Dissolution
 
@@ -295,7 +295,7 @@ If a solution has two ions that both precipitate with the same reagent, they don
 
 $ #ans[AgCl precipitates first] $
 
-This one surprises a lot of people. AgBr has the way smaller $K_"sp"$, so you'd expect it to come out first. But there's 1000 times more #ce("Cl^-") in the solution, and that more than makes up for it. As shown in @fig15-selective, once #ce("[Ag^+]") passes $1.6 times 10^(-9)$ M only AgCl forms, and AgBr doesn't join in until $5.0 times 10^(-9)$ M.
+AgBr has the way smaller $K_"sp"$, so you'd expect it to come out first. But there's 1000 times more #ce("Cl^-") in the solution, and that more than makes up for it. As shown in @fig15-selective, once #ce("[Ag^+]") passes $1.6 times 10^(-9)$ M only AgCl forms, and AgBr doesn't join in until $5.0 times 10^(-9)$ M.
 
 #fig("figures/selective.svg", [What precipitates as #ce("AgNO3") is added to a solution with 0.10 M #ce("Cl^-") and 0.00010 M #ce("Br^-"). AgCl starts first because there's so much more #ce("Cl^-")], width: 86%) <fig15-selective>
 
@@ -484,7 +484,7 @@ Calcium carbonate (limestone, marble, seashells, chalk) has $K_"sp" = 8.7 times 
 #rxn("CaCO3(s) <=> Ca^2+(aq) + CO3^2-(aq)")
 #rxn("CO3^2-(aq) + H3O^+(aq) <=> HCO3^-(aq) + H2O(l)")
 
-As shown in @fig15-coupled, the second reaction eats the #ce("CO3^2-") from the first one, so the first one keeps shifting right and more solid dissolves. With enough acid, the #ce("HCO3^-") picks up another #ce("H^+") to make #ce("H2CO3"), which falls apart into #ce("CO2") and water. The #ce("CO2") bubbles out of the solution, which pulls everything even further to the right. That's the fizz.
+As shown in @fig15-coupled, the second reaction eats the #ce("CO3^2-") from the first one, so the first one keeps shifting right and more solid dissolves. With enough acid, the #ce("HCO3^-") picks up another #ce("H^+") to make #ce("H2CO3"), which falls apart into #ce("CO2") and water. The #ce("CO2") bubbles out of the solution (that's the fizz), which pulls everything even further to the right.
 
 #fig("figures/coupled.svg", [Calcium carbonate dissolving in acid. Each reaction uses up a product of the one above it, so all three keep shifting right and the solid keeps dissolving. The second and third reactions are the reverse of the ionizations of carbonic acid, so their K's are $1 \/ K_(a 2)$ and $1 \/ K_(a 1)$], width: 88%) <fig15-coupled>
 

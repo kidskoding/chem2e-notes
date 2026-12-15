@@ -465,7 +465,7 @@ If your percent yield comes out *over* 100%, something went wrong. Usually the p
 
 == Quantitative Chemical Analysis
 
-This section uses stoichiometry to figure out how much of something is in a sample. There are three methods: titration, gravimetric analysis and combustion analysis.
+Quantitative analysis uses stoichiometry to figure out how much of something is in a sample. There are three methods: titration, gravimetric analysis and combustion analysis.
 
 === Titration
 

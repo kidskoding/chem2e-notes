@@ -18,7 +18,7 @@
 
 = Nuclear Chemistry
 
-Every chapter so far has been about *electrons*. Bonds, redox, acids and bases all come down to electrons moving around, and the nucleus just sits in the middle and never changes. A carbon atom stays a carbon atom no matter what reaction it's in. This chapter is the exception. *Nuclear chemistry* is about reactions that change the nucleus itself, so one element actually turns into a different element.
+Every chapter so far has been about *electrons*. Bonds, redox, acids and bases are all just electrons moving around, and the nucleus just sits in the middle and never changes. A carbon atom stays a carbon atom no matter what reaction it's in. This chapter is the exception. *Nuclear chemistry* is about reactions that change the nucleus itself, so one element actually turns into a different element.
 
 The plan for the chapter is in six steps. First we look at what holds a nucleus together and why some nuclei are stable and others aren't. Then we learn how to write and balance nuclear equations. Then we go through the different ways unstable nuclei break down, and how fast they do it (half-lives, which is first-order kinetics from Chapter 12 again). After that we get to the big energy stuff: making new elements, fission and fusion. Last, we look at how radioactive isotopes get used in medicine and everyday life, and what radiation does to the body.
 
@@ -56,9 +56,9 @@ Both numbers are in the $10^17$ range, which is exactly why a neutron star count
 
 ==== The Strong Nuclear Force
 
-Here's the weird part. A nucleus has a bunch of protons packed right next to each other, and they're all positive. Like charges repel, and at $10^(-15)$ m that repulsion is huge. So why doesn't every nucleus just fly apart?
+A nucleus has a bunch of protons packed right next to each other, and they're all positive. Like charges repel, and at $10^(-15)$ m that repulsion is huge. So why doesn't every nucleus just fly apart?
 
-Something stronger holds it together: the *strong nuclear force*. It's one of the four fundamental forces (the others are gravity, electromagnetism and the weak nuclear force). It pulls nucleons together, protons and neutrons alike, and it's way stronger than the electrostatic repulsion. The catch is that it only works over really short distances, around $10^(-15)$ m, so basically only between nucleons that are touching. Past that, it drops to almost nothing. Keep that in mind, because it's the reason big nuclei get unstable.
+Something stronger holds it together: the *strong nuclear force*. It's one of the four fundamental forces (the others are gravity, electromagnetism and the weak nuclear force). It pulls nucleons together, protons and neutrons alike, and it's way stronger than the electrostatic repulsion. But it only works over really short distances, around $10^(-15)$ m, so basically only between nucleons that are touching. Past that, it drops to almost nothing. Keep that in mind, because it's the reason big nuclei get unstable.
 
 === Nuclear Binding Energy
 
@@ -157,7 +157,7 @@ The bigger this number, the more tightly each nucleon is held, so the *more stab
 
 #align(center)[#ans[8.79 MeV per nucleon, about 24% more than helium-4 (7.07 MeV per nucleon)]]
 
-If you do this for a bunch of nuclides and plot it, you get the curve in @fig21-binding, and it's one of the most important graphs in this whole chapter.
+If you do this for a bunch of nuclides and plot it, you get the curve in @fig21-binding.
 
 #fig("figures/binding.svg", [Binding energy per nucleon vs. mass number. It rises fast for light nuclei, peaks around iron-56, and then slowly drops for heavy nuclei. Any change that moves a nucleus toward the peak releases energy, so light nuclei release energy by fusing and heavy ones release energy by splitting], width: 86%) <fig21-binding>
 
@@ -214,7 +214,7 @@ In a chemical reaction we balance *atoms*. In a nuclear reaction the atoms thems
 + *The mass numbers (top numbers) add up to the same total on both sides*
 + *The charges (bottom numbers) add up to the same total on both sides*
 
-That's it. And since every particle has both numbers, if we know everything in the equation except one thing, we can solve for its A and Z, and then Z tells us which element it is from the periodic table.
+Since every particle has both numbers, if we know everything in the equation except one thing, we can solve for its A and Z, and then Z tells us which element it is from the periodic table.
 
 For example, in 1919 Ernest Rutherford shot alpha particles at nitrogen-14 and got a proton and something else out. Tops: 14 + 4 = 18, so the other product has A = 17. Bottoms: 7 + 2 = 9, so it has Z = 8, which is oxygen:
 
@@ -289,13 +289,11 @@ Rutherford figured out the first three kinds of radiation by sending them betwee
   caption: [The five main types of radioactive decay and how each one changes the mass number and atomic number of the nucleus],
 ) <tab21-decay>
 
-Let's go through each one.
-
-*Alpha decay.* The nucleus throws out an alpha particle (2 protons and 2 neutrons), so A drops by 4 and Z drops by 2. This mostly happens to really heavy nuclei, because it's the fastest way to lose a lot of mass and a lot of protons at once:
+*Alpha decay:* The nucleus throws out an alpha particle (2 protons and 2 neutrons), so A drops by 4 and Z drops by 2. This mostly happens to really heavy nuclei, because it's the fastest way to lose a lot of mass and a lot of protons at once:
 
 $ #nuc("210", "84", "Po") -> #nuc("206", "82", "Pb") + #al $
 
-*Beta decay.* There are no electrons sitting in a nucleus, so where does the beta particle come from? A *neutron turns into a proton and an electron*, and the electron gets shot out. One less neutron and one more proton means A stays the same and Z goes up by 1:
+*Beta decay:* There are no electrons sitting in a nucleus, so where does the beta particle come from? A *neutron turns into a proton and an electron*, and the electron gets shot out. One less neutron and one more proton means A stays the same and Z goes up by 1:
 
 $ #ne -> #pr + #el $
 
@@ -303,17 +301,17 @@ $ #nuc("131", "53", "I") -> #nuc("131", "54", "Xe") + #el $
 
 That's exactly what a nucleus with too many neutrons needs. It moves it down and to the right in @fig21-band, back toward the band.
 
-*Positron emission.* This is the opposite. A *proton turns into a neutron and a positron*, and the positron gets shot out. A stays the same and Z goes down by 1, which is what a nucleus with too many protons needs:
+*Positron emission:* This is the opposite. A *proton turns into a neutron and a positron*, and the positron gets shot out. A stays the same and Z goes down by 1, which is what a nucleus with too many protons needs:
 
 $ #nuc("15", "8", "O") -> #nuc("15", "7", "N") + #po $
 
-*Electron capture.* Another fix for too many protons. The nucleus pulls in one of its *own* inner-shell electrons (usually from the 1s orbital), and that electron combines with a proton to make a neutron. Same result as positron emission: A stays the same and Z goes down by 1:
+*Electron capture:* Another fix for too many protons. The nucleus pulls in one of its *own* inner-shell electrons (usually from the 1s orbital), and that electron combines with a proton to make a neutron. Same result as positron emission: A stays the same and Z goes down by 1:
 
 $ #nuc("40", "19", "K") + #el -> #nuc("40", "18", "Ar") $
 
 When an electron gets pulled out of the 1s orbital, it leaves a hole, and an electron from a higher shell drops down to fill it. That drop gives off an X-ray, so electron capture usually comes with X-rays.
 
-*Gamma emission.* After a decay, the daughter nucleus is often left in an *excited state* (higher energy than normal), which we mark with a star. It calms down by giving off a gamma ray. Nothing about A or Z changes, the nucleus just loses energy, so gamma rays usually come along with other kinds of decay:
+*Gamma emission:* After a decay, the daughter nucleus is often left in an *excited state* (higher energy than normal), which we mark with a star. It calms down by giving off a gamma ray. Nothing about A or Z changes, the nucleus just loses energy, so gamma rays usually come along with other kinds of decay:
 
 $ #nuc("60", "28", "Ni")^* -> #nuc("60", "28", "Ni") + #ga $
 
@@ -503,7 +501,7 @@ and that's our $N_0$. This is how we know the Earth is about 4.5 billion years o
 
 #align(center)[#ans[about 1.7 billion years old]]
 
-We had to change grams to moles here because the parent and daughter have different masses. Counting nuclei is what matters, not grams.
+We had to change grams to moles here because the parent and daughter have different masses, and the equation counts nuclei.
 
 *Ex.* A rock has $6.14 times 10^(-4)$ g of Rb-87 and $3.51 times 10^(-5)$ g of Sr-87, and all of the Sr-87 came from Rb-87 decay. How old is it?
 
@@ -517,7 +515,7 @@ $ t = -1/(1.41 times 10^(-11) "y"^(-1)) ln (6.14 times 10^(-4))/(6.49 times 10^(
 
 == Transmutation and Nuclear Energy <sec21-energy>
 
-Up to now the nucleus did all the changing on its own. In this section *we* change it, either by building new nuclei or by splitting and fusing them to get energy out.
+Up to now the nucleus did all the changing on its own. Now *we* change it, either by building new nuclei or by splitting and fusing them to get energy out.
 
 === Synthesis of Nuclides
 
@@ -525,7 +523,7 @@ Turning one nuclide into another is called *nuclear transmutation*. Radioactive 
 
 $ #nuc("14", "7", "N") + #al -> #nuc("17", "8", "O") + #pr $
 
-The hard part is getting the particle into the nucleus. A positive particle like an alpha or a proton gets pushed away by the positive nucleus, so it has to be going really fast to make it in. That's what *particle accelerators* do: they use electric and magnetic fields to speed charged particles up in a vacuum before smashing them into a target. The biggest one is the Large Hadron Collider at CERN, a 27 km ring that got particles going almost the speed of light and found the Higgs boson in 2012. Neutrons are easier, since they have no charge and don't get pushed away at all. They usually come from a nuclear reactor or from other decays.
+Getting the particle into the nucleus is hard. A positive particle like an alpha or a proton gets pushed away by the positive nucleus, so it has to be going really fast to make it in. That's what *particle accelerators* do: they use electric and magnetic fields to speed charged particles up in a vacuum before smashing them into a target. The biggest one is the Large Hadron Collider at CERN, a 27 km ring that got particles going almost the speed of light and found the Higgs boson in 2012. Neutrons are easier, since they have no charge and don't get pushed away at all. They usually come from a nuclear reactor or from other decays.
 
 Every element past uranium (Z = 92) is called a *transuranium element*, and the ones we have were basically all made this way. The first was neptunium in 1940, made by hitting uranium-238 with neutrons. The U-239 it makes beta decays into neptunium, and that beta decays into plutonium:
 
@@ -594,7 +592,7 @@ So a kilogram of U-235 gives about 2.4 million times as much energy as a kilogra
 
 ==== Chain Reactions and Critical Mass
 
-The big thing about fission is that *one neutron goes in, but two or three come out*. If each of those neutrons hits another U-235 nucleus, those fissions make even more neutrons, and so on. That's a *chain reaction*, shown in @fig21-chain.
+In fission, *one neutron goes in, but two or three come out*. If each of those neutrons hits another U-235 nucleus, those fissions make even more neutrons, and so on. That's a *chain reaction*, shown in @fig21-chain.
 
 #fig("figures/chain.svg", [A fission chain reaction. One neutron splits a U-235 nucleus, which releases 3 neutrons. Each of those can split another U-235, so the number of fissions grows 1 → 3 → 9 → 27, as long as enough neutrons hit more uranium instead of escaping], width: 92%) <fig21-chain>
 
@@ -608,7 +606,7 @@ A material that can keep a chain reaction going, like U-235 or Pu-239, is called
 
 ==== Fission Reactors
 
-A nuclear power plant uses a *controlled* chain reaction, kept right at critical so it makes a steady amount of heat. That heat boils water, the steam spins a turbine, and the turbine turns a generator, just like a coal plant except for where the heat comes from. Every fission reactor has five main parts, and OpenStax goes through them one at a time: the fuel, a moderator, a coolant, control rods, and a shield and containment system.
+A nuclear power plant uses a *controlled* chain reaction, kept right at critical so it makes a steady amount of heat. That heat boils water, the steam spins a turbine, and the turbine turns a generator, just like a coal plant except for where the heat comes from. Every fission reactor has five main parts: the fuel, a moderator, a coolant, control rods, and a shield and containment system.
 
 === Nuclear Fuels
 
@@ -638,7 +636,7 @@ A running reactor gives off a lot of radiation, so it has three layers of shield
 
 ==== Nuclear Accidents
 
-Each of the three big accidents came down to the cooling failing:
+In each of the three big accidents, the cooling failed:
 
 - *Three Mile Island (Pennsylvania, 1979)* - a cooling failure overheated the core and part of it melted. The zirconium around the fuel pellets reacted with steam, #ce("Zr(s) + 2 H2O(g) -> ZrO2(s) + 2 H2(g)"), and some radioactive krypton and xenon gas had to be let out. The containment building kept almost all of the heavy radioactive material in
 - *Chernobyl (Ukraine, 1986)* - during an unauthorized test with the safety systems turned off, the chain reaction ran out of control. This reactor had no containment building, and its graphite moderator caught fire and spread radioactive material over much of Europe. Over 200 workers and firefighters got acute radiation sickness and at least 32 died soon after. Estimates are that about 4000 more people will eventually die of cancers from it
@@ -680,7 +678,7 @@ Nobody has a fusion reactor that makes more electricity than the whole plant use
 
 == Uses of Radioisotopes
 
-Radioactive isotopes have the same chemistry as the stable isotopes of the same element. A molecule doesn't care if its carbon is C-12 or C-14. The difference is that a radioactive atom *announces where it is* every time it decays. That's what almost every use comes down to: either we follow the radiation to see where something went, or we use the radiation's energy to do something, like kill cells.
+Radioactive isotopes have the same chemistry as the stable isotopes of the same element. A molecule doesn't care if its carbon is C-12 or C-14. The difference is that a radioactive atom *announces where it is* every time it decays. Almost every use works one of two ways: either we follow the radiation to see where something went, or we use the radiation's energy to do something, like kill cells.
 
 ==== Radioactive Tracers
 
@@ -736,7 +734,7 @@ Radioisotopes show up in a lot of places outside of medicine:
 
 == Biological Effects of Radiation
 
-The same energy that makes radioisotopes useful also makes them dangerous. This section is about how radiation hurts living things, how we measure it, and how much is too much.
+The same energy that makes radioisotopes useful also makes them dangerous.
 
 === Ionizing and Nonionizing Radiation
 

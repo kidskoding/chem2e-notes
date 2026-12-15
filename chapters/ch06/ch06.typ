@@ -27,7 +27,7 @@ Light is one kind of *electromagnetic radiation*: energy that travels through sp
 - *Amplitude* - the height of the wave from the middle line. For light, a bigger amplitude means brighter light
 - *Speed of light (c)* - every electromagnetic wave moves at the same speed in a vacuum, $c = 2.998 times 10^8$ m/s
 
-All of these are labeled in @fig6-wave. Since every kind of light moves at the same speed, a long wave has to pass by less often (low frequency), and a short wave passes by more often (high frequency). That gives us the first equation of this chapter:
+All of these are labeled in @fig6-wave. Since every kind of light moves at the same speed, a long wave has to pass by less often (low frequency), and a short wave passes by more often (high frequency). That gives us this equation:
 
 $ c = lambda nu $
 
@@ -82,11 +82,11 @@ $ E = h nu $
 - *Quantum* - the smallest chunk of energy that can be absorbed or given off at a certain frequency (plural: quanta)
 - *Quantized* - only allowed to have certain values, with nothing in between
 
-To understand this better, let's use a concrete example: a staircase versus a ramp. On a ramp you can stand at any height. On a staircase you can only stand on a step, never between two steps. Planck said energy works like a staircase. This idea that energy is quantized is the start of *quantum theory*, and it's the theme of this whole chapter.
+Think of a staircase versus a ramp. On a ramp you can stand at any height. On a staircase you can only stand on a step, never between two steps. Planck said energy works like a staircase. This idea that energy is quantized is the start of *quantum theory*.
 
 === The Photoelectric Effect
 
-The second big problem was the *photoelectric effect*: when light shines on a metal, it can knock electrons out of it. The weird part is which light works. As shown in @fig6-photoelectric, red light doesn't knock out any electrons, even if it's super bright. Violet light kicks electrons out right away, even if it's dim.
+The second big problem was the *photoelectric effect*: when light shines on a metal, it can knock electrons out of it. But not all light works. As shown in @fig6-photoelectric, red light doesn't knock out any electrons, even if it's super bright. Violet light kicks electrons out right away, even if it's dim.
 
 - *Threshold frequency (ν#sub[0])* - the lowest frequency of light that can knock an electron out of a certain metal. Below it, nothing comes out, no matter how bright the light is
 
@@ -122,7 +122,7 @@ This is the black dot on the graph in @fig6-photoelectric. Red light at 700 nm w
 
 === Line Spectra
 
-The last piece of the puzzle is what happens when you run electricity through a gas, like in a neon sign. The gas glows, but if you split that light with a prism, you don't get a full rainbow. You only get a few sharp, bright lines.
+The third problem is what happens when you run electricity through a gas, like in a neon sign. The gas glows, but if you split that light with a prism, you don't get a full rainbow. You only get a few sharp, bright lines.
 
 - *Continuous spectrum* - every wavelength in a range, with no gaps (like white light from the Sun or a light bulb)
 - *Line spectrum* - only a few specific wavelengths, with dark gaps in between. Each element has its own pattern, so it works like a fingerprint
@@ -237,7 +237,7 @@ where $m$ is the mass and $v$ is the speed. For anything big, the wavelength is 
 
 The electron's wavelength is a few times the size of an atom. The baseball's is about $10^(-19)$ times the size of a *proton*, so we'll never see a baseball act like a wave.
 
-Thinking of the electron as a wave also explains Bohr's allowed orbits. To understand this better, let's use a concrete example: a guitar string. As shown on the left of @fig6-standing, a string that's pinned down at both ends can only vibrate in certain ways, with a whole number of half-waves fitting between the ends. These are called *standing waves*, and the points that don't move at all are called *nodes*.
+Thinking of the electron as a wave also explains Bohr's allowed orbits. Picture a guitar string. As shown on the left of @fig6-standing, a string that's pinned down at both ends can only vibrate in certain ways, with a whole number of half-waves fitting between the ends. These are called *standing waves*, and the points that don't move at all are called *nodes*.
 
 #fig("figures/standing.svg", [Left: a string pinned at both ends can only hold whole numbers of half-waves. Right: an electron wave around a nucleus has to line up with itself, so only certain sizes (and energies) are allowed], width: 95%) <fig6-standing>
 
@@ -251,7 +251,7 @@ $ Delta x dot Delta p >= h / (4 pi) $
 
 - *Heisenberg uncertainty principle* - you can't know both the exact position ($x$) and the exact momentum ($p = m v$) of a particle at the same time. The more exactly you pin down one, the less exactly you can know the other
 
-This is the final nail in the Bohr model's coffin. An electron can't be moving in a neat circle with an exact path, because that would mean knowing exactly where it is and how fast it's moving at every moment. So instead of orbits, we can only talk about *where the electron is likely to be*.
+This is why the Bohr model can't be right. An electron can't be moving in a neat circle with an exact path, because that would mean knowing exactly where it is and how fast it's moving at every moment. So instead of orbits, we can only talk about *where the electron is likely to be*.
 
 === The Quantum–Mechanical Model of an Atom
 
@@ -357,7 +357,7 @@ What this means in practice is that each orbital can hold *at most two electrons
 
 Now we can put electrons into atoms. The *electron configuration* of an atom lists which orbitals its electrons are in.
 
-To understand this better, let's use a concrete example: sulfur, which has 16 electrons.
+Take sulfur, which has 16 electrons.
 
 #align(center)[#ec("1s2 2s2 2p6 3s2 3p4")]
 
@@ -476,7 +476,7 @@ A few transition metals don't follow the diagonal rule. The two you need to know
 
 == Periodic Variations in Element Properties
 
-Now that we know where the electrons are, we can explain the trends on the periodic table. Almost every trend comes down to one question: *how strongly does the nucleus pull on the outer electrons?*
+Now that we know where the electrons are, we can explain the trends on the periodic table. Almost every trend depends on *how strongly the nucleus pulls on the outer electrons*.
 
 === Variation in Covalent Radius
 
@@ -487,7 +487,7 @@ An outer electron doesn't feel the full charge of the nucleus, because the inner
 - *Shielding* - inner (core) electrons blocking outer electrons from the full nuclear charge
 - *Effective nuclear charge ($Z_"eff"$)* - the charge an outer electron actually feels. $Z_"eff" = Z - S$, where Z is the number of protons and S is the amount of shielding
 
-To understand this better, let's use a concrete example: sodium's valence electron. As shown in @fig6-shielding, sodium's nucleus has +11, but the 10 core electrons sit between it and the 3s electron. If they shielded perfectly, the 3s electron would only feel about +1. (The real number is a bit higher, around +2.5, because the 3s electron spends a little of its time close to the nucleus, inside the core.)
+Take sodium's valence electron. As shown in @fig6-shielding, sodium's nucleus has +11, but the 10 core electrons sit between it and the 3s electron. If they shielded perfectly, the 3s electron would only feel about +1. (The real number is a bit higher, around +2.5, because the 3s electron spends a little of its time close to the nucleus, inside the core.)
 
 #fig("figures/shielding.svg", [Shielding in sodium. The 10 core electrons block most of the +11 nuclear charge, so the 3s electron feels a much weaker effective charge], width: 85%) <fig6-shielding>
 
@@ -567,7 +567,7 @@ There are two dips that break the trend in every period, and both come from elec
 
 Each electron you remove is harder than the one before, because the ion is getting more and more positive. But it's not a smooth climb. There's a huge jump once you run out of valence electrons and have to start pulling from the core. That's because a core electron is in a lower shell, much closer to the nucleus, and barely shielded at all.
 
-The exact numbers are in @tab6-succ. Sodium jumps after 1 electron, magnesium after 2 and aluminum after 3, which matches their valence electrons. This is the real reason Na makes #ce("Na^+"), Mg makes #ce("Mg^2+") and Al makes #ce("Al^3+"), and never more than that!
+The exact numbers are in @tab6-succ. Sodium jumps after 1 electron, magnesium after 2 and aluminum after 3, which matches their valence electrons. This is why Na makes #ce("Na^+"), Mg makes #ce("Mg^2+") and Al makes #ce("Al^3+"), and never more than that!
 
 #figure(
   table(
@@ -612,7 +612,7 @@ The exceptions in @fig6-ea come from configurations again, just like the dips in
 
 === Summary of the Trends
 
-Everything in this section is pulled together in @tab6-trends. If you remember just one thing, remember that small atoms hold their electrons tighter. Radius goes one way, and ionization energy and electron affinity go the other.
+Everything in this section is pulled together in @tab6-trends. Small atoms hold their electrons tighter, so radius goes one way, and ionization energy and electron affinity go the other.
 
 #figure(
   table(

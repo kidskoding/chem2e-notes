@@ -16,7 +16,7 @@
 
 This chapter is all about energy, and mostly about heat. Every reaction from Chapter 4 either gives off heat or takes it in. Burning gas in a stove gives off heat, a hand warmer gets hot because iron is rusting inside it, and an instant cold pack gets cold because a salt dissolving in it takes heat in. *Thermochemistry* is the part of chemistry that measures how much heat goes in or out.
 
-The chapter has three parts. First we figure out what energy and heat actually are and how to calculate heat from a temperature change. Then we measure the heat of a reaction with a calorimeter. Last, we use *enthalpy* to predict the heat of reactions we never even ran, which is where Hess's law comes in.
+First we figure out what energy and heat actually are and how to calculate heat from a temperature change. Then we measure the heat of a reaction with a calorimeter. Last, we use *enthalpy* to predict the heat of reactions we never even ran, which is where Hess's law comes in.
 
 == Energy Basics
 
@@ -28,7 +28,7 @@ The chapter has three parts. First we figure out what energy and heat actually a
 - *Kinetic energy (KE)* - energy of motion. $"KE" = 1/2 m v^2$, so heavier and faster things have more of it
 - *Potential energy (PE)* - stored energy because of position or composition. A rock at the top of a hill has it, and so do the bonds in gasoline
 
-Energy can change from one form to another, but it's never created or destroyed. This is the *law of conservation of energy*. To understand this better, let's use a concrete example: a ball rolling down a hill and up the other side. In @fig5-kepe, the ball starts at A sitting still, so all of its energy is potential. At B (the bottom) all of that has turned into kinetic energy and the ball is moving the fastest. At C it's partway back up, so it has some of each. The bars on the right show that the total never changes. It just switches between the two forms.
+Energy can change from one form to another, but it's never created or destroyed. This is the *law of conservation of energy*. Take a ball rolling down a hill and up the other side. In @fig5-kepe, the ball starts at A sitting still, so all of its energy is potential. At B (the bottom) all of that has turned into kinetic energy and the ball is moving the fastest. At C it's partway back up, so it has some of each. The bars on the right show that the total never changes. It just switches between the two forms.
 
 #fig("figures/ke-pe.svg", [A ball rolling down a hill and up the other side. Potential energy (orange) turns into kinetic energy (blue) and back, but the total energy stays the same at A, B and C (ignoring friction)], width: 95%) <fig5-kepe>
 
@@ -318,7 +318,7 @@ Think about hiking up a mountain. In @fig5-state, there are two trails from the 
 
 #fig("figures/state-function.svg", [Two trails up the same mountain, drawn as a map with height lines. The change in height is the same either way (a state function), but the distance walked depends on the path], width: 88%) <fig5-state>
 
-This is super important for the rest of the chapter. Since $Delta H$ is a state function, it doesn't matter what steps a reaction goes through. Only the start and the end matter. That's why Hess's law works.
+Since $Delta H$ is a state function, it doesn't matter what steps a reaction goes through. Only the start and the end matter. That's why Hess's law works.
 
 ==== What Is Enthalpy?
 
@@ -330,7 +330,7 @@ At constant pressure, the change in enthalpy works out to be exactly the heat th
 
 $ Delta H = Delta U + P Delta V = q_p $
 
-(The little p means "at constant pressure.") So $Delta H$ is just "the heat of the reaction" when it's done in an open container, like in a coffee-cup calorimeter. That makes it super useful.
+(The little p means "at constant pressure.") So $Delta H$ is just "the heat of the reaction" when it's done in an open container, like in a coffee-cup calorimeter.
 
 - *Exothermic* - $Delta H < 0$. The products have less enthalpy than the reactants, and the extra comes out as heat
 - *Endothermic* - $Delta H > 0$. The products have more enthalpy than the reactants, so heat has to go in
@@ -468,7 +468,7 @@ The two water values in @tab5-form differ by 44.0 kJ. That's the heat given off 
 
 This works because enthalpy is a state function (just like the height on the mountain in @fig5-state). It doesn't matter if the reaction happens in one step or five steps. The start and the end are the same, so the total $Delta H$ is the same.
 
-This is super useful when a reaction is hard or impossible to measure directly. To understand this better, let's use a concrete example: carbon burning to make carbon monoxide (CO). You can't really measure this one, because when you burn carbon, some of the CO keeps burning into #ce("CO2"). But we *can* measure these two:
+This is super useful when a reaction is hard or impossible to measure directly. Take carbon burning to make carbon monoxide (CO). You can't really measure this one, because when you burn carbon, some of the CO keeps burning into #ce("CO2"). But we *can* measure these two:
 
 #rxn("C(s) + O2(g) -> CO2(g)")
 #align(center)[$Delta H = -393.5 "kJ"$]
@@ -514,7 +514,7 @@ These are the steps I use for Hess's law problems:
 
 The first step goes way up, the second comes partway down, and the overall reaction ends up 66.4 kJ higher than it started, so it's endothermic.
 
-Notice the #ce("NO2") value in @tab5-form is exactly half of the +66.4 kJ we got from Hess's law for making 2 mol of #ce("NO2"). Same reaction, same answer.
+Notice the #ce("NO2") value in @tab5-form is exactly half of the +66.4 kJ we got from Hess's law for making 2 mol of #ce("NO2").
 
 *Ex.* Acetylene (#ce("C2H2")) is the gas in welding torches. Find $Delta H$ for making it from its elements,
 
@@ -548,7 +548,7 @@ The accepted value is +227.4 kJ/mol. The 0.9 kJ difference is just rounding in t
 
 ==== Enthalpy of Reaction from Enthalpies of Formation
 
-This is the shortcut that makes the formation table so useful. With it, you can find $Delta H$ for basically any reaction without setting up Hess's law by hand:
+With the formation table, you can find $Delta H$ for basically any reaction without setting up Hess's law by hand:
 
 $ #dHrxn = sum n #dHf ("products") - sum n #dHf ("reactants") $
 
@@ -611,7 +611,7 @@ The equations from this chapter:
 - *Heat stoichiometry* - grams → moles → kJ, using $Delta H$ like a mole ratio
 - *From formation enthalpies* - $#dHrxn = sum n #dHf ("products") - sum n #dHf ("reactants")$
 
-Every heat problem comes back to two ideas: energy is conserved (whatever one thing loses, something else gains), and enthalpy is a state function (only the start and the end matter).
+Every heat problem uses two ideas: energy is conserved (whatever one thing loses, something else gains), and enthalpy is a state function (only the start and the end matter).
 
 The things to *MEMORIZE!!!*
 

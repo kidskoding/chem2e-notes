@@ -11,13 +11,13 @@
 
 *Organic chemistry* is the chemistry of carbon compounds. It used to mean "chemicals that come from living things", but that idea died in 1828 when Friedrich Wöhler made urea (a compound from urine) out of ammonium cyanate in a flask. Now it just means compounds built around carbon, with a few exceptions like #ce("CO2"), carbonates and cyanides that we still count as inorganic.
 
-There are millions of organic compounds, way more than every other element combined. That comes down to three things about carbon:
+There are millions of organic compounds, way more than every other element combined. That's because of three things about carbon:
 
 - It makes *four bonds*, so every carbon has room to connect to several other atoms
 - It bonds really well to *other carbons*, so it can build long chains, branches and rings
 - It can make *single, double and triple bonds*, to itself and to O and N
 
-This chapter goes through the main families of organic compounds. Each family is defined by a *functional group*, the part of the molecule that decides how it reacts. Once you know the functional group, you know most of what the molecule does, no matter how big the rest of it is.
+Organic compounds are sorted into families, and each family is defined by a *functional group*, the part of the molecule that decides how it reacts. Once you know the functional group, you know most of what the molecule does, no matter how big the rest of it is.
 
 == Hydrocarbons
 
@@ -76,7 +76,7 @@ That matches $#ce("C")_n #ce("H")_(2n+2)$ with $n = 5$, which is a good check.
 
 Starting with butane, there's more than one way to connect the carbons. *Structural isomers* (also called constitutional isomers) have the same molecular formula but different connections between the atoms. This is the same idea as ethanol and dimethyl ether back in Chapter 2.
 
-The catch is that bending a drawing doesn't make an isomer. Since the C–C single bonds can rotate, a chain can flop around into any shape and it's still the same molecule. As shown in @fig20-butane, the three drawings on the left are all n-butane, because each one is 4 carbons connected in a row. 2-methylpropane on the right is a real isomer, because one carbon is connected to *three* other carbons, which never happens in n-butane.
+But bending a drawing doesn't make an isomer. Since the C–C single bonds can rotate, a chain can flop around into any shape and it's still the same molecule. As shown in @fig20-butane, the three drawings on the left are all n-butane, because each one is 4 carbons connected in a row. 2-methylpropane on the right is a real isomer, because one carbon is connected to *three* other carbons, which never happens in n-butane.
 
 #fig("figures/butane.svg", [The three drawings on the left are all the same molecule, n-butane, because the carbons are connected in the same order. 2-methylpropane (isobutane) has the same formula, #ce("C4H10"), but a different connection, so it's an isomer with its own properties], width: 95%) <fig20-butane>
 
@@ -142,7 +142,7 @@ No C–C bonds break, and every carbon stays sp#super[3] with four single bonds.
 
 There are too many organic compounds to memorize names for, so IUPAC (the International Union of Pure and Applied Chemistry) set up rules that build a name out of the structure. Once you know the rules, you can go from a name to a structure or from a structure to a name.
 
-The first thing to know is the *parent names* for chains of 1 to 10 carbons. These are in @tab20-alkanes, and they show up in every family in this chapter, so they're worth memorizing: *meth-* (1), *eth-* (2), *prop-* (3), *but-* (4), *pent-* (5), *hex-* (6), *hept-* (7), *oct-* (8), *non-* (9), *dec-* (10).
+The *parent names* for chains of 1 to 10 carbons are in @tab20-alkanes, and they show up in every family in this chapter, so they're worth memorizing: *meth-* (1), *eth-* (2), *prop-* (3), *but-* (4), *pent-* (5), *hex-* (6), *hept-* (7), *oct-* (8), *non-* (9), *dec-* (10).
 
 Any atom or group that takes the place of an H on the chain is a *substituent*. When the substituent is a piece of an alkane (an alkane with one H taken off so it can bond to the chain), it's an *alkyl group*, and its name ends in *-yl*. A methyl group is #ce("CH3")–, an ethyl group is #ce("CH3CH2")–, and so on. @tab20-alkyl has the common ones.
 
@@ -305,7 +305,7 @@ That's 2-chlorotoluene (ortho), 3-chlorotoluene (meta) and 4-chlorotoluene (para
 
 == Alcohols and Ethers
 
-Now we start adding oxygen. When an oxygen is connected to the carbons by single bonds only, you get an alcohol or an ether.
+When an oxygen is connected to the carbons by single bonds only, you get an alcohol or an ether.
 
 === Alcohols
 

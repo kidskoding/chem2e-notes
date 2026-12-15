@@ -57,7 +57,7 @@ The size of the sample doesn't matter, only the ratio. (This gas is actually car
 
 - *Law of multiple proportions* - when two elements form more than one compound, the masses of one element that combine with a fixed mass of the other are in a ratio of small whole numbers
 
-This one sounds confusing, so let's do it with an example. Nitrogen and oxygen form a bunch of different compounds, including #ce("N2O"), NO and #ce("NO2"). If we take 1.00 g of nitrogen in each one and ask how much oxygen goes with it, we get 0.571 g, 1.14 g and 2.28 g. Those numbers look random until you divide them all by the smallest one:
+This one sounds confusing until you see an example. Nitrogen and oxygen form a bunch of different compounds, including #ce("N2O"), NO and #ce("NO2"). If we take 1.00 g of nitrogen in each one and ask how much oxygen goes with it, we get 0.571 g, 1.14 g and 2.28 g. Those numbers look random until you divide them all by the smallest one:
 
 $ 0.571 : 1.14 : 2.28 quad = quad 1 : 2 : 4 $
 
@@ -83,7 +83,7 @@ Dalton thought atoms were solid little balls that couldn't be broken apart. Then
 
 J. J. Thomson worked with *cathode ray tubes*, which are glass tubes with almost all the air pumped out and a metal piece (electrode) at each end. When you put a high voltage across the electrodes, a glowing beam shoots from the negative electrode (the cathode) toward the other end.
 
-The big question was what the beam is made of. In @fig2-cathode, Thomson put two charged plates around the beam. The beam bent toward the *positive* plate, and opposite charges attract, so the beam has to be made of negatively charged particles. He also bent the beam with magnets, and these particles were the same no matter what metal the cathode was made of. That meant they had to be inside every atom.
+In @fig2-cathode, Thomson put two charged plates around the beam to find out what it's made of. The beam bent toward the *positive* plate, and opposite charges attract, so the beam has to be made of negatively charged particles. He also bent the beam with magnets, and these particles were the same no matter what metal the cathode was made of. That meant they had to be inside every atom.
 
 #fig("figures/cathode.svg", [Thomson's cathode ray tube. The beam bends toward the positive plate, so it's made of negative particles], width: 95%) <fig2-cathode>
 
@@ -106,7 +106,7 @@ Thomson knew the ratio of charge to mass, but not either one by itself. Robert M
 
 #fig("figures/millikan.svg", [Millikan's oil drop experiment. A drop that hangs still has the electric force up equal to gravity down], width: 88%) <fig2-millikan>
 
-What Millikan noticed was that every drop had a charge that was a whole-number multiple of one tiny number. As shown in @fig2-drops, all the charges land exactly on the lines for 1e, 2e, 3e and so on, and never in between. That smallest step is the charge of one electron:
+Millikan noticed that every drop had a charge that was a whole-number multiple of one tiny number. As shown in @fig2-drops, all the charges land exactly on the lines for 1e, 2e, 3e and so on, and never in between. That smallest step is the charge of one electron:
 
 $ e = 1.602 times 10^(-19) "C" $
 
@@ -340,7 +340,7 @@ A lot of the time, the molecular formula is just the empirical formula times a w
 
 - *Isomers* - compounds with the same molecular formula but different arrangements of atoms
 
-This is why molecular formulas don't tell the whole story. In @fig2-isomers, ethanol and dimethyl ether both have the formula #ce("C2H6O"), with 2 carbons, 6 hydrogens and 1 oxygen. But in ethanol the oxygen is on the end with an H attached to it, and in dimethyl ether it's in the middle between the two carbons. That one change makes ethanol a liquid that boils at 78 °C and dimethyl ether a gas that boils at −24 °C. Same atoms, completely different substances!
+This is why molecular formulas don't tell the whole story. In @fig2-isomers, ethanol and dimethyl ether both have the formula #ce("C2H6O"), with 2 carbons, 6 hydrogens and 1 oxygen. But in ethanol the oxygen is on the end with an H attached to it, and in dimethyl ether it's in the middle between the two carbons. That one change makes ethanol a liquid that boils at 78 °C and dimethyl ether a gas that boils at −24 °C.
 
 #fig("figures/isomers.svg", [Ethanol and dimethyl ether are isomers. They have the same formula, #ce("C2H6O"), but the atoms are connected differently, so their properties are different], width: 92%) <fig2-isomers>
 
@@ -407,7 +407,7 @@ Atoms gain or lose electrons to end up with the same number of electrons as the 
 - *Metals* LOSE electrons and form *cations*
 - *Nonmetals* GAIN electrons and form *anions*
 
-Let's look at sodium and chlorine in @fig2-ions. Sodium has 11 electrons, which is one more than neon (10). It loses that extra electron to become #ce("Na^+"). Chlorine has 17 electrons, which is one less than argon (18), so it gains one to become #ce("Cl^-"). Notice that the nucleus (11+ and 17+) doesn't change at all. Only the electrons move.
+Take sodium and chlorine in @fig2-ions. Sodium has 11 electrons, which is one more than neon (10). It loses that extra electron to become #ce("Na^+"). Chlorine has 17 electrons, which is one less than argon (18), so it gains one to become #ce("Cl^-"). Notice that the nucleus (11+ and 17+) doesn't change at all. Only the electrons move.
 
 #fig("figures/ions.svg", [Sodium loses an electron to match neon, and chlorine gains an electron to match argon. The red electron is the one that gets lost or gained. The electrons are drawn in rings just to count them (the real arrangement comes in Chapter 6)], width: 92%) <fig2-ions>
 
@@ -487,7 +487,7 @@ A shortcut is the *criss-cross method*: the number from one ion's charge becomes
 
 ==== Ionic Compounds Don't Have Molecules
 
-This is a really important point. An ionic compound isn't made of separate molecules. It's a huge 3D grid of ions called a *crystal lattice*, where every ion is surrounded by ions of the opposite charge. In @fig2-nacl, there's no single "NaCl molecule" you can point to. Each #ce("Na^+") is touching several #ce("Cl^-") ions and the other way around.
+An ionic compound isn't made of separate molecules. It's a huge 3D grid of ions called a *crystal lattice*, where every ion is surrounded by ions of the opposite charge. In @fig2-nacl, there's no single "NaCl molecule" you can point to. Each #ce("Na^+") is touching several #ce("Cl^-") ions and the other way around.
 
 #fig("figures/nacl.svg", [A slice of a sodium chloride crystal. The ions alternate in a grid, so NaCl only tells you the ratio of the ions (1 : 1)], width: 88%) <fig2-nacl>
 
@@ -529,7 +529,7 @@ Ionic compounds conduct electricity when they're melted or dissolved in water be
 + KI: K is a metal and I is a nonmetal, so #ans[ionic]
 + #ce("NH3"): N and H are both nonmetals, so #ans[molecular]
 + #ce("CO2"): C and O are both nonmetals, so #ans[molecular]
-+ #ce("NH4NO3"): every element in it is a nonmetal, BUT it's made of the ions #ce("NH4^+") and #ce("NO3^-"), so it's #ans[ionic]. This is the tricky one. If you see ammonium, it's ionic!
++ #ce("NH4NO3"): every element in it is a nonmetal, BUT it's made of the ions #ce("NH4^+") and #ce("NO3^-"), so it's #ans[ionic]. If you see ammonium, it's ionic!
 + #ce("FeCl3"): Fe is a metal and Cl is a nonmetal, so #ans[ionic]
 ]
 
@@ -570,7 +570,7 @@ Some examples:
 
 When the metal can have more than one charge (mostly the transition metals), the name has to say which one it is. We put the charge in Roman numerals in parentheses right after the metal. This is called the *Stock system*. So #ce("FeCl2") is iron(II) chloride and #ce("FeCl3") is iron(III) chloride. Without the numeral, "iron chloride" could mean either one.
 
-The tricky part is that the formula doesn't show the charge. You have to work it out backwards from the anion, since the total charge has to be zero.
+The formula doesn't show the charge, so you have to work it out backwards from the anion, since the total charge has to be zero.
 
 *Ex.* Name #ce("FeCl3"), CuO, #ce("Cu2O") and #ce("PbO2").
 

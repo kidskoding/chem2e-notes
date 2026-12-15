@@ -10,7 +10,7 @@
 
 = Solutions and Colloids
 
-We've been using solutions since Chapter 3 (molarity, titrations, precipitation reactions), but we never really asked what happens when something dissolves. This chapter is about that. Why does salt dissolve in water but oil doesn't? Why does a soda go flat faster when it's warm? Why do we salt the roads in winter, and why does a cucumber turn into a pickle?
+We've been using solutions since Chapter 3 (molarity, titrations, precipitation reactions), but we never really asked what happens when something dissolves. Why does salt dissolve in water but oil doesn't? Why does a soda go flat faster when it's warm? Why do we salt the roads in winter, and why does a cucumber turn into a pickle?
 
 First we look at what actually happens when a solute dissolves, and the energy that goes in and comes out. Then we sort solutes into electrolytes and nonelectrolytes, and look at how much of something can dissolve (solubility). The big math section is *colligative properties*, which are the properties that only care about *how many* solute particles there are, not what they are. Last, we look at colloids, which are mixtures that sit in between a solution and a suspension.
 
@@ -29,7 +29,7 @@ Every solution has these things in common:
 - The solute doesn't settle out over time
 - Its composition can change continuously, up to the limit set by the solubility (more on that in the solubility section)
 
-Solutions aren't only solids dissolved in water. The solute and solvent can be any state, as shown in @tab11-types. Air is a gas dissolved in a gas, and brass is a solid dissolved in a solid!
+The solute and solvent can be any state, as shown in @tab11-types. Air is a gas dissolved in a gas, and brass is a solid dissolved in a solid!
 
 #figure(
   table(
@@ -81,8 +81,6 @@ So we can predict a few cases:
 - *Solute-solvent attractions a little weaker* - endothermic, but it can still dissolve because spreading out is favored. Ammonium nitrate, #ce("NH4NO3"), is like this. Instant cold packs are a bag of water inside a bag of solid #ce("NH4NO3"). You squeeze the pack to break the water bag, the #ce("NH4NO3") dissolves, and it pulls heat in from your injury
 - *Solute-solvent attractions way weaker* - steps 1 and 2 cost way too much, and spreading out can't make up for it, so the solute doesn't dissolve. Calcium carbonate (what coral reefs are made of) is "insoluble" in water because the attractions holding its ions together are so much stronger than what water can offer
 
-So dissolving comes down to the attractions we have to break versus the attractions we get back.
-
 == Electrolytes
 
 When some substances dissolve in water, they make ions. These are called electrolytes, and we can tell them apart by whether their solution conducts electricity.
@@ -120,7 +118,7 @@ Pure water conducts electricity really badly. Only about 2 out of every billion 
 
 #rxn("H2O(l) + H2O(l) <=> H3O^+(aq) + OH^-(aq)")
 
-Some covalent (molecular) compounds also make ions, but not because the ions were already there. They *react* with water to make them. Hydrogen chloride is the classic example. Pure HCl is a gas made of molecules, with no ions at all. But a solution of HCl in water is a great conductor, because HCl gives its #ce("H^+") to water:
+Some covalent (molecular) compounds also make ions. The ions weren't already there, so they have to *react* with water to make them. Hydrogen chloride is the classic example. Pure HCl is a gas made of molecules, with no ions at all. But a solution of HCl in water is a great conductor, because HCl gives its #ce("H^+") to water:
 
 #rxn("HCl(aq) + H2O(l) -> H3O^+(aq) + Cl^-(aq)")
 
@@ -254,7 +252,7 @@ Some properties of a solution change just because solute is in it. The four big 
 
 - *Colligative property* - a property of a solution that depends only on the *number* of solute particles, not on what the particles are
 
-So a mole of sugar particles and a mole of ethylene glycol particles in the same amount of water lower the freezing point by the same amount. It doesn't matter that they're totally different molecules.
+So a mole of sugar particles and a mole of ethylene glycol particles in the same amount of water lower the freezing point by the same amount.
 
 === Mole Fraction and Molality
 
@@ -391,7 +389,7 @@ This time we *subtract* $Delta T_f$ from the normal freezing point.
 + Subtract it from benzene's normal freezing point:
   $ 5.5 "°C" - 1.7 "°C" = #ans[3.8 °C] $
 
-Let's go back to the antifreeze from the mole fraction section (17.9 m ethylene glycol in water). Its freezing point drops by $1.86 times 17.9 = 33.3$ °C, so it freezes at −33.3 °C instead of 0 °C, and its boiling point goes up by $0.512 times 17.9 = 9.2$ °C, so it boils at 109.2 °C. That's why antifreeze is in car radiators all year. It keeps the coolant from freezing in the winter *and* from boiling over in the summer.
+Back to the antifreeze from the mole fraction section (17.9 m ethylene glycol in water). Its freezing point drops by $1.86 times 17.9 = 33.3$ °C, so it freezes at −33.3 °C instead of 0 °C, and its boiling point goes up by $0.512 times 17.9 = 9.2$ °C, so it boils at 109.2 °C. That's why antifreeze is in car radiators all year. It keeps the coolant from freezing in the winter *and* from boiling over in the summer.
 
 ==== De-icing
 
@@ -585,7 +583,7 @@ Some things are already the right size, so they form colloids on their own when 
 
 An *emulsion* is a colloid of one liquid in another, made by shaking or blending two immiscible liquids until one breaks up into tiny droplets. They usually separate back out over time, so we add an *emulsifying agent* to keep them mixed. In milk, a protein called casein keeps the butterfat droplets spread out. In mayonnaise, stuff in the egg yolk keeps the oil spread through the vinegar. Soap is the emulsifying agent that lets water hold onto grease.
 
-Two colloids made by condensation are worth knowing. Adding iron(III) chloride to hot water makes a red colloid of iron(III) hydroxide:
+Two colloids are made by condensation. Adding iron(III) chloride to hot water makes a red colloid of iron(III) hydroxide:
 
 #rxn("Fe^3+(aq) + 3Cl^-(aq) + 6H2O(l) -> Fe(OH)3(s) + 3H3O^+(aq) + 3Cl^-(aq)")
 

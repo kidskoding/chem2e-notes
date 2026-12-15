@@ -10,7 +10,7 @@
 
 = Composition of Substances and Solutions
 
-This chapter is about counting atoms when they're way too small to count. The trick is the *mole*, which lets us go back and forth between grams (what we can weigh on a balance) and the number of atoms or molecules (what actually matters in a reaction). Once we can do that, we can figure out what a compound is made of from its percent composition, and how much stuff is dissolved in a solution. Pretty much every calculation in Chapter 4 depends on this chapter, so it's worth getting really comfortable with it!
+This chapter is about counting atoms when they're way too small to count. The trick is the *mole*, which lets us go back and forth between grams (what we can weigh on a balance) and the number of atoms or molecules (what actually matters in a reaction). Once we can do that, we can figure out what a compound is made of from its percent composition, and how much stuff is dissolved in a solution. Pretty much every calculation in Chapter 4 depends on this chapter!
 
 == Formula Mass and the Mole Concept
 
@@ -42,7 +42,7 @@ To find a formula mass, count how many of each atom are in the formula, multiply
 
 === Formula Mass for Covalent Substances
 
-To understand this better, let's use a concrete example: chloroform, #ce("CHCl3"). One molecule has 1 carbon, 1 hydrogen and 3 chlorines. In @fig3-formula-mass, I drew the molecule and added up the atoms one element at a time. The 3 chlorines are most of the mass (106.35 out of 119.37 amu), because chlorine is a lot heavier than carbon and hydrogen.
+Take chloroform, #ce("CHCl3"). One molecule has 1 carbon, 1 hydrogen and 3 chlorines. In @fig3-formula-mass, I drew the molecule and added up the atoms one element at a time. The 3 chlorines are most of the mass (106.35 out of 119.37 amu), because chlorine is a lot heavier than carbon and hydrogen.
 
 #fig("figures/formula-mass.svg", [Formula mass of chloroform. Multiply the number of each atom by its average atomic mass, then add the rows], width: 92%) <fig3-formula-mass>
 
@@ -105,7 +105,7 @@ So why such a weird number? It was picked so that the numbers work out nicely wi
 
 - *Molar mass* ($cal(M)$) - the mass of one mole of a substance, in grams per mole (g/mol)
 
-Here's the really nice part. The molar mass in g/mol is the *same number* as the formula mass in amu. One water molecule weighs 18.02 amu, and one mole of water weighs 18.02 g. The number doesn't change, only the unit does. Avogadro's number is #avo because that's how many amu fit in one gram.
+The molar mass in g/mol is the *same number* as the formula mass in amu. One water molecule weighs 18.02 amu, and one mole of water weighs 18.02 g. Avogadro's number is #avo because that's how many amu fit in one gram.
 
 So to get a molar mass, just do the formula mass calculation and write g/mol instead of amu. The aspirin from before is 180.15 g/mol, and calcium phosphate is 310.18 g/mol.
 
@@ -166,7 +166,7 @@ Notice that the subscript works for moles too. One molecule of aspirin has 9 car
 + One mole of Au is 196.97 g and has #avo atoms in it, so divide:
   $ (196.97 "g Au")/(1 #x("mol Au")) times (1 #x("mol Au"))/(6.022 times 10^23 "atoms") = #ans[$3.271 times 10^(-22)$ g per atom] $
 
-That's 0.0000000000000000000003271 g. This is exactly why we count atoms in moles instead of one at a time!
+That's 0.0000000000000000000003271 g!
 
 == Determining Empirical and Molecular Formulas
 
@@ -205,7 +205,7 @@ Percent by mass is *not* the same as percent by number of atoms! In @fig3-mass-v
 
 #fig("figures/mass-vs-atoms.svg", [Water split up two ways. By number of atoms it's two thirds hydrogen, but by mass it's almost 89% oxygen, because oxygen atoms are so much heavier], width: 78%) <fig3-mass-vs-atoms>
 
-Here's something kind of surprising. Different compounds can have the *exact same* percent composition. Formaldehyde (#ce("CH2O")), acetic acid (#ce("C2H4O2"), the acid in vinegar) and glucose (#ce("C6H12O6")) are all 40.00% C, 6.71% H and 53.29% O, as shown in @fig3-same-percent. Each one is just #ce("CH2O") repeated a different number of times, and scaling up the whole formula doesn't change the ratio of the masses.
+Different compounds can have the *exact same* percent composition. Formaldehyde (#ce("CH2O")), acetic acid (#ce("C2H4O2"), the acid in vinegar) and glucose (#ce("C6H12O6")) are all 40.00% C, 6.71% H and 53.29% O, as shown in @fig3-same-percent. Each one is just #ce("CH2O") repeated a different number of times, and scaling up the whole formula doesn't change the ratio of the masses.
 
 #fig("figures/same-percent.svg", [Three different compounds with the same percent composition. They all have the empirical formula #ce("CH2O"), just multiplied by 1, 2 and 6], width: 95%) <fig3-same-percent>
 
@@ -317,7 +317,7 @@ If $n$ comes out to 1, the empirical and molecular formulas are the same. Water 
 
 == Molarity
 
-Most chemistry happens in solutions, not in piles of solid, so we need a way to say how much stuff is dissolved.
+Most chemistry happens in solutions, so we need a way to say how much stuff is dissolved.
 
 === Solutions
 
@@ -402,7 +402,7 @@ When an ionic compound dissolves, it splits into its ions (like in @fig3-solutio
 
 ==== Molarity in Reaction Problems
 
-Molarity is the bridge between a solution's volume and moles, so it fits right into the stoichiometry from Chapter 4. You go from volume of A → moles of A → (mole ratio) → moles of B, and then to whatever the question wants.
+Molarity converts between a solution's volume and moles, so it fits right into the stoichiometry from Chapter 4. You go from volume of A → moles of A → (mole ratio) → moles of B, and then to whatever the question wants.
 
 *Ex.* 25 mL of 0.25 M HCl solution completely neutralizes 50 mL of NaOH solution. What's the molarity of the NaOH?
 
@@ -455,7 +455,7 @@ The volume went up by 4 times, so the concentration went down by 4 times. @fig3-
 
 == Other Units for Solution Concentrations
 
-Molarity isn't the only way to describe a concentration. Which unit people use depends on what they're measuring and how much solute there is. This section goes over the other common ones, and they're all compared side by side in @tab3-units at the end.
+Which unit people use for a concentration depends on what they're measuring and how much solute there is. The common ones are all compared side by side in @tab3-units at the end.
 
 === Mass Percentage
 
@@ -539,7 +539,7 @@ So why use molality at all? Volume changes when the temperature changes (liquids
 
 === Converting Between Units
 
-Sometimes you're given one unit and need another. The trick is the same as always: write out what the unit really means as a fraction, and chain the conversion factors until the units you want are the only ones left. Going between a mass unit and a volume unit needs the *density* of the solution.
+Sometimes you're given one unit and need another. Do it the same way as always: write out what the unit really means as a fraction, and chain the conversion factors until the units you want are the only ones left. Going between a mass unit and a volume unit needs the *density* of the solution.
 
 *Ex.* Concentrated hydrochloric acid is 37.0% HCl by mass and has a density of 1.19 g/mL. What's its molarity?
 

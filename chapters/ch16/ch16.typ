@@ -24,7 +24,7 @@
 
 Back in Chapter 5 we figured out how much heat a reaction gives off or takes in. But we never answered a bigger question: *will the reaction even happen on its own?* It's tempting to say "if it gives off heat, it goes", and a lot of the time that's right. Wood burns, iron rusts, and both are exothermic. But ice melts at room temperature, and melting is *endothermic*. A cold pack works because ammonium nitrate dissolves even though it takes heat in. So heat alone can't be the whole story.
 
-The missing piece is *entropy*, which is basically how spread out the matter and energy are. This chapter goes in four steps. First we define what a spontaneous change is. Then we figure out what entropy actually is and how to predict whether it goes up or down. Then the second law says what really decides spontaneity (the entropy of the whole universe), and the third law gives us a zero point so we can look up entropies in a table. Last, we combine enthalpy and entropy into one number, the *Gibbs free energy*, which tells us if a reaction goes, at what temperature it switches, and even what its equilibrium constant K is. That last part ties everything back to Chapters 13 and 14.
+The missing piece is *entropy*, which is basically how spread out the matter and energy are. First we define what a spontaneous change is. Then we figure out what entropy actually is and how to predict whether it goes up or down. Then the second law says what really decides spontaneity (the entropy of the whole universe), and the third law gives us a zero point so we can look up entropies in a table. Last, we combine enthalpy and entropy into one number, the *Gibbs free energy*, which tells us if a reaction goes, at what temperature it switches, and even what its equilibrium constant K is. That last part ties everything back to Chapters 13 and 14.
 
 == Spontaneity
 
@@ -37,19 +37,17 @@ The conditions matter a lot! At −10 °C it flips, and freezing is the spontane
 
 ==== Spontaneous Doesn't Mean Fast
 
-This trips up a lot of people. *Spontaneous* says nothing about *how fast* something happens. It only says that it *can* happen without help. How fast it happens is kinetics (Chapter 12), which is a totally different question.
+*Spontaneous* says nothing about *how fast* something happens. It only says that it *can* happen without help. How fast it happens is kinetics (Chapter 12), which is a totally different question.
 
 Diamond is a good example. At room temperature and normal pressure, diamond turning into graphite is spontaneous. But the rate is so slow that a diamond ring will look the same in a billion years. So we say diamond is *thermodynamically unstable* but *kinetically stable*. Radioactive decay is another one. Every radioactive isotope decays spontaneously, but technetium-99m is mostly gone in a day, while uranium-238 takes billions of years.
 
-So thermodynamics answers "can it go?" and kinetics answers "how fast?". Keep those two separate for this whole chapter.
-
 === Dispersal of Matter and Energy
 
-So what makes something spontaneous? Let's start with a case where heat can't be the reason. Take two flasks connected by a tube with a valve, like in @fig16-expansion. The left flask has a gas in it, and the right one is completely empty (a vacuum). Open the valve, and the gas spreads out until about half of it is in each flask.
+So what makes something spontaneous? Start with a case where heat can't be the reason. Take two flasks connected by a tube with a valve, like in @fig16-expansion. The left flask has a gas in it, and the right one is completely empty (a vacuum). Open the valve, and the gas spreads out until about half of it is in each flask.
 
 #fig("figures/expansion.svg", [An ideal gas expanding into a vacuum. Once the valve opens, the gas spreads out evenly between the two flasks. The reverse, where all the gas crowds back into one flask by itself, never happens], width: 92%) <fig16-expansion>
 
-The weird part is that the gas pushes against nothing (it's a vacuum), so no work is done. It's an ideal gas at constant temperature, so no heat goes in or out either. The energy of the gas doesn't change at all! The only thing that changed is that the gas is *more spread out*. And the reverse, where all the molecules gather back into the left flask on their own, just never happens.
+The gas pushes against nothing (it's a vacuum), so no work is done. It's an ideal gas at constant temperature, so no heat goes in or out either. The energy of the gas doesn't change at all! The only thing that changed is that the gas is *more spread out*. And the reverse, where all the molecules gather back into the left flask on their own, just never happens.
 
 Heat does the same thing. When a hot object touches a cold one, heat flows from hot to cold until they're the same temperature (like in Chapter 5). The total energy stays the same, but now it's *spread more evenly* between the two objects. Heat never flows from the cold one to make the hot one hotter on its own.
 
@@ -105,7 +103,7 @@ where k is the *Boltzmann constant*, $1.38 times 10^(-23)$ #jk. So more microsta
 
 $ Delta S = S_"final" - S_"initial" = k ln W_"final" - k ln W_"initial" = k ln W_"final" / W_"initial" $
 
-To understand this better, let's use the simplest example possible: four particles that can each be in the left box or the right box. Each particle has 2 choices, so there are $2^4 = 16$ microstates in total. In @fig16-microstates, I grouped them by how many particles end up on each side.
+The simplest example possible is four particles that can each be in the left box or the right box. Each particle has 2 choices, so there are $2^4 = 16$ microstates in total. In @fig16-microstates, I grouped them by how many particles end up on each side.
 
 #fig("figures/microstates.svg", [Every way to put four particles (one color each) into two boxes. There are 16 microstates, but they group into only five distributions. The even split (2 and 2) has the most microstates, so it's the most likely, and it has the highest entropy], width: 96%) <fig16-microstates>
 
@@ -133,7 +131,7 @@ With four particles, finding all of them on one side happens 1 time in 8. That's
 - 10 particles: $(1/2)^(10) approx 1 "in" 1000$
 - 100 particles: $(1/2)^(100) approx 8 times 10^(-31)$
 
-And 100 particles is still nothing compared to a mole. For a real gas, the chance that it all crowds back into one flask is so small that you'd never see it, not in the whole age of the universe. That's why the reverse arrow in @fig16-expansion "never" happens. It's not strictly impossible, it's just ridiculously unlikely.
+And 100 particles is still nothing compared to a mole. For a real gas, the chance that it all crowds back into one flask is so small that you'd never see it, not in the whole age of the universe. That's why the reverse arrow in @fig16-expansion "never" happens. It's technically possible, just ridiculously unlikely.
 
 The same counting works for energy. If a hot object and a cold object share energy, there are way more microstates where the energy is split evenly between them than where it's all piled in one. So heat flowing from hot to cold is also just the system moving to the distribution with the most microstates.
 
@@ -267,7 +265,7 @@ That's the point where the curve in @fig16-s-vs-t starts. Since we know where ze
 
 Look at the #So column in @tab16-data and you can see the rules from 16.2 in action. Water vapor (188.8) is way above liquid water (70.0). Ethane (229.2) is above methane (186.3) because it's bigger. Diamond (2.38) is below graphite (5.740) because diamond's atoms are locked into a stiffer 3D network.
 
-One big thing to watch out for: *elements do not have $#So = 0$!* #ce("O2") has 205.2 #jmk. Only a perfect crystal at 0 K has zero entropy, and nothing at 298 K is at 0 K. This is different from $#dHf$, where elements are zero just because we defined them that way. Don't drop the elements when you add up entropies.
+*Elements do not have $#So = 0$!* #ce("O2") has 205.2 #jmk. Only a perfect crystal at 0 K has zero entropy, and nothing at 298 K is at 0 K. This is different from $#dHf$, where elements are zero just because we defined them that way. Don't drop the elements when you add up entropies.
 
 ==== Standard Entropy Changes of Reactions
 

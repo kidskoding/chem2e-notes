@@ -473,7 +473,7 @@ Notice how each $K_a$ is way smaller than the one before it ($K_(a 1) > K_(a 2) 
   caption: [Ionization constants of some polyprotic acids at 25 °C (from Chemistry 2e)],
 ) <tab14-polyprotic>
 
-Since $K_(a 2)$ is so much smaller, almost all the #ce("H3O^+") comes from the first step. So to find the pH of a polyprotic acid, just treat it like a normal weak acid and use $K_(a 1)$. The second step adds basically nothing.
+Since $K_(a 2)$ is so much smaller, almost all the #ce("H3O^+") comes from the first step. So to find the pH of a polyprotic acid, just treat it like a normal weak acid and use $K_(a 1)$.
 
 *Ex.* Find the #ce("[H3O^+]") and the #ce("[CO3^2-]") in a 0.033 M solution of carbonic acid.
 
@@ -553,7 +553,7 @@ This uses one arrow because the #ce("OH^-") reacts completely. The 5 mol of #ce(
 
 === The Henderson-Hasselbalch Equation
 
-The Henderson-Hasselbalch equation is a shortcut that gives you the pH of a buffer directly. It *only* works for buffers. Here's where it comes from. Start with $K_a$:
+The Henderson-Hasselbalch equation is a shortcut that gives you the pH of a buffer directly. It *only* works for buffers. To derive it, start with $K_a$:
 
 $ K_a = #ce("[H3O^+]") (#ce("[A^-]") / #ce("[HA]")) $
 
@@ -573,7 +573,7 @@ $ "pOH" = "p"K_b + log (#ce("[HB^+]") / #ce("[B]")) $
 
 The base version isn't on the AP formula sheet, so you have to memorize it (or just find the pH with the acid version using the $"p"K_a$ of #ce("HB^+")).
 
-The big thing to notice is the ratio. As shown in @fig14-hh-range, the pH only depends on #ce("[A^-]") / #ce("[HA]"), not on the actual amounts:
+As shown in @fig14-hh-range, the pH only depends on the ratio #ce("[A^-]") / #ce("[HA]"), not on the actual amounts:
 
 - *#ce("[A^-]") = #ce("[HA]")* - the ratio is 1 and log 1 = 0, so pH = p#h(0pt)K#sub[a]
 - *#ce("[A^-]") > #ce("[HA]")* - the log is positive, so pH > p#h(0pt)K#sub[a]
@@ -649,24 +649,24 @@ Before we get into curves, we need to know what's in the flask after an acid and
 
 The pH depends first on whether each reactant is weak or strong, and then on which one is in excess. This is how to find the pH for each case.
 
-*Strong acid + strong base.* These react completely, and the net ionic equation is just #ce("H^+") and #ce("OH^-") making water. Meaning that they will always form water.
+*Strong acid + strong base:* These react completely, and the net ionic equation is just #ce("H^+") and #ce("OH^-") making water. Meaning that they will always form water.
 
 - Equal moles - pH = 7
 - Excess of either one - divide the leftover moles of #ce("H3O^+") (or #ce("OH^-")) by the *total* volume to get its concentration, then take the pH (or pOH)
 
-*Weak acid + strong base.* The #ce("OH^-") reacts completely with HA and makes #ce("A^-").
+*Weak acid + strong base:* The #ce("OH^-") reacts completely with HA and makes #ce("A^-").
 
 - Excess weak acid - you have HA and #ce("A^-") together, which is a buffer! Use Henderson-Hasselbalch
 - Excess strong base - the leftover #ce("OH^-") decides the pH (moles of extra #ce("OH^-") divided by the total volume)
 - Equal moles - only #ce("A^-") is left, so it's a weak base problem. Use the $K_b$ of #ce("A^-") ($K_w / K_a$) in an ICE table
 
-*Strong acid + weak base.* The #ce("H3O^+") reacts completely with B and makes #ce("HB^+").
+*Strong acid + weak base:* The #ce("H3O^+") reacts completely with B and makes #ce("HB^+").
 
 - Excess weak base - B and #ce("HB^+") together make a buffer. Use Henderson-Hasselbalch
 - Excess strong acid - the leftover #ce("H3O^+") decides the pH
 - Equal moles - only #ce("HB^+") is left, so it's a weak acid problem. Use the $K_a$ of #ce("HB^+") ($K_w / K_b$)
 
-*Weak acid + weak base.* Neither one goes to completion, so it's an equilibrium. These don't make good titrations, because there's no sharp jump at the equivalence point.
+*Weak acid + weak base:* Neither one goes to completion, so it's an equilibrium. These don't make good titrations, because there's no sharp jump at the equivalence point.
 
 === Titration Curves
 
@@ -692,23 +692,21 @@ The shape of the curve depends on what's titrating what, as shown in @fig14-thre
 - At the equivalence point: only #ce("HB^+") is left, and it reacts with water, #ce("HB^+ + H2O <=> B + H3O^+"). So the equivalence point is at pH < 7
 - Halfway to the equivalence point, pH = p#h(0pt)K#sub[a] of #ce("HB^+") (or pOH = p#h(0pt)K#sub[b] of B)
 
-The weak acid curve is a lot more interesting, so let's zoom in on it.
-
 ==== The Weak Acid Titration Curve
 
 *Ex.* 25.00 mL of 0.100 M acetic acid is titrated with 0.100 M NaOH. Find the pH at the start, at the half-equivalence point, at the equivalence point, and after 37.50 mL of NaOH.
 
 *Solution*
 
-+ *Start (0 mL).* Just a weak acid:
++ *Start (0 mL):* Just a weak acid:
   $ 1.8 times 10^(-5) = x^2 / 0.100 #h(2em) x = 1.34 times 10^(-3) "M" #h(2em) "pH" = #ans[2.87] $
-+ *Half-equivalence (12.50 mL).* Half the acetic acid has turned into acetate, so #ce("[HA]") = #ce("[A^-]"):
++ *Half-equivalence (12.50 mL):* Half the acetic acid has turned into acetate, so #ce("[HA]") = #ce("[A^-]"):
   $ "pH" = "p"K_a + log(1) = #ans[4.74] $
-+ *Equivalence (25.00 mL).* All 0.00250 mol of acetic acid is now 0.00250 mol of acetate, in 50.00 mL total:
++ *Equivalence (25.00 mL):* All 0.00250 mol of acetic acid is now 0.00250 mol of acetate, in 50.00 mL total:
   $ #ce("[CH3COO^-]") = (0.00250 "mol") / (0.05000 "L") = 0.0500 "M" #h(2em) K_b = (1.0 times 10^(-14)) / (1.8 times 10^(-5)) = 5.6 times 10^(-10) $
   $ 5.6 times 10^(-10) = x^2 / 0.0500 #h(2em) x = 5.3 times 10^(-6) "M" = #ce("[OH^-]") $
   $ "pOH" = 5.28 #h(2em) "pH" = 14.00 - 5.28 = #ans[8.72] $
-+ *After 37.50 mL.* The acid is all gone, and 0.00125 mol of extra #ce("OH^-") is left in 62.50 mL:
++ *After 37.50 mL:* The acid is all gone, and 0.00125 mol of extra #ce("OH^-") is left in 62.50 mL:
   $ #ce("[OH^-]") = (0.00125 "mol") / (0.06250 "L") = 0.0200 "M" #h(2em) "pOH" = 1.70 #h(2em) "pH" = #ans[12.30] $
 
 All four points are marked in @fig14-weak-curve, next to the HCl curve for comparison. The weak acid curve starts higher (2.87 vs. 1.00), because the acid is only partly ionized. Then there's a *buffer region* in the middle where the curve has a steadier slope, meaning a lesser ΔpH, because weak acid + strong base is a buffer. After the equivalence point, both curves are the same, since it's just extra NaOH either way.

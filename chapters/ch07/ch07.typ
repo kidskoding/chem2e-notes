@@ -9,7 +9,7 @@
 
 = Chemical Bonding and Molecular Geometry
 
-So far we've treated atoms mostly one at a time. This chapter is about what holds them together. There are two big kinds of bonds: *ionic bonds*, where one atom hands electrons to another and the ions stick because of opposite charges, and *covalent bonds*, where atoms share electrons. Once we know how atoms bond, we can draw the molecule (a Lewis structure), figure out its 3D shape (VSEPR) and tell whether it's polar. Almost everything in the next few chapters (intermolecular forces, solubility, acid strength) builds on this, so it's worth getting really comfortable with it.
+So far we've treated atoms mostly one at a time. Two big kinds of bonds hold them together: *ionic bonds*, where one atom hands electrons to another and the ions stick because of opposite charges, and *covalent bonds*, where atoms share electrons. Once we know how atoms bond, we can draw the molecule (a Lewis structure), figure out its 3D shape (VSEPR) and tell whether it's polar. Almost everything in the next few chapters (intermolecular forces, solubility, acid strength) builds on this, so it's worth getting really comfortable with it.
 
 == Ionic Bonding
 
@@ -23,7 +23,7 @@ The classic example is sodium chloride. As shown in @fig7-transfer, sodium (2, 8
 
 Losing an electron actually *costs* sodium energy (its first ionization energy is 496 kJ/mol), and chlorine only gets back 349 kJ/mol when it grabs that electron. So why does it happen at all? The payoff comes when the ions come together into a solid. That attraction releases a huge amount of energy, way more than the cost of making the ions. We'll put numbers on this in the Born-Haber section.
 
-An important thing about ionic compounds is that there are no separate "molecules." In @fig7-lattice, every #ce("Na^+") is surrounded by 6 #ce("Cl^-") and every #ce("Cl^-") is surrounded by 6 #ce("Na^+"), over and over in all three directions. This repeating 3D pattern is called a *crystal lattice*. The formula NaCl just tells you the *ratio* of ions (1 to 1), not a molecule. That's why we call it a *formula unit*.
+Ionic compounds don't have separate "molecules." In @fig7-lattice, every #ce("Na^+") is surrounded by 6 #ce("Cl^-") and every #ce("Cl^-") is surrounded by 6 #ce("Na^+"), over and over in all three directions. This repeating 3D pattern is called a *crystal lattice*. The formula NaCl just tells you the *ratio* of ions (1 to 1), not a molecule. That's why we call it a *formula unit*.
 
 #fig("figures/lattice.svg", [Part of the sodium chloride crystal lattice. Each ion is surrounded by six ions of the opposite charge, so there's no single NaCl molecule, just a 1:1 ratio of ions], width: 80%) <fig7-lattice>
 
@@ -99,7 +99,7 @@ Hydrogen (#ce("H2")) is the simplest example, and @fig7-h2 shows the energy as t
 
 #fig("figures/h2-curve.svg", [Potential energy of two H atoms as the distance between them changes. The bottom of the well is the bond: 74 pm apart, and it takes 436 kJ/mol to pull them apart again], width: 85%) <fig7-h2>
 
-Breaking a bond always takes energy, and making a bond always releases energy. *MEMORIZE THIS!!!* It's the key to the bond energy calculations later in this chapter.
+Breaking a bond always takes energy, and making a bond always releases energy. *MEMORIZE THIS!!!* The bond energy calculations later in this chapter all use it.
 
 === Pure vs. Polar Covalent Bonds
 
@@ -107,7 +107,7 @@ If two identical atoms share electrons, like H–H or Cl–Cl, they pull on the 
 
 If the atoms are different, one usually pulls harder. In H–Cl, chlorine pulls the shared electrons closer to itself, so the Cl end is slightly negative and the H end is slightly positive. That's a *polar covalent bond*. We write the partial charges with a lowercase delta: δ+ and δ−.
 
-@fig7-density compares the three cases. H–H shares evenly, H–Cl shares unevenly with the cloud pulled toward Cl, and in NaCl the electron isn't shared at all. It's transferred.
+@fig7-density compares the three cases. H–H shares evenly, H–Cl shares unevenly with the cloud pulled toward Cl, and in NaCl the electron is transferred completely.
 
 #fig("figures/density.svg", [Where the bonding electrons sit in three kinds of bonds. In H–H they're shared equally, in H–Cl they're pulled toward Cl (δ−), and in NaCl the electron is transferred completely], width: 95%) <fig7-density>
 
@@ -128,8 +128,6 @@ These two sound alike, so don't mix them up!
 
 - *Electron affinity* - the energy change when an *isolated gas atom* gains an electron. It's an actual measured energy (in kJ/mol)
 - *Electronegativity* - how strongly an atom pulls on shared electrons *inside a bond*. It's a made-up scale with no units, worked out from bond energies
-
-Electron affinity is about one lone atom. Electronegativity is about an atom that's already bonded to something.
 
 === Electronegativity and Bond Type
 
@@ -343,7 +341,7 @@ Neither! Experiments show that both N–O bonds in nitrite are *exactly the same
 
 #fig("figures/nitrite.svg", [The two resonance structures of the nitrite ion and the hybrid. The double bond can be on either side, so in the real ion each N–O bond is one and a half bonds and each O carries half of the negative charge], width: 95%) <fig7-nitrite>
 
-The molecule does *not* flip back and forth between the structures! A good way to think about it: a mule is a cross between a horse and a donkey. It isn't a horse half the time and a donkey the other half, it's always a mule. The resonance hybrid is always the hybrid.
+The molecule does *not* flip back and forth between the structures! A good way to think about it: a mule is a cross between a horse and a donkey. It isn't a horse half the time and a donkey the other half, it's always a mule.
 
 The carbonate ion (#ce("CO3^2-"), 24 electrons) has *three* resonance structures, one for each O that can have the double bond, as shown in @fig7-carbonate. In the hybrid, each C–O bond is 1#sym.space.thin⅓ bonds (4 shared pairs spread over 3 bonds), and each O has −⅔ of a charge (−2 spread over 3 oxygens).
 
@@ -377,8 +375,8 @@ The strength of a covalent bond is measured by its *bond energy* (or *bond disso
 
 Two patterns come out of this table, and both show up in @fig7-bond-order:
 
-- *More bonds between the same two atoms = stronger and shorter.* C≡C (837 kJ/mol, 120 pm) is stronger and shorter than C=C (611, 134 pm), which beats C–C (345, 154 pm)
-- *Bigger atoms = longer, weaker bonds.* Going down the halogens, H–F (569) > H–Cl (432) > H–Br (370) > H–I (295), because the bonds keep getting longer
+- *More bonds between the same two atoms = stronger and shorter:* C≡C (837 kJ/mol, 120 pm) is stronger and shorter than C=C (611, 134 pm), which beats C–C (345, 154 pm)
+- *Bigger atoms = longer, weaker bonds:* Going down the halogens, H–F (569) > H–Cl (432) > H–Br (370) > H–I (295), because the bonds keep getting longer
 
 #fig("figures/bond-order.svg", [Bond length and bond energy for single, double and triple bonds. Each extra shared pair pulls the atoms closer together and makes the bond harder to break], width: 92%) <fig7-bond-order>
 
@@ -503,7 +501,7 @@ The number of regions decides the basic shape, as shown in @fig7-vsepr-geoms. Tw
 
 ==== Electron-pair Geometry versus Molecular Structure
 
-This is where a lot of people get confused, so there are two separate shapes to keep straight:
+There are two separate shapes to keep straight:
 
 - *Electron-pair geometry* - the arrangement of *all* the electron regions, bonds *and* lone pairs
 - *Molecular structure* (molecular geometry) - the arrangement of only the *atoms*. Lone pairs are there, but you can't "see" them in the shape

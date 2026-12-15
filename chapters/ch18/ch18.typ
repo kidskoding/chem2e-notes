@@ -15,11 +15,11 @@
 
 = Representative Metals, Metalloids, and Nonmetals
 
-This chapter is different from the last few. There aren't many equations to memorize or problems to grind. It's more of a tour of the periodic table, group by group, where we take everything we've learned so far (electron configurations, bonding, redox, acids and bases, equilibrium) and use it to explain how real elements actually behave. Why is sodium stored under oil? Why can't you put out a magnesium fire with a #ce("CO2") extinguisher? Why does nitrogen just sit there in the air and do nothing?
+There aren't many equations to memorize or problems to grind in this chapter. It's more of a tour of the periodic table, group by group, where we take everything we've learned so far (electron configurations, bonding, redox, acids and bases, equilibrium) and use it to explain how real elements actually behave. Why is sodium stored under oil? Why can't you put out a magnesium fire with a #ce("CO2") extinguisher? Why does nitrogen just sit there in the air and do nothing?
 
 First we sort the representative elements into metals, metalloids and nonmetals and look at the trends within each group. Then we look at how the metals are pulled out of their ores, the structures of the metalloids and nonmetals, and then one element (or one family of compounds) at a time: hydrogen, carbonates, nitrogen, phosphorus, oxygen, sulfur, the halogens and the noble gases.
 
-A lot of this chapter is *reactions*. Don't try to memorize every single one. The goal is to see the patterns, like "active metal + water gives hydroxide + #ce("H2")" or "nonmetal oxide + water gives an acid", so you can predict the reactions instead of memorizing them.
+A lot of this chapter is *reactions*. Don't try to memorize every single one. The goal is to see the patterns, like "active metal + water gives hydroxide + #ce("H2")" or "nonmetal oxide + water gives an acid", so you can predict the reactions.
 
 == Periodicity
 
@@ -40,7 +40,7 @@ When a metal reacts with a nonmetal, we usually get a *salt*, which is an ionic 
 
 - *Passivation* - when a thin oxide layer forms on a metal's surface and keeps the metal underneath from reacting any further
 
-The trends inside each metal group are summed up in @tab18-groups, and the rest of this section goes through them one group at a time.
+The trends inside each metal group are summed up in @tab18-groups.
 
 #figure(
   table(
@@ -176,7 +176,7 @@ Getting a metal out of its compound means turning the metal ion back into the ne
   table(
     columns: (auto, auto, auto, 1fr),
     align: (left, left, left, left),
-    [*Metal*], [*Starting compound*], [*Method*], [*Key reaction*],
+    [*Metal*], [*Starting compound*], [*Method*], [*Main reaction*],
     [Na], [molten NaCl], [electrolysis (Downs cell)], [#ce("2 NaCl(l) -> 2 Na(l) + Cl2(g)")],
     [Al], [#ce("Al2O3") (from bauxite)], [electrolysis (Hall–Héroult)], [#ce("Al2O3") in molten cryolite, Al at the cathode],
     [Mg], [#ce("MgCl2") (from seawater)], [electrolysis], [#ce("MgCl2(l) -> Mg(l) + Cl2(g)")],
@@ -231,7 +231,7 @@ The ore is bauxite, which is mostly AlO(OH) with a bunch of impurities. First it
 #rxn("AlO(OH)(s) + NaOH(aq) + H2O(l) -> Na[Al(OH)4](aq)")
 #rxn("Na[Al(OH)4](aq) + H3O^+(aq) -> Al(OH)3(s) + Na^+(aq) + 2 H2O(l)")
 
-Heating the #ce("Al(OH)3") drives off water and leaves #ce("Al2O3"). The problem is that #ce("Al2O3") melts at 2050 °C, which is way too hot. So it's dissolved in molten *cryolite* (#ce("Na3AlF6")) with some #ce("CaF2"), which melts a lot lower. Then electrolysis makes aluminum metal at the cathode, and the oxide ions get oxidized at the carbon anodes, which makes #ce("O2"), CO and #ce("CO2") (the anodes slowly burn away).
+Heating the #ce("Al(OH)3") drives off water and leaves #ce("Al2O3"). But #ce("Al2O3") melts at 2050 °C, which is way too hot. So it's dissolved in molten *cryolite* (#ce("Na3AlF6")) with some #ce("CaF2"), which melts a lot lower. Then electrolysis makes aluminum metal at the cathode, and the oxide ions get oxidized at the carbon anodes, which makes #ce("O2"), CO and #ce("CO2") (the anodes slowly burn away).
 
 ==== The Preparation of Magnesium
 
@@ -250,7 +250,7 @@ A lot of plants don't do it this way anymore though. They use the Pidgeon proces
 
 Electricity is expensive, so if there's a chemical reducing agent strong enough to do the job, that's the cheaper way.
 
-Potassium, rubidium and cesium are made by reducing their molten chlorides with sodium metal. Wait, how can sodium reduce potassium if potassium is *more* reactive? The trick is that K, Rb and Cs boil at lower temperatures than Na, so their vapors escape. The reaction is an equilibrium, and pulling the metal vapor out shifts it to make more metal. That's Le Châtelier's principle from Chapter 13. For potassium:
+Potassium, rubidium and cesium are made by reducing their molten chlorides with sodium metal. Wait, how can sodium reduce potassium if potassium is *more* reactive? K, Rb and Cs boil at lower temperatures than Na, so their vapors escape. The reaction is an equilibrium, and pulling the metal vapor out shifts it to make more metal. That's Le Châtelier's principle from Chapter 13. For potassium:
 
 #rxn("Na(l) + KCl(l) <=> NaCl(l) + K(g)")
 
@@ -392,7 +392,7 @@ Boron burns in oxygen at 700 °C to make boron oxide, #ce("B2O3"). Its main use 
 
 #rxn("B2O3(s) + 3 H2O(l) -> 2 B(OH)3(aq)")
 
-Boric acid is planar, with sp² boron and 120° bond angles. The weird thing about it is that it's an acid *without* giving up one of its own H's. It's a Lewis acid. The boron grabs an #ce("OH^-") from a water molecule, and that water's leftover #ce("H^+") is what makes the solution acidic:
+Boric acid is planar, with sp² boron and 120° bond angles. It's an acid *without* giving up one of its own H's. It's a Lewis acid. The boron grabs an #ce("OH^-") from a water molecule, and that water's leftover #ce("H^+") is what makes the solution acidic:
 
 #rxn("B(OH)3(aq) + 2 H2O(l) <=> B(OH)4^-(aq) + H3O^+(aq)")
 
@@ -423,7 +423,7 @@ The most important one commercially is *borax*, which is more accurately written
 
 Quartz melts at about 1600 °C. When it cools, it doesn't go back into a crystal. It turns into *glass*, which is a random network of #ce("SiO4") tetrahedra with no long-range order. Pure silica glass lets UV light through really well, and it barely expands when it's heated, so it doesn't crack from quick temperature changes.
 
-Here's a question though. Carbon and silicon are in the same group, so why is #ce("CO2") a gas while #ce("SiO2") is a rock? It comes down to π bonds:
+Carbon and silicon are in the same group, so why is #ce("CO2") a gas while #ce("SiO2") is a rock? Because of π bonds:
 
 - *#ce("CO2")* - carbon is small and makes strong π bonds, so it makes two C=O double bonds and that's it. Each #ce("CO2") is a separate small molecule, held to the others only by weak London forces, so it's a gas
 - *#ce("SiO2")* - silicon is too big to make good π bonds with oxygen. So instead of two double bonds, each Si makes four *single* bonds to four different O atoms. Every O bridges two Si atoms, and the whole crystal is one giant covalent network. Breaking it means breaking strong Si–O bonds, so it melts really high
@@ -534,7 +534,7 @@ Rhombic sulfur melts at 113 °C if you heat it fast enough that it doesn't have 
 
 @fig18-sulfur shows what happens when you keep heating sulfur. At first the liquid is runny and yellow, since it's still just #ce("S8") rings sliding past each other. Then, above about 230 °C, the rings break open and the pieces link up into long chains. Long chains get tangled up in each other, so the liquid turns dark and gets super thick (viscous). If you pour this hot liquid into cold water, the chains get frozen in place before they can turn back into rings, and you get rubbery *plastic sulfur*.
 
-#fig("figures/sulfur-heating.svg", [What sulfur does as it's heated. The weird part is in the middle: the liquid gets *thicker* as it gets hotter, because the #ce("S8") rings break open and the pieces join into long tangled chains], width: 92%) <fig18-sulfur>
+#fig("figures/sulfur-heating.svg", [What sulfur does as it's heated. In the middle, the liquid gets *thicker* as it gets hotter, because the #ce("S8") rings break open and the pieces join into long tangled chains], width: 92%) <fig18-sulfur>
 
 Sulfur boils at 445 °C, and the vapor has #ce("S2"), #ce("S6") and #ce("S8") molecules in it. By about 1000 °C it's almost all #ce("S2"). Just like #ce("O2"), #ce("S2") has unpaired electrons, so it's paramagnetic.
 
@@ -752,7 +752,7 @@ Uses:
 
 == Occurrence, Preparation, and Properties of Carbonates
 
-This section is just about the carbonate ion (#ce("CO3^2-")) and its relatives. Organic carbon chemistry gets its own chapter (Chapter 20).
+Organic carbon chemistry gets its own chapter (Chapter 20).
 
 The group 1 and group 2 metals, zinc, cadmium, mercury and lead(II) all make ionic *carbonates* with the #ce("CO3^2-") ion. The group 1 metals, magnesium, calcium, strontium and barium also make *hydrogen carbonates* (also called bicarbonates) with the #ce("HCO3^-") ion.
 
@@ -818,7 +818,7 @@ Almost all pure nitrogen comes from the *fractional distillation of liquid air*.
 
 #ce("N2") is colorless, odorless and tasteless. It boils at 77 K and freezes at 63 K. Liquid nitrogen is a really cheap way to keep things cold.
 
-The most important thing about #ce("N2") is that it's *really unreactive*. That's because of the super strong N≡N triple bond (Chapter 7). At room temperature, it only reacts with lithium (to make #ce("Li3N")), some transition metal complexes, and with hydrogen or oxygen through nitrogen-fixing bacteria. Because it's so unreactive, #ce("N2") is used as an *inert atmosphere*. Canned foods and lunch meat sealed in nitrogen instead of air keep their flavor and color longer and spoil more slowly, since there's no oxygen to react with the food.
+#ce("N2") is *really unreactive*. That's because of the super strong N≡N triple bond (Chapter 7). At room temperature, it only reacts with lithium (to make #ce("Li3N")), some transition metal complexes, and with hydrogen or oxygen through nitrogen-fixing bacteria. Because it's so unreactive, #ce("N2") is used as an *inert atmosphere*. Canned foods and lunch meat sealed in nitrogen instead of air keep their flavor and color longer and spoil more slowly, since there's no oxygen to react with the food.
 
 Nitrogen compounds have oxidation states all the way from −3 to +5. The active metals (groups 1 and 2) reduce nitrogen to −3 to make metal *nitrides*, like #ce("Mg3N2").
 
@@ -1006,7 +1006,7 @@ Hydrocarbons work the same way (this is just combustion from Chapter 4): they bu
 
 === Oxides, Peroxides, and Hydroxides
 
-The key difference between oxides, peroxides and superoxides is what form the oxygen is in, which is laid out in @tab18-oxspecies.
+The difference between oxides, peroxides and superoxides is what form the oxygen is in, which is laid out in @tab18-oxspecies.
 
 #figure(
   table(
@@ -1178,7 +1178,7 @@ Nitric acid is used to make fertilizers (like ammonium nitrate), explosives (lik
 
 #rxn("NO2^-(aq) + H3O^+(aq) -> HNO2(aq) + H2O(l)")
 
-Nitrite salts like sodium nitrite (#ce("NaNO2")) are used to preserve meat like hot dogs and bacon. They keep the meat red and stop bacteria from growing. The catch is that nitrites can react with other things in the meat to make *nitrosamines*, which can cause cancer, so the amount allowed is limited.
+Nitrite salts like sodium nitrite (#ce("NaNO2")) are used to preserve meat like hot dogs and bacon. They keep the meat red and stop bacteria from growing. But nitrites can react with other things in the meat to make *nitrosamines*, which can cause cancer, so the amount allowed is limited.
 
 === Phosphorus Oxyacids and Salts
 
@@ -1395,7 +1395,7 @@ The interhalogens are mostly strong oxidizers and react a lot like the halogens 
 
 === Applications
 
-The halogens and their compounds are everywhere:
+Uses:
 
 - *Fluorine* - Teflon (the nonstick coating on pans) is a polymer of carbon and fluorine. Fluoride ions in toothpaste (#ce("SnF2")) and drinking water (NaF) help prevent cavities
 - *Chlorine* - bleach and disinfecting water. It's also used to make PVC plastic (pipes and vinyl), solvents and lots of other chemicals

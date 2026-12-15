@@ -20,7 +20,7 @@ Back in Chapter 9 we treated gas molecules like they basically ignore each other
 
 So this chapter is about what holds liquids and solids together. First we look at the forces between molecules, then what those forces do to a liquid (why water beads up, why honey is slow), then how things change phase, how to read a phase diagram, and last how the particles in a solid are lined up.
 
-The big idea for the whole chapter is that whether something is a solid, liquid or gas comes down to a fight between two things:
+Whether something is a solid, liquid or gas depends on a fight between two things:
 
 - *Kinetic energy* - the energy of motion. It tries to pull the particles apart, and it goes up with temperature
 - *Intermolecular forces* - the attractions between particles. They try to hold the particles together
@@ -36,7 +36,7 @@ There are two different kinds of forces, and it's really important not to mix th
 - *Intramolecular forces* - the forces *inside* a molecule that hold its atoms together. These are the covalent bonds from Chapter 7
 - *Intermolecular forces (IMFs)* - the attractions *between* separate molecules
 
-To understand this better, let's use a concrete example: HCl. As shown in @fig10-intra, the H–Cl bond inside one molecule takes 431 kJ/mol to break. The attraction between two HCl molecules is only about 17 kJ/mol. So intermolecular forces are *way* weaker than bonds, usually only a few percent as strong.
+Take HCl. As shown in @fig10-intra, the H–Cl bond inside one molecule takes 431 kJ/mol to break. The attraction between two HCl molecules is only about 17 kJ/mol. So intermolecular forces are *way* weaker than bonds, usually only a few percent as strong.
 
 #fig("figures/intra-inter.svg", [Intramolecular vs. intermolecular forces in HCl. The covalent bond inside a molecule (blue) is about 25 times stronger than the attraction between two molecules (orange)], width: 92%) <fig10-intra>
 
@@ -132,7 +132,7 @@ All three are summed up in @tab10-imf.
 
 == Properties of Liquids
 
-Now let's see what IMFs actually do to a liquid. Honey pours slowly, water beads up on a waxed car, and water climbs up a thin glass tube. All of these come from the same intermolecular forces.
+Honey pours slowly, water beads up on a waxed car, and water climbs up a thin glass tube. All of these come from the same intermolecular forces.
 
 ==== Viscosity
 
@@ -342,7 +342,7 @@ A *phase diagram* shows which phase a substance is in at any temperature and pre
 
 #fig("figures/water-pd.svg", [Phase diagram of water (not to scale). The lines are where two phases are in equilibrium. Water's solid-liquid line slants to the left, which almost nothing else does], width: 82%) <fig10-waterpd>
 
-Here's how to read it:
+How to read it:
 
 - *The regions* - each open area is one phase: solid (ice), liquid or gas
 - *The lines* - on a line, the two phases on either side are in equilibrium. The line between liquid and gas is the vapor pressure curve from @fig10-vpcurves
@@ -393,7 +393,7 @@ Crystalline solids are sorted into four types by what the particles are and what
 
 === Covalent Network Solid
 
-A *covalent network solid* is one giant molecule. Every atom is covalently bonded to its neighbors all the way through the whole crystal (bottom left in @fig10-solids). To melt it you have to break actual covalent bonds, not just IMFs, so these are super hard and have really high melting points. Diamond is carbon with each C bonded to four other C's, and it's the hardest natural substance. Quartz (#ce("SiO2")) is another one. Most don't conduct electricity, since all the electrons are stuck in bonds. Graphite is the exception: it's carbon in flat sheets, and each sheet has electrons that can move along it.
+A *covalent network solid* is one giant molecule. Every atom is covalently bonded to its neighbors all the way through the whole crystal (bottom left in @fig10-solids). To melt it you have to break covalent bonds, which are way stronger than IMFs, so these are super hard and have really high melting points. Diamond is carbon with each C bonded to four other C's, and it's the hardest natural substance. Quartz (#ce("SiO2")) is another one. Most don't conduct electricity, since all the electrons are stuck in bonds. Graphite is the exception: it's carbon in flat sheets, and each sheet has electrons that can move along it.
 
 === Molecular Solid
 
@@ -604,7 +604,7 @@ The equations from this chapter:
 - *Density from a unit cell* - $d = ("atoms per cell" times "molar mass" \/ N_A) \/ a^3$
 - *Bragg equation* - $n lambda = 2 d sin theta$
 
-Almost everything in this chapter comes back to how strong the intermolecular forces are. Stronger IMFs mean a higher boiling point, higher melting point, higher viscosity, higher surface tension, bigger $dHvap$ and *lower* vapor pressure.
+Stronger IMFs mean a higher boiling point, higher melting point, higher viscosity, higher surface tension, bigger $dHvap$ and *lower* vapor pressure.
 
 The things to *MEMORIZE!!!*
 

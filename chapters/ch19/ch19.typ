@@ -70,7 +70,7 @@ The lighter d-block ions (like #ce("Cr^3+"), #ce("Fe^3+") and #ce("Co^2+")) make
 
 ==== Oxidation States
 
-This is the big thing that makes transition metals different. Across the first series, the number of oxidation states goes *up* to a max in the middle (manganese) and then *back down*, as shown in @fig19-ox-states.
+Across the first series, the number of oxidation states goes *up* to a max in the middle (manganese) and then *back down*, as shown in @fig19-ox-states.
 
 #fig("figures/ox-states.svg", [Oxidation states of the first transition series. Scandium through manganese can go all the way up to their group number by losing every 4s and 3d electron (dashed line). After manganese, the max drops off, and by zinc only +2 is left], width: 82%) <fig19-ox-states>
 
@@ -150,7 +150,7 @@ The copper from this is called *blister copper* (the escaping #ce("SO2") makes b
 
 ==== Isolation of Silver
 
-Silver is sometimes found as nuggets, but most of it is in veins mixed with other stuff. It's pulled out with *hydrometallurgy*, which means dissolving it in water instead of melting it. The trick is cyanide. Silver, silver sulfide and silver chloride all dissolve in a cyanide solution as the complex ion #ce("[Ag(CN)2]^-") (dicyanoargentate(I), a coordination compound from 19.2):
+Silver is sometimes found as nuggets, but most of it is in veins mixed with other stuff. It's pulled out with *hydrometallurgy*, which means dissolving it in water instead of melting it. Silver, silver sulfide and silver chloride all dissolve in a cyanide solution as the complex ion #ce("[Ag(CN)2]^-") (dicyanoargentate(I), a coordination compound from 19.2):
 
 #rxn("4 Ag(s) + 8 CN^-(aq) + O2(g) + 2 H2O(l) -> 4 [Ag(CN)2]^-(aq) + 4 OH^-(aq)")
 #rxn("2 Ag2S(s) + 8 CN^-(aq) + O2(g) + 2 H2O(l) -> 4 [Ag(CN)2]^-(aq) + 2 S(s) + 4 OH^-(aq)")
@@ -194,7 +194,7 @@ Heating the first series metals in air gives these oxides: #ce("Sc2O3"), #ce("Ti
 #rxn("FeC2O4(s) -> FeO(s) + CO(g) + CO2(g)")
 #rxn("Co(OH)2(s) -> CoO(s) + H2O(g)")
 
-Almost all of them are insoluble in water (#ce("CrO3") and #ce("Mn2O7") are the exceptions). What makes them interesting is their *acid-base behavior*, which depends on the oxidation state the same way the ionic-to-covalent thing does. It's in @tab19-oxides.
+Almost all of them are insoluble in water (#ce("CrO3") and #ce("Mn2O7") are the exceptions). Their *acid-base behavior* depends on the oxidation state the same way the ionic-to-covalent thing does. It's in @tab19-oxides.
 
 #figure(
   table(
@@ -249,7 +249,7 @@ The #ce("K^+") and #ce("Cl^-") are spectator ions, so they're left out of the ne
 
 === High-Temperature Superconductors
 
-A *superconductor* conducts electricity with *zero* resistance, so no energy is lost as heat. The catch is that it only works below a certain temperature. The older superconductors like NbTi and #ce("Nb3Sn") have to be colder than about 23 K, which means cooling them with liquid helium (it boils at 4 K), and that's expensive and hard to deal with.
+A *superconductor* conducts electricity with *zero* resistance, so no energy is lost as heat. But it only works below a certain temperature. The older superconductors like NbTi and #ce("Nb3Sn") have to be colder than about 23 K, which means cooling them with liquid helium (it boils at 4 K), and that's expensive and hard to deal with.
 
 In the 1980s, some transition metal *oxides* were found to superconduct way above that. The classic one is #ce("YBa2Cu3O7") (the "1-2-3" compound, from the ratio of its metals), which superconducts below 92 K. That's warm enough to cool with *liquid nitrogen* (77 K), which is about 1000 times cheaper to use than liquid helium. A bismuth-strontium-calcium-copper oxide got that up to 110 K. (A room-temperature superconductor was announced in 2020, but the paper was retracted in 2022, so the record still isn't anywhere near room temperature.)
 
@@ -257,7 +257,7 @@ They're brittle ceramics, which makes them hard to turn into wires. But they're 
 
 == Coordination Chemistry of Transition Metals
 
-This section is about *coordination compounds* (also called complexes): a metal ion with a bunch of molecules or ions stuck to it. They're everywhere. Hemoglobin, chlorophyll and vitamin #ce("B12") all have one at the center, and so do the catalysts that make polyethylene.
+*Coordination compounds* (also called complexes) are metal ions with a bunch of molecules or ions stuck to them. They're everywhere. Hemoglobin, chlorophyll and vitamin #ce("B12") all have one at the center, and so do the catalysts that make polyethylene.
 
 The bond that holds them together is a *coordinate covalent bond* from Chapter 7, where *both* electrons in the bond come from the same atom. In other words, it's a *Lewis acid-base* reaction (Chapter 15): the metal ion takes an electron pair, and the thing attached to it gives one.
 
@@ -409,7 +409,7 @@ These show up in *square planar* and *octahedral* complexes, but never in tetrah
 - *cis* - the two identical ligands are *next to each other* (90° apart)
 - *trans* - the two identical ligands are *across from each other* (180° apart)
 
-These are really different compounds, not just two ways of drawing the same thing. The two isomers of #ce("[Co(NH3)4Cl2]^+") are even different colors: cis is *violet* and trans is *green*. The cis one is also *polar* (the two Cl's are on the same side, so their pulls add up), while the trans one is *nonpolar* (the two Cl's pull in opposite directions and cancel). So they have different dipole moments and solubilities too. And for #ce("[Pt(NH3)2Cl2]"), cisplatin is a cancer drug and transplatin doesn't work at all.
+These are really different compounds. The two isomers of #ce("[Co(NH3)4Cl2]^+") are even different colors: cis is *violet* and trans is *green*. The cis one is also *polar* (the two Cl's are on the same side, so their pulls add up), while the trans one is *nonpolar* (the two Cl's pull in opposite directions and cancel). So they have different dipole moments and solubilities too. And for #ce("[Pt(NH3)2Cl2]"), cisplatin is a cancer drug and transplatin doesn't work at all.
 
 #block(breakable: false)[
 *Ex.* Name the complex #ce("cis-[Pt(NH3)2Cl2]") in @fig19-cistrans, and draw and name its other isomer.
@@ -456,7 +456,7 @@ There are also isomers where the actual bonds are different (*structural isomers
 
 === Coordination Complexes in Nature and Technology
 
-Coordination compounds aren't just a lab thing. Some of the most important molecules in living things are built around a metal ion held by a big ring-shaped ligand called a *porphyrin*, which bonds through 4 N's (a tetradentate chelate).
+Some of the most important molecules in living things are built around a metal ion held by a big ring-shaped ligand called a *porphyrin*, which bonds through 4 N's (a tetradentate chelate).
 
 - *Chlorophyll* - a #ce("Mg^2+") ion in a porphyrin-like ring. It absorbs red and violet light and reflects green, which is why plants are green, and the energy it absorbs runs photosynthesis. (Magnesium isn't a transition metal, so this shows main group metals make complexes too)
 - *Heme* (in hemoglobin) - an #ce("Fe^2+") ion in a porphyrin. That's 4 of its 6 octahedral spots. The 5th is an N from the protein, and the 6th is where #ce("O2") binds. It only carries oxygen when the iron is #ce("Fe^2+"). Carbon monoxide is so toxic because it binds to that 6th spot about 200 times more strongly than #ce("O2"), so it blocks oxygen from getting on
@@ -483,14 +483,14 @@ The same idea is used outside of medicine. Chelating agents are added to deterge
 The donor atoms are spread out along a short chain, so the molecule can't bend around enough to get more than two of them onto the same metal at once. The most common way it binds is through #ans[one S and one O], which closes a five-membered ring with the metal, the same size ring en makes in @fig19-dentate (b).
 ]
 
-The catch with chelation therapy is that it isn't picky enough. It can also grab metal ions the body *needs*, like #ce("Ca^2+"), #ce("Fe^2+"), #ce("Zn^2+") and #ce("Cu^2+"). That's why it's only used for actual heavy metal poisoning.
+Chelation therapy isn't picky enough, though. It can also grab metal ions the body *needs*, like #ce("Ca^2+"), #ce("Fe^2+"), #ce("Zn^2+") and #ce("Cu^2+"). That's why it's only used for actual heavy metal poisoning.
 
 ==== Electroplating and Cancer Drugs
 
 Two more big ones:
 
 - *Electroplating* - plating silver or gold onto something works way better from a solution of the cyanide complex (#ce("[Ag(CN)2]^-") or #ce("[Au(CN)2]^-")) than from the plain metal ion. The coating comes out smoother and sticks better
-- *Cisplatin* - #ce("cis-[Pt(NH3)2Cl2]"), approved as a cancer drug in 1978. It binds to the DNA in cancer cells and stops them from copying. Only the *cis* isomer works (that's geometric isomerism mattering a lot). Newer platinum drugs like carboplatin and oxaliplatin are based on it and have fewer side effects
+- *Cisplatin* - #ce("cis-[Pt(NH3)2Cl2]"), approved as a cancer drug in 1978. It binds to the DNA in cancer cells and stops them from copying. Only the *cis* isomer works. Newer platinum drugs like carboplatin and oxaliplatin are based on it and have fewer side effects
 
 === Transition Metal Catalysts
 
@@ -502,13 +502,13 @@ Dr. Deanna D'Alessandro, a chemist at the University of Sydney, designs new mate
 
 == Spectroscopic and Magnetic Properties of Coordination Compounds
 
-Now for why transition metal complexes are colored and magnetic. Valence bond theory (Chapter 8) can describe their shapes, but it can't explain either of these. The model that does is *crystal field theory*.
+Valence bond theory (Chapter 8) can describe the shapes of transition metal complexes, but it can't explain why they're colored and magnetic. The model that does is *crystal field theory*.
 
 === Crystal Field Theory
 
 - *Crystal field theory (CFT)* - a model that treats the metal ion and the ligands as just *point charges*. It ignores covalent bonding completely and only looks at how the ligands' electrons *repel* the metal's *d electrons*
 
-That sounds too simple to work, but it explains a lot. Here's the idea. A free metal ion's five d orbitals all have the same energy (they're *degenerate*). Now bring in six ligands from the six directions of an octahedron, along the x, y and z axes. Their lone pairs are negative, and so are the metal's d electrons, so the d electrons get pushed up in energy. But the five d orbitals point in different directions, so they *don't all get pushed up the same amount*. That's shown in @fig19-dorb.
+That sounds too simple to work, but it explains a lot. A free metal ion's five d orbitals all have the same energy (they're *degenerate*). Now bring in six ligands from the six directions of an octahedron, along the x, y and z axes. Their lone pairs are negative, and so are the metal's d electrons, so the d electrons get pushed up in energy. But the five d orbitals point in different directions, so they *don't all get pushed up the same amount*. That's shown in @fig19-dorb.
 
 #fig("figures/d-orbitals.svg", [Two d orbitals in an octahedral field, looking down the z axis at the 4 ligands in the xy plane. (a) #box[$d_(x^2-y^2)$] points straight at the ligands, so its electrons get repelled a lot. (b) #box[$d_(x y)$] points between them, so it's repelled less], width: 82%) <fig19-dorb>
 
@@ -535,7 +535,7 @@ Now fill in the d electrons. By Hund's rule (Chapter 6), electrons go into orbit
 
 - *Pairing energy (P)* - the energy it costs to put a second electron into an orbital that already has one
 
-For #dn(1) to #dn(3), there's no decision: each electron just goes into its own #t2g orbital. The 4th electron is where it gets interesting. It can either *pair up* in a #t2g orbital (costs P) or *jump up* to an #eg orbital (costs #doct). It does whichever is cheaper:
+For #dn(1) to #dn(3), there's no decision: each electron just goes into its own #t2g orbital. The 4th electron can either *pair up* in a #t2g orbital (costs P) or *jump up* to an #eg orbital (costs #doct). It does whichever is cheaper:
 
 - *Δ#sub[oct] < P* (weak-field ligand) - it's cheaper to jump up, so the electrons spread out into all five orbitals before pairing. Lots of unpaired electrons, so this is a *high-spin complex*
 - *Δ#sub[oct] > P* (strong-field ligand) - it's cheaper to pair up, so the electrons fill all three #t2g orbitals before any go into #eg. Fewer unpaired electrons, so this is a *low-spin complex*
@@ -614,7 +614,7 @@ For #ce("[Fe(H2O)6]^2+") with 4 unpaired electrons, $mu = sqrt(4(6)) = 4.90$ BM.
 
 === Colors of Transition Metal Complexes
 
-Here's where the color comes from. The gap #doct happens to be about the same size as the energy of a photon of *visible light*. So when white light hits a complex, a d electron can absorb a photon and jump from a #t2g orbital up to an #eg orbital. The photon it absorbs has exactly the energy of the gap:
+The gap #doct happens to be about the same size as the energy of a photon of *visible light*. So when white light hits a complex, a d electron can absorb a photon and jump from a #t2g orbital up to an #eg orbital. The photon it absorbs has exactly the energy of the gap:
 
 #block(breakable: false, width: 100%)[
 $ Delta_"oct" = E_"photon" = h nu = (h c) / lambda $

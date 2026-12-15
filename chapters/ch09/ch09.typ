@@ -10,9 +10,9 @@
 
 = Gases
 
-This chapter is all about gases, which are honestly the easiest state of matter to do math with. Solids and liquids all behave differently depending on what they're made of, but almost every gas follows the same few rules no matter what it is. Helium in a balloon, the air in your lungs and the #ce("CO2") in a soda can all obey the same equation, $P V = n R T$.
+Gases are honestly the easiest state of matter to do math with. Solids and liquids all behave differently depending on what they're made of, but almost every gas follows the same few rules no matter what it is. Helium in a balloon, the air in your lungs and the #ce("CO2") in a soda can all obey the same equation, $P V = n R T$.
 
-The chapter goes in this order. First we figure out what gas pressure is and how to measure it. Then we build the ideal gas law one piece at a time from four simpler laws. After that we use it for stoichiometry, mixtures of gases and gas collected over water. Then we look at how fast gases spread out, and we explain *why* all of these laws work with the kinetic-molecular theory. Last, we see where the ideal gas law stops working, because real gases aren't perfect.
+First we figure out what gas pressure is and how to measure it. Then we build the ideal gas law one piece at a time from four simpler laws. After that we use it for stoichiometry, mixtures of gases and gas collected over water. Then we look at how fast gases spread out, and we explain *why* all of these laws work with the kinetic-molecular theory. Last, we see where the ideal gas law stops working, because real gases aren't perfect.
 
 == Gas Pressure
 
@@ -204,7 +204,7 @@ If you add more gas at the same temperature and pressure, the volume goes up. Th
 
 $ V prop n #h(2em) "or" #h(2em) V_1/n_1 = V_2/n_2 #h(2em) ("constant" P "and" T) $
 
-So doubling the moles of gas doubles the volume. The cool part is that it doesn't matter what the gas is. *Equal volumes of any gases at the same temperature and pressure have the same number of molecules.* A liter of helium and a liter of carbon dioxide at the same T and P have the same number of molecules in them, even though the #ce("CO2") molecules are 11 times heavier.
+So doubling the moles of gas doubles the volume. It doesn't matter what the gas is. *Equal volumes of any gases at the same temperature and pressure have the same number of molecules.* A liter of helium and a liter of carbon dioxide at the same T and P have the same number of molecules in them, even though the #ce("CO2") molecules are 11 times heavier.
 
 *Ex.* A balloon holding 0.0500 mol of helium has a volume of 1.20 L. If 0.0250 mol more helium is added at the same temperature and pressure, what is the new volume?
 
@@ -306,11 +306,11 @@ $ V = (n R T)/P = (#xq("1", "mol") times 0.08206 "L" dot #x("atm") \/ (#x("mol")
 
 To get a feel for how big that is, 22.4 L is a cube about 28 cm on a side, which is a little bigger than a basketball. And because of Avogadro's law, *every* gas fills that same 22.4 L per mole at STP, even though a mole of #ce("CO2") weighs 11 times more than a mole of He.
 
-Heads up: IUPAC (the group that sets chemistry rules) changed standard pressure to 1 bar instead of 1 atm, and at 1 bar the molar volume is 22.7 L. Chemistry 2e and most US classes still use 1 atm and 22.4 L, but check which one your class uses.
+IUPAC (the group that sets chemistry rules) changed standard pressure to 1 bar instead of 1 atm, and at 1 bar the molar volume is 22.7 L. Chemistry 2e and most US classes still use 1 atm and 22.4 L, but check which one your class uses.
 
 == Stoichiometry of Gaseous Substances, Mixtures, and Reactions
 
-Now that we have $P V = n R T$, we can use it to find things like the density of a gas, the molar mass of an unknown gas, the pressure of each gas in a mixture, and how much gas a reaction makes. The main idea is that the ideal gas law is just another way to get *moles*, and once you have moles, it's the same stoichiometry as Chapter 4.
+Now that we have $P V = n R T$, we can use it to find things like the density of a gas, the molar mass of an unknown gas, the pressure of each gas in a mixture, and how much gas a reaction makes. The ideal gas law is just another way to get *moles*, and once you have moles, it's the same stoichiometry as Chapter 4.
 
 === Gas Density and Molar Mass
 
@@ -489,7 +489,7 @@ Gas molecules are always flying around, so gases spread out on their own. If som
 
 #fig("figures/diff-eff.svg", [(a) Diffusion: two gases mix on their own over time. (b) Effusion: a gas escapes one molecule at a time through a tiny hole], width: 95%) <fig9-diffeff>
 
-The big question is how fast. Lighter molecules move faster (we'll see exactly why in the next section), so lighter gases effuse and diffuse faster. *Graham's law of effusion* says the rate of effusion is inversely proportional to the square root of the molar mass:
+How fast depends on the mass. Lighter molecules move faster (we'll see exactly why in the next section), so lighter gases effuse and diffuse faster. *Graham's law of effusion* says the rate of effusion is inversely proportional to the square root of the molar mass:
 
 $ "rate of effusion" prop 1/sqrt(cal(M)) #h(3em) ("rate A")/("rate B") = sqrt(cal(M)_B / cal(M)_A) $
 
@@ -535,7 +535,7 @@ In a real tube the ring shows up close to this spot. It's not perfect, because t
 
 === Use of Diffusion for Nuclear Energy Applications: Uranium Enrichment
 
-Graham's law has a really important real-world use. Natural uranium is only about 0.72% uranium-235, the isotope that actually works as nuclear fuel. The other 99.3% is uranium-238. Most reactors need fuel that's 3 to 5% U-235, so the U-235 has to be concentrated, which is called *enrichment*.
+Natural uranium is only about 0.72% uranium-235, the isotope that actually works as nuclear fuel. The other 99.3% is uranium-238. Most reactors need fuel that's 3 to 5% U-235, so the U-235 has to be concentrated, which is called *enrichment*.
 
 Isotopes are chemically identical, so you can't separate them with a reaction. But they have slightly different masses. If uranium is turned into the gas uranium hexafluoride, #ce("UF6"), then #ce("^235UF6") (349.0 g/mol) effuses a tiny bit faster than #ce("^238UF6") (352.0 g/mol):
 
@@ -553,11 +553,11 @@ So far, all the gas laws have just been things people measured. The *kinetic-mol
 + The molecules don't attract or repel each other or the walls. Their collisions are *elastic*, meaning no energy gets lost when they bounce
 + The average kinetic energy of the molecules is proportional to the kelvin temperature
 
-That last one is the big one. Temperature is *literally* a measure of how fast the molecules are moving on average. That's why the kelvin scale starts at absolute zero, where the motion would stop.
+The last one means temperature is *literally* a measure of how fast the molecules are moving on average. That's why the kelvin scale starts at absolute zero, where the motion would stop.
 
 === The Kinetic-Molecular Theory Explains the Behavior of Gases, Part I
 
-Let's go through each gas law and explain it with the molecules. The four cases are drawn in @fig9-kmtlaws, and @tab9-kmt sums them up.
+Each gas law can be explained with the molecules. The four cases are drawn in @fig9-kmtlaws, and @tab9-kmt sums them up.
 
 - *Amontons's law (P and T)* - heat the gas and the molecules move faster. Faster molecules hit the walls harder *and* more often, so the pressure goes up
 - *Charles's law (V and T)* - heat the gas and the molecules hit harder, but now the piston can move. It gets pushed up until the pressure is back to where it was, so the volume goes up
@@ -643,7 +643,7 @@ There are two reasons a real gas isn't ideal, and they're drawn in @fig9-realwhy
 
 In @fig9-z, #ce("CO2") dips way below 1 first, because its molecules attract each other the most, so the attractions win at medium pressures. At really high pressures, the size of the molecules always wins, and every gas ends up above 1. Helium barely attracts anything, so it goes straight above 1.
 
-Here's how to remember when a gas acts ideal: *real gases act most ideal at low pressure and high temperature.* At low pressure the molecules are far apart, so their size and their attractions don't matter. At high temperature they're moving so fast that the attractions can't hold on to them. A real gas acts the least ideal at high pressure and low temperature, which is the same as saying when it's close to turning into a liquid.
+*Real gases act most ideal at low pressure and high temperature.* At low pressure the molecules are far apart, so their size and their attractions don't matter. At high temperature they're moving so fast that the attractions can't hold on to them. A real gas acts the least ideal at high pressure and low temperature, which is the same as saying when it's close to turning into a liquid.
 
 To fix the ideal gas law for real gases, Johannes van der Waals added two corrections, one for each problem. The result is the *van der Waals equation*:
 
