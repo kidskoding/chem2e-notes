@@ -68,6 +68,9 @@
   show figure: set block(above: 2.5em, below: 2.5em)
   show outline.entry: set block(above: 1em)
   set figure(kind: image, gap: 1em, numbering: n => numbering("1.1", counter(heading).get().first(), n))
+  // Floating figures go to the top or bottom of a page, so the text after them fills the space instead of a blank gap.
+  set figure(placement: auto)
+  set place(clearance: 2em)
 
   show heading.where(level: 1): it => {
     counter(figure.where(kind: image)).update(0)

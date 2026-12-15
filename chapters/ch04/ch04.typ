@@ -3,7 +3,7 @@
 #show: chapter.with(4)
 
 // image() resolves paths from the file that calls it, so this must live here, not in the template.
-#let fig(path, caption, width: 85%) = figure(image(path, width: width), caption: caption)
+#let fig(path, caption, width: 85%, placement: auto) = figure(image(path, width: width), caption: caption, placement: placement)
 #let q(n, s) = [#n #ce(s)]
 #let xq(n, s) = [#n #x(s)]
 
@@ -569,7 +569,7 @@ The apparatus in @fig4-comb has two traps. Each one is weighed before and after,
 
 The whole calculation is mapped out in @fig4-combmath.
 
-#fig("figures/combustion-math.svg", [Combustion analysis math. Each product's mass turns into moles of one element, and the mole ratio of the elements gives the empirical formula], width: 92%) <fig4-combmath>
+#fig("figures/combustion-math.svg", [Combustion analysis math. Each product's mass turns into moles of one element, and the mole ratio of the elements gives the empirical formula], width: 92%, placement: none) <fig4-combmath>
 
 #heading(level: 2, numbering: none)[Chapter 4 Summary] <summary4>
 
