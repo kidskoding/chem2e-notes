@@ -1,5 +1,6 @@
 """Draws every figure for the Chapter 4 notes as SVG (run: python3 make_figures.py)."""
 import math
+import re
 import sys
 from pathlib import Path
 
@@ -7,55 +8,42 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from matplotlib import font_manager
 from matplotlib.patches import Circle, FancyArrowPatch, FancyBboxPatch, Polygon, Rectangle
 
 OUT = Path(__file__).resolve().parent
 
-for f in Path("/usr/share/fonts/opentype/inter").glob("Inter-*.otf"):
-    font_manager.fontManager.addfont(str(f))
-
+# Text stays as text and is set in the book's font (New Computer Modern) when Typst places the SVG.
+# DejaVu Serif is only used here for layout metrics; see fix_svg().
 plt.rcParams.update({
-    "font.family": "Inter",
+    "font.family": "DejaVu Serif",
     "font.size": 10,
-    "mathtext.fontset": "custom",
-    "mathtext.rm": "Inter",
-    "mathtext.it": "Inter:italic",
-    "mathtext.bf": "Inter:bold",
-    "svg.fonttype": "path",
-    "axes.edgecolor": "#5b6170",
-    "axes.labelcolor": "#1f2430",
-    "xtick.color": "#5b6170",
-    "ytick.color": "#5b6170",
-    "text.color": "#1f2430",
+    "svg.fonttype": "none",
+    "axes.edgecolor": "#000000",
+    "axes.labelcolor": "#000000",
+    "xtick.color": "#000000",
+    "ytick.color": "#000000",
+    "text.color": "#000000",
 })
 
-INK = "#1f2430"
-MUTED = "#5b6170"
-GRID = "#d9dce3"
-BLUE = "#257de0"
-ORANGE = "#f47230"
-AQUA = "#00b894"
-YELLOW = "#f2a600"
-MAGENTA = "#ee7fac"
-GREEN = "#008a17"
-VIOLET = "#6a4ce2"
-RED = "#ec4647"
-SOFT_BLUE = "#eaf1f8"
-SOFT_ORANGE = "#fdeee5"
-SOFT_GREEN = "#e6f4ea"
-SOFT_GRAY = "#f2f3f6"
+# Same look as the CS 225 diagrams: black lines, white boxes, and a light yellow to mark what matters.
+INK = "#000000"
+MUTED = "#4d4d4d"
+GRID = "#d4d4d4"
+HL = "#fff199"
+BLUE = ORANGE = AQUA = YELLOW = MAGENTA = GREEN = VIOLET = RED = INK
+SOFT_BLUE = SOFT_ORANGE = SOFT_GREEN = SOFT_GRAY = "#ffffff"
 
-# CPK-style atom colors so the particle pictures read like the textbook's.
+# Grayscale atoms, told apart by shade and size (see each figure's legend).
 ATOM = {
     "H": ("#ffffff", 0.20),
-    "C": ("#3d3d3d", 0.30),
-    "O": ("#e8413c", 0.30),
-    "N": ("#3b6fd8", 0.30),
-    "Cl": ("#3fbf4f", 0.36),
-    "Na": ("#9b59d0", 0.34),
-    "Ag": ("#b8bcc6", 0.34),
-    "Ca": ("#8f8f8f", 0.34),
+    "C": ("#2b2b2b", 0.30),
+    "O": ("#a6a6a6", 0.30),
+    "N": ("#5c5c5c", 0.30),
+    "F": ("#d9d9d9", 0.28),
+    "Cl": ("#d9d9d9", 0.36),
+    "Na": ("#ffffff", 0.34),
+    "Ag": ("#ffffff", 0.34),
+    "Ca": ("#ffffff", 0.34),
 }
 
 MOLECULES = {
@@ -66,11 +54,42 @@ MOLECULES = {
     "H2": [("H", -0.16, 0), ("H", 0.16, 0)],
     "Cl2": [("Cl", -0.30, 0), ("Cl", 0.30, 0)],
     "HCl": [("Cl", 0.12, 0), ("H", -0.36, 0)],
+    "HF": [("F", 0.10, 0), ("H", -0.34, 0)],
 }
+
+
+SUB = dict(zip("₀₁₂₃₄₅₆₇₈₉₊₋", "0123456789+−"))
+SUP = dict(zip("⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻", "0123456789+−"))
+
+
+def scripts(text):
+    """Unicode sub/superscripts become tspans, since the book font has no glyphs for them."""
+    out, i = [], 0
+    while i < len(text):
+        kind = "sub" if text[i] in SUB else "sup" if text[i] in SUP else None
+        j = i
+        while j < len(text) and ("sub" if text[j] in SUB else "sup" if text[j] in SUP else None) == kind:
+            j += 1
+        seg = text[i:j]
+        if kind == "sub":
+            out.append('<tspan baseline-shift="-0.25em" font-size="72%">' + "".join(SUB[c] for c in seg) + "</tspan>")
+        elif kind == "sup":
+            out.append('<tspan baseline-shift="0.4em" font-size="72%">' + "".join(SUP[c] for c in seg) + "</tspan>")
+        else:
+            out.append(seg)
+        i = j
+    return "".join(out)
+
+
+def fix_svg(path):
+    svg = path.read_text().replace("DejaVu Serif", "New Computer Modern")
+    svg = re.sub(r"(<text[^>]*>)([^<]*)(</text>)", lambda m: m.group(1) + scripts(m.group(2)) + m.group(3), svg)
+    path.write_text(svg)
 
 
 def save(fig, name):
     fig.savefig(OUT / f"{name}.svg", bbox_inches="tight", pad_inches=0.04, transparent=True)
+    fix_svg(OUT / f"{name}.svg")
     if "--png" in sys.argv:
         fig.savefig(OUT / "_preview" / f"{name}.png", bbox_inches="tight", dpi=110, facecolor="white")
     plt.close(fig)
@@ -99,9 +118,10 @@ def molecule(ax, name, x, y, scale=1.0, rot=0.0):
         atom(ax, el, x + rx * scale, y + ry * scale, scale)
 
 
-def ion(ax, label, x, y, color, r=0.30, text_color="white", fs=8):
-    ax.add_patch(Circle((x, y), r, facecolor=color, edgecolor=INK, lw=0.8, zorder=3))
-    ax.text(x, y, label, ha="center", va="center", fontsize=fs, color=text_color, zorder=4, fontweight="semibold")
+def ion(ax, label, x, y, color, r=0.30, text_color=INK, fs=8):
+    fill = color if color in ("#ffffff", HL) else "#ffffff"
+    ax.add_patch(Circle((x, y), r, facecolor=fill, edgecolor=INK, lw=0.8, zorder=3))
+    ax.text(x, y, label, ha="center", va="center", fontsize=fs, color=text_color, zorder=4)
 
 
 def arrow(ax, x0, y0, x1, y1, color=INK, lw=1.4, style="-|>", ms=12, ls="-", z=2, rad=0.0):
@@ -109,7 +129,7 @@ def arrow(ax, x0, y0, x1, y1, color=INK, lw=1.4, style="-|>", ms=12, ls="-", z=2
                                  linestyle=ls, zorder=z, connectionstyle=f"arc3,rad={rad}", shrinkA=0, shrinkB=0))
 
 
-def rbox(ax, x, y, w, h, text, fc=SOFT_BLUE, ec=BLUE, fs=9, weight="normal", tc=INK, lw=1.1, pad=0.06, z=2):
+def rbox(ax, x, y, w, h, text, fc="#ffffff", ec=INK, fs=9, weight="normal", tc=INK, lw=1.1, pad=0.06, z=2):
     ax.add_patch(FancyBboxPatch((x - w / 2, y - h / 2), w, h, boxstyle=f"round,pad={pad},rounding_size=0.12",
                                 facecolor=fc, edgecolor=ec, lw=lw, zorder=z))
     ax.text(x, y, text, ha="center", va="center", fontsize=fs, fontweight=weight, color=tc, zorder=z + 1,
@@ -117,7 +137,7 @@ def rbox(ax, x, y, w, h, text, fc=SOFT_BLUE, ec=BLUE, fs=9, weight="normal", tc=
 
 
 def beaker(ax, x0, y0, w, h, liquid=0.78, label=None):
-    ax.add_patch(Rectangle((x0, y0), w, h * liquid, facecolor="#e9f3fb", edgecolor="none", zorder=1))
+    ax.add_patch(Rectangle((x0, y0), w, h * liquid, facecolor="#f2f2f2", edgecolor="none", zorder=1))
     ax.plot([x0, x0, x0 + w, x0 + w], [y0 + h, y0, y0, y0 + h], color=INK, lw=1.6, zorder=5,
             solid_capstyle="round")
     ax.plot([x0 - 0.12, x0], [y0 + h + 0.08, y0 + h], color=INK, lw=1.6, zorder=5)
@@ -187,12 +207,10 @@ def fig_methane_particles():
     molecule(ax, "H2O", 13.1, 2.85, 1.25)
     molecule(ax, "H2O", 13.1, 1.25, 1.25)
     arrow(ax, 6.9, 2.1, 8.1, 2.1, lw=2, ms=16)
-    ax.text(3.35, 4.25, r"1 CH$_4$  +  2 O$_2$", ha="center", fontsize=10.5)
-    ax.text(11.65, 4.25, r"1 CO$_2$  +  2 H$_2$O", ha="center", fontsize=10.5)
+    ax.text(3.35, 4.25, "1 CH₄  +  2 O₂", ha="center", fontsize=10.5)
+    ax.text(11.65, 4.25, "1 CO₂  +  2 H₂O", ha="center", fontsize=10.5)
     for cx, lines in ((3.35, ["C: 1", "H: 4", "O: 2 × 2 = 4"]), (11.65, ["C: 1", "H: 2 × 2 = 4", "O: 2 + 2 = 4"])):
         ax.text(cx, -0.25, "     ".join(lines), ha="center", va="center", fontsize=9.5, color=MUTED)
-    ax.text(11.3, -1.15, "Same atoms on both sides, just rearranged", ha="center",
-            fontsize=9.5, color=GREEN, fontweight="semibold")
     # legend
     for i, (el, lab) in enumerate((("C", "carbon"), ("H", "hydrogen"), ("O", "oxygen"))):
         atom(ax, el, 0.55 + i * 2.1, -1.15, 0.8)
@@ -209,8 +227,8 @@ def fig_ionic_beakers():
     spots = [(0.8, 3.1), (1.6, 3.3), (2.5, 3.0), (3.2, 3.3), (0.8, 2.0), (1.6, 1.9), (2.4, 2.1), (3.2, 1.9),
              (0.9, 0.8), (1.7, 0.6), (2.5, 0.9), (3.2, 0.7)]
     kinds = ["Ca", "Cl", "Ag", "NO3", "Cl", "Ag", "NO3", "Cl", "Ag", "NO3", "Cl", "Ca"]
-    style = {"Ca": ("Ca²⁺", "#8f8f8f", 0.30), "Cl": ("Cl⁻", "#3fbf4f", 0.27), "Ag": ("Ag⁺", "#9aa0ab", 0.27),
-             "NO3": ("NO₃⁻", BLUE, 0.31)}
+    style = {"Ca": ("Ca²⁺", "#ffffff", 0.30), "Cl": ("Cl⁻", HL, 0.27), "Ag": ("Ag⁺", HL, 0.27),
+             "NO3": ("NO₃⁻", "#ffffff", 0.31)}
     for (x, y), k in zip(spots, kinds):
         lab, col, r = style[k]
         ion(ax, lab, x, y, col, r=r, fs=6.5)
@@ -223,15 +241,11 @@ def fig_ionic_beakers():
         ion(ax, lab, x, y, col, r=r, fs=6.5)
     for i in range(6):
         x = 6.75 + i * 0.5
-        ax.add_patch(Rectangle((x - 0.2, 0.08), 0.42, 0.42, facecolor="#f4f4f4", edgecolor=INK, lw=0.8, zorder=3))
-    ax.text(8.0, 0.95, "AgCl(s) precipitate", ha="center", fontsize=8, color=INK, fontweight="semibold")
-    # right panel: legend / explanation
-    ax.text(10.6, 4.3, "Spectator ions", fontsize=10, fontweight="bold", color=INK)
-    ax.text(10.6, 3.65, "Ca²⁺ and NO₃⁻ are still floating\naround in the same form.\nThey watched the reaction.",
-            fontsize=8.6, color=MUTED, va="top", linespacing=1.35)
-    ax.text(10.6, 1.55, "What actually reacted", fontsize=10, fontweight="bold", color=INK)
-    ax.text(10.6, 0.95, "Ag⁺ + Cl⁻ → AgCl(s)\n(the net ionic equation)", fontsize=8.6, color=GREEN, va="top",
-            linespacing=1.35)
+        ax.add_patch(Rectangle((x - 0.2, 0.08), 0.42, 0.42, facecolor=HL, edgecolor=INK, lw=0.8, zorder=3))
+    ax.text(8.0, 0.95, "AgCl(s) precipitate", ha="center", fontsize=8, color=INK, fontweight="bold")
+    ax.text(10.6, 4.1, "spectators: Ca²⁺, NO₃⁻", fontsize=9, color=INK)
+    ax.text(10.6, 1.2, "reacted: Ag⁺ + Cl⁻", fontsize=9, color=INK, fontweight="bold")
+    ax.add_patch(Rectangle((10.45, 0.95), 4.3, 0.75, facecolor=HL, edgecolor="none", zorder=0))
     save(fig, "ionic-beakers")
 
 
@@ -239,20 +253,20 @@ def fig_ionic_beakers():
 
 def fig_reaction_types():
     fig, ax = canvas(7.2, 3.3, (0, 15), (0, 7))
-    rbox(ax, 7.5, 6.2, 6.2, 0.9, "Chemical reactions in Ch. 4", fc=INK, ec=INK, tc="white", weight="bold", fs=10)
+    rbox(ax, 7.5, 6.2, 6.2, 0.9, "Chemical reactions in Ch. 4", fc=HL, ec=INK, weight="bold", fs=10)
     cols = [
         (2.4, "Precipitation", ORANGE, SOFT_ORANGE,
          "two solutions mix and\nan insoluble solid forms", "Ag⁺ + Cl⁻ → AgCl(s)"),
-        (7.5, "Acid–base", AQUA, "#e3f6f1",
+        (7.5, "Acid–base", AQUA, "#ffffff",
          "an H⁺ ion moves from\nthe acid to the base", "H₃O⁺ + OH⁻ → 2H₂O"),
-        (12.6, "Oxidation–reduction", VIOLET, "#eeeafc",
+        (12.6, "Oxidation–reduction", VIOLET, "#ffffff",
          "electrons move, so\noxidation numbers change", "Zn + Cu²⁺ → Zn²⁺ + Cu"),
     ]
     for x, name, ec, fc, what, ex in cols:
         arrow(ax, 7.5, 5.7, x, 4.95, color=MUTED, lw=1.1, ms=10, style="-")
         rbox(ax, x, 4.5, 4.3, 0.85, name, fc=fc, ec=ec, weight="bold", fs=10)
         ax.text(x, 3.45, what, ha="center", va="center", fontsize=8.8, color=INK, linespacing=1.3)
-        ax.text(x, 2.35, ex, ha="center", va="center", fontsize=9, color=ec, fontweight="semibold")
+        ax.text(x, 2.35, ex, ha="center", va="center", fontsize=9, color=ec, fontweight="bold")
     ax.text(7.5, 1.35, "neutralization:\nacid + base → salt + water", ha="center", fontsize=8.5, color=MUTED,
             va="center", linespacing=1.3)
     ax.text(12.6, 1.35, "includes combustion and\nsingle displacement", ha="center", fontsize=8.5, color=MUTED,
@@ -266,7 +280,7 @@ def fig_precip_flow():
     fig, ax = canvas(7.2, 3.9, (0, 15), (0, 8.4))
     rbox(ax, 3.0, 7.4, 5.4, 1.0, "Mix two ionic solutions\nAB(aq) + CD(aq)", fs=9)
     arrow(ax, 3.0, 6.8, 3.0, 6.05)
-    rbox(ax, 3.0, 5.1, 5.4, 1.5, "Swap partners\n(cation of one with anion of other)\nmakes AD and CB", fs=8.6)
+    rbox(ax, 3.0, 5.1, 5.4, 1.5, "Swap partners\n(cation of one, anion of other)\nmakes AD and CB", fs=8.6)
     arrow(ax, 3.0, 4.25, 3.0, 3.5)
     rbox(ax, 3.0, 2.85, 5.4, 1.0, "Check AD and CB against\nthe solubility rules", fs=8.8)
     arrow(ax, 5.85, 2.95, 8.5, 4.9, color=GREEN)
@@ -274,8 +288,8 @@ def fig_precip_flow():
     ax.text(7.3, 3.35, "one is insoluble", fontsize=8.3, color=GREEN, ha="left", va="center")
     ax.text(7.3, 2.55, "both are soluble", fontsize=8.3, color=RED, ha="left", va="center")
     rbox(ax, 11.7, 4.9, 5.8, 1.6, "Precipitate forms!\nWrite it as (s) and keep it\ntogether in the net ionic equation",
-         fc=SOFT_GREEN, ec=GREEN, fs=8.8)
-    rbox(ax, 11.7, 1.3, 5.8, 1.3, "No reaction (NR)\nall four ions just stay dissolved", fc="#fdecec", ec=RED,
+         fc=HL, ec=INK, fs=8.8)
+    rbox(ax, 11.7, 1.3, 5.8, 1.3, "No reaction (NR)\nall four ions just stay dissolved", fc="#ffffff", ec=INK,
          fs=8.8)
     save(fig, "precip-flow")
 
@@ -287,21 +301,19 @@ def fig_neutralization():
                                 facecolor=SOFT_GRAY, edgecolor=GRID))
     ax.add_patch(FancyBboxPatch((9.0, 0.2), 6.3, 3.6, boxstyle="round,pad=0,rounding_size=0.25",
                                 facecolor=SOFT_GRAY, edgecolor=GRID))
-    ion(ax, "H₃O⁺", 1.3, 2.7, RED, r=0.42, fs=7.5)
-    ion(ax, "Cl⁻", 2.8, 2.9, "#3fbf4f", r=0.36, fs=7.5)
+    ion(ax, "H₃O⁺", 1.3, 2.7, HL, r=0.42, fs=7.5)
+    ion(ax, "Cl⁻", 2.8, 2.9, "#ffffff", r=0.36, fs=7.5)
     ion(ax, "Na⁺", 4.2, 1.2, VIOLET, r=0.36, fs=7.5)
-    ion(ax, "OH⁻", 5.5, 1.4, BLUE, r=0.42, fs=7.5)
+    ion(ax, "OH⁻", 5.5, 1.4, HL, r=0.42, fs=7.5)
     ax.text(1.9, 0.75, "from HCl", fontsize=8, color=MUTED, ha="center")
     ax.text(4.9, 3.25, "from NaOH", fontsize=8, color=MUTED, ha="center")
     arrow(ax, 7.0, 2.0, 8.6, 2.0, lw=2, ms=16)
     molecule(ax, "H2O", 10.4, 2.5, 1.3)
     molecule(ax, "H2O", 11.8, 1.5, 1.3)
-    ion(ax, "Cl⁻", 13.3, 2.9, "#3fbf4f", r=0.36, fs=7.5)
+    ion(ax, "Cl⁻", 13.3, 2.9, "#ffffff", r=0.36, fs=7.5)
     ion(ax, "Na⁺", 14.3, 1.3, VIOLET, r=0.36, fs=7.5)
     ax.text(11.1, 3.35, "2 H₂O(l)", fontsize=8.5, ha="center", color=INK)
     ax.text(13.8, 0.45, "spectators", fontsize=8, ha="center", color=MUTED, fontstyle="italic")
-    ax.text(7.75, -0.55, "H₃O⁺(aq) + OH⁻(aq) → 2H₂O(l)     the H⁺ jumps from hydronium to hydroxide",
-            ha="center", fontsize=9, color=AQUA, fontweight="semibold")
     save(fig, "neutralization")
 
 
@@ -318,11 +330,11 @@ def fig_oxnum_line():
     ax.add_patch(FancyArrowPatch((0, 0.25), (2.7, 0.25), connectionstyle="arc3,rad=-0.45", arrowstyle="-|>",
                                  mutation_scale=14, color=ORANGE, lw=2))
     ax.text(1.35, 1.45, "Fe: 0 → +3   oxidized (loses 3 e⁻)", ha="center", fontsize=9.5, color=ORANGE,
-            fontweight="semibold")
+            fontweight="bold")
     ax.add_patch(FancyArrowPatch((0, -0.75), (-1.8, -0.75), connectionstyle="arc3,rad=-0.45", arrowstyle="-|>",
                                  mutation_scale=14, color=BLUE, lw=2))
     ax.text(-0.9, -1.55, "O: 0 → −2   reduced (gains 2 e⁻)", ha="center", fontsize=9.5, color=BLUE,
-            fontweight="semibold")
+            fontweight="bold")
     ax.text(-3.35, 1.35, "4Fe(s) + 3O₂(g) → 2Fe₂O₃(s)", fontsize=9.5, color=INK)
     save(fig, "oxnum-line")
 
@@ -337,8 +349,8 @@ def fig_mole_map():
              "gB": (R, 2.4, "grams of B"), "vA": (L, 2.4, "liters of\nsolution A"), "pA": (R, 6.6, "particles of A")}
     for k, (x, y, t) in nodes.items():
         main = k in ("nA", "nB")
-        rbox(ax, x, y, w, h, t, fc=INK if main else SOFT_BLUE, ec=INK if main else BLUE,
-             tc="white" if main else INK, weight="bold" if main else "normal", fs=10)
+        rbox(ax, x, y, w, h, t, fc=HL if main else "#ffffff", ec=INK,
+             tc=INK, weight="bold" if main else "normal", fs=10)
     a0, a1, b0, b1 = L + w / 2 + 0.15, M - w / 2 - 0.15, M + w / 2 + 0.15, R - w / 2 - 0.15
     arrow(ax, a0, 6.85, a1, 6.85, color=BLUE)
     ax.text((a0 + a1) / 2, 7.3, "÷ molar mass of A", ha="center", fontsize=8.6, color=BLUE)
@@ -350,13 +362,11 @@ def fig_mole_map():
     ax.text((b0 + b1) / 2, 5.75, "÷ 6.022×10²³", ha="center", fontsize=8, color=MUTED)
     arrow(ax, M, 5.85, M, 3.15, color=ORANGE, lw=2.2, ms=16)
     ax.text(M + 0.25, 4.5, "× mole ratio\nfrom the balanced\nequation (B/A)", ha="left", va="center", fontsize=9,
-            color=ORANGE, fontweight="semibold", linespacing=1.3)
+            color=ORANGE, fontweight="bold", linespacing=1.3)
     arrow(ax, b0, 2.4, b1, 2.4, color=BLUE)
     ax.text((b0 + b1) / 2, 2.85, "× molar mass of B", ha="center", fontsize=8.6, color=BLUE)
     arrow(ax, L + w / 2 + 0.15, 2.4, M - w / 2 - 0.15, 6.05, color=MUTED)
     ax.text(4.75, 3.3, "× molarity\n(mol/L)", ha="left", va="center", fontsize=8.4, color=MUTED, linespacing=1.2)
-    ax.text(8.0, 0.75, "Every road goes through moles. You can't jump from grams of A to grams of B.",
-            ha="center", fontsize=9, color=INK, fontstyle="italic")
     save(fig, "mole-map")
 
 
@@ -367,16 +377,15 @@ def fig_mole_ratio():
         for i in range(n):
             ax.add_patch(Circle((x0 + i * 0.75, y), 0.3, facecolor=color, edgecolor=INK, lw=0.8))
         ax.text(x0 + (n - 1) * 0.375, y - 0.75, label, ha="center", fontsize=9, color=INK)
-    tokens(0.8, 2.6, 2, "#b8bcc6", "2 mol Al")
+    tokens(0.8, 2.6, 2, "#ffffff", "2 mol Al")
     ax.text(2.55, 2.6, "+", fontsize=15, ha="center", va="center")
-    tokens(3.4, 2.6, 3, VIOLET, "3 mol I₂")
+    tokens(3.4, 2.6, 3, "#8c8c8c", "3 mol I₂")
     arrow(ax, 5.7, 2.6, 7.2, 2.6, lw=2, ms=16)
-    tokens(7.9, 2.6, 2, YELLOW, "2 mol AlI₃")
+    tokens(7.9, 2.6, 2, HL, "2 mol AlI₃")
     ax.text(10.1, 3.4, "Stoichiometric factors you can make:", fontsize=8.8, color=INK, fontweight="bold")
     ax.text(10.1, 2.95, "3 mol I₂ / 2 mol Al\n2 mol AlI₃ / 3 mol I₂\n2 mol AlI₃ / 2 mol Al  (and all flipped)",
             fontsize=8.6, color=MUTED, va="top", linespacing=1.45)
-    ax.text(7.5, -0.35, "2Al(s) + 3I₂(s) → 2AlI₃(s)     coefficients = mole ratio", ha="center", fontsize=9,
-            color=ORANGE, fontweight="semibold")
+    ax.text(7.5, -0.35, "2Al(s) + 3I₂(s) → 2AlI₃(s)", ha="center", fontsize=9.5, color=INK)
     save(fig, "mole-ratio")
 
 
@@ -384,13 +393,13 @@ def fig_mole_ratio():
 
 def bread(ax, x, y, s=1.0):
     ax.add_patch(FancyBboxPatch((x - 0.38 * s, y - 0.11 * s), 0.76 * s, 0.22 * s,
-                                boxstyle="round,pad=0,rounding_size=0.09", facecolor="#e8c48a", edgecolor="#8a5a1f",
+                                boxstyle="round,pad=0,rounding_size=0.09", facecolor="#ffffff", edgecolor=INK,
                                 lw=0.9))
 
 
 def cheese(ax, x, y, s=1.0):
     ax.add_patch(Polygon([(x - 0.38 * s, y - 0.07 * s), (x + 0.38 * s, y - 0.07 * s), (x + 0.32 * s, y + 0.09 * s),
-                          (x - 0.32 * s, y + 0.09 * s)], closed=True, facecolor=YELLOW, edgecolor="#a06c00", lw=0.9))
+                          (x - 0.32 * s, y + 0.09 * s)], closed=True, facecolor=HL, edgecolor=INK, lw=0.9))
 
 
 def sandwich(ax, x, y):
@@ -423,12 +432,8 @@ def fig_sandwich():
         sandwich(ax, 9.75 + i * 0.95, 2.8)
     for i in range(4):
         bread(ax, 12.85 + (i % 2) * 0.9, 3.05 - (i // 2) * 0.45)
-    ax.text(10.7, 1.85, "3 sandwiches", fontsize=8.8, ha="center", color=GREEN, fontweight="semibold")
-    ax.text(13.3, 1.85, "4 bread left over", fontsize=8.8, ha="center", color=ORANGE, fontweight="semibold")
-    ax.text(7.5, 0.6, "Cheese runs out first, so cheese is the limiting reactant.", ha="center", fontsize=9.5,
-            color=INK, fontweight="semibold")
-    ax.text(7.5, -0.2, "Bread is in excess. 10 bread could have made 5 sandwiches, but the cheese caps it at 3.",
-            ha="center", fontsize=8.8, color=MUTED)
+    ax.text(10.7, 1.85, "3 sandwiches", fontsize=8.8, ha="center", color=INK, fontweight="bold")
+    ax.text(13.4, 1.45, "4 bread\nleft over", fontsize=8.8, ha="center", color=INK, linespacing=1.2)
     save(fig, "sandwich")
 
 
@@ -446,11 +451,10 @@ def fig_h2_cl2():
     for (x, y) in ((10.2, 3.0), (12.0, 3.1), (10.5, 1.4), (12.3, 1.2)):
         molecule(ax, "HCl", x, y, 1.15, rot=0.3)
     molecule(ax, "H2", 14.3, 2.3, 1.5)
-    ax.add_patch(Circle((14.3, 2.3), 0.78, facecolor="none", edgecolor=ORANGE, lw=1.6, ls="--"))
-    ax.text(14.3, 1.15, "left over", ha="center", fontsize=8.2, color=ORANGE, fontweight="semibold")
+    ax.add_patch(Circle((14.3, 2.3), 0.78, facecolor=HL, edgecolor=INK, lw=1.2, ls="--", zorder=0))
+    ax.text(14.3, 1.15, "left over", ha="center", fontsize=8.2, color=ORANGE, fontweight="bold")
     ax.text(12.15, 4.2, "4 HCl + 1 H₂ (after)", ha="center", fontsize=9.5)
-    ax.text(7.75, -0.6, "H₂(g) + Cl₂(g) → 2HCl(g):   Cl₂ runs out first (limiting), one H₂ is left (excess)",
-            ha="center", fontsize=9, color=INK, fontweight="semibold")
+    ax.text(7.75, -0.6, "H₂(g) + Cl₂(g) → 2HCl(g)", ha="center", fontsize=9.5, color=INK)
     for i, (el, lab) in enumerate((("H", "hydrogen"), ("Cl", "chlorine"))):
         atom(ax, el, 0.55 + i * 2.4, -1.25, 0.75)
         ax.text(0.95 + i * 2.4, -1.25, lab, va="center", fontsize=8, color=MUTED)
@@ -461,8 +465,8 @@ def fig_limiting_bars():
     fig, ax = plt.subplots(figsize=(6.6, 2.1))
     labels = ["from 7.10 g BaCl₂", "from 5.45 g AgF"]
     vals = [5.98, 3.77]
-    colors = [MUTED, ORANGE]
-    ax.barh([1, 0], vals, height=0.5, color=colors, edgecolor="white", linewidth=2)
+    colors = ["#ffffff", HL]
+    ax.barh([1, 0], vals, height=0.5, color=colors, edgecolor=INK, linewidth=0.8)
     for y, v, lab in zip([1, 0], vals, labels):
         ax.text(v + 0.08, y, f"{v:.2f} g BaF₂", va="center", fontsize=9.5, color=INK)
     ax.set_yticks([1, 0], labels, fontsize=9.5)
@@ -473,16 +477,14 @@ def fig_limiting_bars():
     ax.tick_params(axis="y", length=0)
     ax.grid(axis="x", color=GRID, lw=0.7)
     ax.set_axisbelow(True)
-    ax.text(5.35, 0, "smaller → AgF is limiting", va="center", fontsize=9, color=ORANGE,
-            fontweight="semibold")
     save(fig, "limiting-bars")
 
 
 def fig_yield():
     fig, ax = plt.subplots(figsize=(6.2, 2.0))
     theo, act = 3.77, 3.12
-    ax.barh([1], [theo], height=0.45, color="#c9cdd6", edgecolor="white", linewidth=2)
-    ax.barh([0], [act], height=0.45, color=GREEN, edgecolor="white", linewidth=2)
+    ax.barh([1], [theo], height=0.45, color="#ffffff", edgecolor=INK, linewidth=0.8)
+    ax.barh([0], [act], height=0.45, color=HL, edgecolor=INK, linewidth=0.8)
     ax.set_yticks([1, 0], ["theoretical yield", "actual yield"], fontsize=9.5)
     ax.text(theo + 0.06, 1, f"{theo:.2f} g (calculated)", va="center", fontsize=9)
     ax.text(act + 0.06, 0, f"{act:.2f} g (weighed in lab)", va="center", fontsize=9)
@@ -493,8 +495,6 @@ def fig_yield():
     ax.tick_params(axis="y", length=0)
     ax.grid(axis="x", color=GRID, lw=0.7)
     ax.set_axisbelow(True)
-    ax.text(5.55, 0.5, "percent yield = 3.12 / 3.77 × 100% = 82.8%", ha="right", va="center", fontsize=9,
-            color=GREEN, fontweight="semibold")
     save(fig, "yield")
 
 
@@ -503,19 +503,19 @@ def fig_yield():
 def fig_titration_setup():
     fig, ax = canvas(5.2, 4.6, (0, 10), (0, 9.2))
     # stand
-    ax.add_patch(Rectangle((0.6, 0.2), 4.2, 0.3, facecolor="#c9cdd6", edgecolor=INK, lw=1))
-    ax.add_patch(Rectangle((1.0, 0.5), 0.18, 8.3, facecolor="#c9cdd6", edgecolor=INK, lw=1))
+    ax.add_patch(Rectangle((0.6, 0.2), 4.2, 0.3, facecolor="#ffffff", edgecolor=INK, lw=1))
+    ax.add_patch(Rectangle((1.0, 0.5), 0.18, 8.3, facecolor="#ffffff", edgecolor=INK, lw=1))
     ax.plot([1.18, 2.85], [7.4, 7.4], color=INK, lw=2.2)
     # buret
     bx, bw = 2.85, 0.42
     ax.add_patch(Rectangle((bx, 3.65), bw, 5.1, facecolor="white", edgecolor=INK, lw=1.2, zorder=3))
-    ax.add_patch(Rectangle((bx, 3.65), bw, 3.35, facecolor="#cfe3f7", edgecolor="none", zorder=3))
+    ax.add_patch(Rectangle((bx, 3.65), bw, 3.35, facecolor="#e6e6e6", edgecolor="none", zorder=3))
     for i in range(16):
         yy = 4.0 + i * 0.3
         ax.plot([bx, bx + (0.18 if i % 5 else 0.3)], [yy, yy], color=INK, lw=0.7, zorder=4)
     ax.plot([bx + bw / 2, bx + bw / 2], [3.65, 2.95], color=INK, lw=1.6, zorder=4)
-    ax.add_patch(Rectangle((bx - 0.25, 3.32), bw + 0.5, 0.18, facecolor=ORANGE, edgecolor=INK, lw=0.8, zorder=5))
-    ax.add_patch(Circle((bx + bw / 2, 2.72), 0.07, facecolor="#cfe3f7", edgecolor=BLUE, lw=0.6, zorder=5))
+    ax.add_patch(Rectangle((bx - 0.25, 3.32), bw + 0.5, 0.18, facecolor="#ffffff", edgecolor=INK, lw=0.8, zorder=5))
+    ax.add_patch(Circle((bx + bw / 2, 2.72), 0.07, facecolor="#e6e6e6", edgecolor=INK, lw=0.6, zorder=5))
     # flask
     fx = bx + bw / 2
     flask = Polygon([(fx - 0.28, 2.35), (fx + 0.28, 2.35), (fx + 0.28, 1.75), (fx + 1.35, 0.55),
@@ -523,7 +523,7 @@ def fig_titration_setup():
                     zorder=3)
     ax.add_patch(flask)
     liquid = Polygon([(fx - 0.62, 1.38), (fx + 0.62, 1.38), (fx + 1.25, 0.66), (fx - 1.25, 0.66)], closed=True,
-                     facecolor="#f8c9dc", edgecolor="none", zorder=4)
+                     facecolor=HL, edgecolor="none", zorder=4)
     ax.add_patch(liquid)
     labels = [
         (6.0, 7.6, "buret: holds the titrant\n(solution of KNOWN concentration)", (bx + bw + 0.05, 7.2)),
@@ -554,12 +554,12 @@ def fig_titration_curve():
     veq = 50.00 * 0.176 / 0.250
     xs = [i * 0.02 for i in range(0, 3001)]
     ys = [ph_curve(v) for v in xs]
-    ax.axhspan(8.2, 10.0, color=MAGENTA, alpha=0.18, lw=0)
-    ax.text(50.5, 9.1, "phenolphthalein\nturns pink here\n(pH 8.2–10)", fontsize=8, color="#b3477a", va="center",
+    ax.axhspan(8.2, 10.0, color=HL, lw=0)
+    ax.text(52.5, 9.1, "phenolphthalein\nturns pink\n(pH 8.2–10)", fontsize=8, color=INK, va="center",
             ha="center", linespacing=1.2)
-    ax.plot(xs, ys, color=BLUE, lw=2)
+    ax.plot(xs, ys, color=INK, lw=1.6)
     ax.axvline(veq, color=MUTED, lw=1, ls="--")
-    ax.plot([veq], [7], "o", ms=7, color=ORANGE, mec="white", mew=1.5, zorder=5)
+    ax.plot([veq], [7], "o", ms=7, color=HL, mec=INK, mew=1.0, zorder=5)
     ax.annotate("equivalence point\n35.2 mL, pH = 7", xy=(veq, 7), xytext=(40.5, 4.0), fontsize=8.6,
                 arrowprops=dict(arrowstyle="-", color=MUTED, lw=0.8), color=INK)
     ax.text(5, 2.0, "lots of HCl left,\npH stays low", fontsize=8.3, color=MUTED, linespacing=1.2)
@@ -587,41 +587,36 @@ def fig_gravimetric():
     ]
     for i, (n, t, sub) in enumerate(steps):
         x = 1.6 + i * 3.2
-        rbox(ax, x, 2.6, 2.55, 1.45, t, fs=8.8, fc=SOFT_BLUE if i not in (0, 4) else SOFT_GREEN,
-             ec=BLUE if i not in (0, 4) else GREEN)
-        ax.add_patch(Circle((x - 1.2, 3.35), 0.26, facecolor=INK, edgecolor="white", lw=1, zorder=6))
-        ax.text(x - 1.2, 3.35, n, ha="center", va="center", color="white", fontsize=8, fontweight="bold", zorder=7)
+        rbox(ax, x, 2.6, 2.55, 1.45, t, fs=8.8, fc="#ffffff" if i not in (0, 4) else HL, ec=INK)
+        ax.add_patch(Circle((x - 1.2, 3.35), 0.26, facecolor="#ffffff", edgecolor=INK, lw=0.8, zorder=6))
+        ax.text(x - 1.2, 3.35, n, ha="center", va="center", color=INK, fontsize=8, zorder=7)
         ax.text(x, 1.3, sub, ha="center", fontsize=8.3, color=MUTED)
         if i < len(steps) - 1:
             arrow(ax, x + 1.38, 2.6, x + 1.82, 2.6, ms=10)
-    ax.text(8.0, 0.35, "Only the two weighings (green) give numbers. The chemistry connects them.", ha="center",
-            fontsize=8.8, color=INK, fontstyle="italic")
     save(fig, "gravimetric")
 
 
 def fig_combustion():
     fig, ax = canvas(7.4, 2.9, (0, 16), (0, 6.0))
-    ax.add_patch(FancyBboxPatch((2.2, 2.0), 5.0, 1.4, boxstyle="round,pad=0,rounding_size=0.3", facecolor="#fde3d6",
-                                edgecolor=ORANGE, lw=1.3))
+    ax.add_patch(FancyBboxPatch((2.2, 2.0), 5.0, 1.4, boxstyle="round,pad=0,rounding_size=0.3", facecolor="#ffffff",
+                                edgecolor=INK, lw=1.3))
     ax.text(4.7, 3.85, "furnace (sample burns)", ha="center", fontsize=8.6, color=ORANGE)
-    ax.add_patch(Rectangle((3.9, 2.35), 1.4, 0.35, facecolor="#c9cdd6", edgecolor=INK, lw=0.8))
+    ax.add_patch(Rectangle((3.9, 2.35), 1.4, 0.35, facecolor=HL, edgecolor=INK, lw=0.8))
     ax.text(4.6, 1.6, "sample (C and H)", ha="center", fontsize=8.4, color=INK)
     arrow(ax, 0.2, 2.7, 2.15, 2.7, color=BLUE, lw=1.8)
     ax.text(1.1, 3.05, "O₂ in", ha="center", fontsize=8.6, color=BLUE)
     ax.plot([7.2, 8.2], [2.7, 2.7], color=INK, lw=1.8)
-    ax.add_patch(Rectangle((8.2, 1.8), 2.2, 1.8, facecolor="#e6f0fb", edgecolor=BLUE, lw=1.3))
-    ax.text(9.3, 2.7, "H₂O\ntrap", ha="center", va="center", fontsize=9, color=INK, fontweight="semibold")
+    ax.add_patch(Rectangle((8.2, 1.8), 2.2, 1.8, facecolor="#ffffff", edgecolor=INK, lw=1.3))
+    ax.text(9.3, 2.7, "H₂O\ntrap", ha="center", va="center", fontsize=9, color=INK, fontweight="bold")
     ax.text(9.3, 4.45, "absorbs H₂O\n(weigh before\nand after)", ha="center", va="center", fontsize=7.8,
             color=MUTED, linespacing=1.2)
     ax.plot([10.4, 11.4], [2.7, 2.7], color=INK, lw=1.8)
-    ax.add_patch(Rectangle((11.4, 1.8), 2.2, 1.8, facecolor="#eef7ee", edgecolor=GREEN, lw=1.3))
-    ax.text(12.5, 2.7, "CO₂\ntrap", ha="center", va="center", fontsize=9, color=INK, fontweight="semibold")
+    ax.add_patch(Rectangle((11.4, 1.8), 2.2, 1.8, facecolor="#ffffff", edgecolor=INK, lw=1.3))
+    ax.text(12.5, 2.7, "CO₂\ntrap", ha="center", va="center", fontsize=9, color=INK, fontweight="bold")
     ax.text(12.5, 4.45, "absorbs CO₂\n(weigh before\nand after)", ha="center", va="center", fontsize=7.8,
             color=MUTED, linespacing=1.2)
     arrow(ax, 13.6, 2.7, 15.4, 2.7, color=MUTED, lw=1.5)
     ax.text(14.5, 3.05, "out", ha="center", fontsize=8.4, color=MUTED)
-    ax.text(8.0, 0.5, "all C in the sample ends up in CO₂, all H ends up in H₂O", ha="center", fontsize=9,
-            color=INK, fontstyle="italic")
     save(fig, "combustion")
 
 
@@ -629,23 +624,127 @@ def fig_combustion_math():
     fig, ax = canvas(7.4, 2.9, (0, 16), (0, 6.2))
     rbox(ax, 2.0, 4.9, 3.2, 1.0, "0.00394 g CO₂", fs=9)
     rbox(ax, 6.6, 4.9, 3.2, 1.0, "mol CO₂", fs=9)
-    rbox(ax, 11.2, 4.9, 3.2, 1.0, "8.95×10⁻⁵ mol C", fs=9, fc=INK, ec=INK, tc="white", weight="bold")
+    rbox(ax, 11.2, 4.9, 3.6, 1.0, "8.95×10⁻⁵ mol C", fs=9, fc=HL, ec=INK, weight="bold")
     rbox(ax, 2.0, 1.6, 3.2, 1.0, "0.00161 g H₂O", fs=9)
     rbox(ax, 6.6, 1.6, 3.2, 1.0, "mol H₂O", fs=9)
-    rbox(ax, 11.2, 1.6, 3.2, 1.0, "1.79×10⁻⁴ mol H", fs=9, fc=INK, ec=INK, tc="white", weight="bold")
+    rbox(ax, 11.2, 1.6, 3.6, 1.0, "1.79×10⁻⁴ mol H", fs=9, fc=HL, ec=INK, weight="bold")
     arrow(ax, 3.7, 4.9, 4.9, 4.9); ax.text(4.3, 5.6, "÷ 44.01", ha="center", fontsize=8.2, color=BLUE)
     arrow(ax, 8.3, 4.9, 9.5, 4.9); ax.text(8.9, 5.6, "× 1 C/CO₂", ha="center", fontsize=8.2, color=ORANGE)
     arrow(ax, 3.7, 1.6, 4.9, 1.6); ax.text(4.3, 2.3, "÷ 18.02", ha="center", fontsize=8.2, color=BLUE)
     arrow(ax, 8.3, 1.6, 9.5, 1.6); ax.text(8.9, 2.3, "× 2 H/H₂O", ha="center", fontsize=8.2, color=ORANGE)
     arrow(ax, 12.9, 4.6, 13.9, 3.6, color=MUTED); arrow(ax, 12.9, 1.9, 13.9, 2.9, color=MUTED)
-    rbox(ax, 14.9, 3.25, 1.9, 1.5, "H : C\n= 2 : 1\n→ CH₂", fs=9, fc=SOFT_GREEN, ec=GREEN, weight="bold")
+    rbox(ax, 14.9, 3.25, 1.9, 1.5, "H : C\n= 2 : 1\n→ CH₂", fs=9, fc=HL, ec=INK, weight="bold")
     save(fig, "combustion-math")
+
+
+# ---------------------------------------------------------------- added figures
+
+def panel(ax, x0, y0, w, h):
+    ax.add_patch(FancyBboxPatch((x0, y0), w, h, boxstyle="round,pad=0,rounding_size=0.25",
+                                facecolor="#ffffff", edgecolor=GRID, lw=1))
+
+
+def fig_phys_chem():
+    fig, ax = canvas(7.4, 3.0, (0, 16.4), (-0.9, 5.6))
+    ax.text(3.95, 5.15, "Physical change: ice melting", ha="center", fontsize=10, fontweight="bold")
+    ax.text(12.45, 5.15, "Chemical change: hydrogen burning", ha="center", fontsize=10, fontweight="bold")
+    ax.plot([8.2, 8.2], [-0.6, 5.4], color=GRID, lw=1)
+    panel(ax, 0.1, 0.5, 3.1, 4.0)
+    panel(ax, 4.7, 0.5, 3.1, 4.0)
+    for i in range(3):
+        for j in range(3):
+            molecule(ax, "H2O", 0.7 + i * 0.95, 1.3 + j * 1.15, 0.8)
+    for (x, y, r) in ((5.3, 3.7, 0.4), (6.6, 3.4, -0.6), (5.6, 2.4, 1.1), (7.1, 2.1, 0.2), (5.2, 1.2, -0.3),
+                      (6.4, 1.1, 0.8), (6.2, 4.0, 2.0), (7.2, 3.1, 1.5), (5.9, 1.8, -1.2)):
+        molecule(ax, "H2O", x, y, 0.95, rot=r)
+    arrow(ax, 3.4, 2.5, 4.5, 2.5, lw=1.8, ms=14)
+    ax.text(1.65, 0.1, "H₂O(s)", ha="center", fontsize=9)
+    ax.text(6.25, 0.1, "H₂O(l)", ha="center", fontsize=9)
+    ax.text(3.95, -0.55, "same molecules, just moved apart", ha="center", fontsize=8.6, color=MUTED)
+    panel(ax, 8.6, 0.5, 3.1, 4.0)
+    panel(ax, 13.2, 0.5, 3.1, 4.0)
+    for (x, y) in ((9.3, 3.8), (11.0, 3.8), (9.3, 1.2), (11.0, 1.2)):
+        molecule(ax, "H2", x, y, 1.3)
+    for (x, y) in ((10.15, 2.95), (10.15, 2.05)):
+        molecule(ax, "O2", x, y, 1.1)
+    for (x, y) in ((14.0, 3.4), (15.4, 3.0), (14.2, 1.5), (15.5, 1.4)):
+        ax.add_patch(Circle((x, y), 0.55, facecolor=HL, edgecolor="none", zorder=1))
+        molecule(ax, "H2O", x, y, 1.25)
+    arrow(ax, 11.9, 2.5, 13.0, 2.5, lw=1.8, ms=14)
+    ax.text(10.15, 0.1, "4 H₂ + 2 O₂", ha="center", fontsize=9)
+    ax.text(14.75, 0.1, "4 H₂O (new substance)", ha="center", fontsize=9)
+    ax.text(12.45, -0.55, "bonds break and new molecules form", ha="center", fontsize=8.6, color=MUTED)
+    save(fig, "phys-chem")
+
+
+def fig_strong_weak():
+    fig, ax = canvas(7.2, 3.1, (0, 15.4), (-1.3, 5.5))
+    beaker(ax, 0.6, 0, 5.0, 4.6, label="HCl(aq): strong acid")
+    beaker(ax, 8.6, 0, 5.0, 4.6, label="HF(aq): weak acid")
+    spots = [(1.3, 3.1), (2.4, 3.2), (3.5, 3.0), (4.8, 3.2), (1.5, 1.9), (2.7, 2.0), (3.9, 1.8), (4.9, 2.0),
+             (1.3, 0.7), (2.4, 0.8), (3.6, 0.6), (4.8, 0.8)]
+    for k, (x, y) in enumerate(spots):
+        if k % 2 == 0:
+            ion(ax, "H₃O⁺", x, y, HL, r=0.42, fs=6.5)
+        else:
+            ion(ax, "Cl⁻", x, y, "#ffffff", r=0.34, fs=6.5)
+    for (x, y, r) in ((9.4, 3.2, 0.3), (10.7, 3.4, -0.5), (12.1, 3.1, 1.0), (13.0, 2.1, 0.4), (9.6, 1.9, 2.0),
+                      (11.0, 2.2, -1.1), (9.5, 0.7, 0.6), (12.8, 0.8, -0.2), (10.4, 0.6, 1.4)):
+        molecule(ax, "HF", x, y, 1.3, rot=r)
+    ion(ax, "H₃O⁺", 11.9, 1.6, HL, r=0.42, fs=6.5)
+    ion(ax, "F⁻", 11.6, 0.55, "#ffffff", r=0.32, fs=6.5)
+    ax.text(3.1, -1.05, "every HCl split into ions", ha="center", fontsize=8.6, color=MUTED)
+    ax.text(11.1, -1.05, "most HF stays as molecules", ha="center", fontsize=8.6, color=MUTED)
+    for i, (el, lab) in enumerate((("H", "hydrogen"), ("F", "fluorine"))):
+        atom(ax, el, 14.0, 3.9 - i * 0.7, 0.75)
+        ax.text(14.35, 3.9 - i * 0.7, lab, va="center", fontsize=8, color=MUTED)
+    save(fig, "strong-weak")
+
+
+def fig_conjugate():
+    fig, ax = canvas(6.6, 2.4, (0, 14), (-0.2, 5.0))
+    xs = [1.6, 4.6, 8.9, 12.2]
+    sp = ["HF", "H₂O", "F⁻", "H₃O⁺"]
+    roles = ["acid", "base", "conjugate\nbase", "conjugate\nacid"]
+    for x, t, r in zip(xs, sp, roles):
+        ax.text(x, 2.5, t, ha="center", va="center", fontsize=17)
+        ax.text(x, 1.45, r, ha="center", va="top", fontsize=9, color=MUTED, linespacing=1.15)
+    ax.text(3.1, 2.5, "+", ha="center", va="center", fontsize=17)
+    ax.text(10.55, 2.5, "+", ha="center", va="center", fontsize=17)
+    ax.text(6.75, 2.5, "⇌", ha="center", va="center", fontsize=20)
+    ax.plot([xs[0], xs[0], xs[2], xs[2]], [3.0, 3.9, 3.9, 3.0], color=INK, lw=1.1)
+    ax.text(5.25, 4.25, "pair 1: HF loses one H⁺ to become F⁻", ha="center", fontsize=9,
+            bbox=dict(boxstyle="square,pad=0.15", fc=HL, ec="none"))
+    ax.plot([xs[1], xs[1], xs[3], xs[3]], [0.65, 0.15, 0.15, 0.65], color=INK, lw=1.1)
+    ax.text(8.4, -0.15, "pair 2: H₂O gains one H⁺ to become H₃O⁺", ha="center", va="top", fontsize=9)
+    save(fig, "conjugate")
+
+
+def fig_zn_cu():
+    fig, ax = canvas(6.8, 2.9, (0, 14), (-0.4, 5.6))
+    ax.add_patch(Circle((2.2, 3.6), 0.75, facecolor="#8c8c8c", edgecolor=INK, lw=1))
+    ax.text(2.2, 3.6, "Zn", ha="center", va="center", fontsize=11, color="white")
+    ax.add_patch(Circle((8.6, 3.6), 0.6, facecolor="#ffffff", edgecolor=INK, lw=1))
+    ax.text(8.6, 3.6, "Cu²⁺", ha="center", va="center", fontsize=10)
+    ax.add_patch(FancyArrowPatch((3.0, 4.1), (7.9, 4.1), connectionstyle="arc3,rad=-0.35", arrowstyle="-|>",
+                                 mutation_scale=16, color=INK, lw=1.6))
+    for dx in (-0.35, 0.35):
+        ax.add_patch(Circle((5.45 + dx, 5.05), 0.24, facecolor=HL, edgecolor=INK, lw=0.8, zorder=4))
+        ax.text(5.45 + dx, 5.05, "e⁻", ha="center", va="center", fontsize=8, zorder=5)
+    ax.text(2.2, 2.4, "loses 2 e⁻\n(oxidized)", ha="center", va="top", fontsize=9, linespacing=1.2)
+    ax.text(8.6, 2.4, "gains 2 e⁻\n(reduced)", ha="center", va="top", fontsize=9, linespacing=1.2)
+    ax.text(10.4, 4.35, "Zn → Zn²⁺ + 2e⁻", fontsize=9.5)
+    ax.text(10.4, 3.45, "Cu²⁺ + 2e⁻ → Cu", fontsize=9.5)
+    ax.text(10.4, 2.4, "Zn: 0 → +2", fontsize=9, color=MUTED)
+    ax.text(10.4, 1.75, "Cu: +2 → 0", fontsize=9, color=MUTED)
+    ax.text(6.9, 0.0, "Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)", ha="center", fontsize=10)
+    save(fig, "zn-cu")
 
 
 ALL = [fig_anatomy, fig_methane_particles, fig_ionic_beakers, fig_reaction_types, fig_precip_flow,
        fig_neutralization, fig_oxnum_line, fig_mole_map, fig_mole_ratio, fig_sandwich, fig_h2_cl2,
        fig_limiting_bars, fig_yield, fig_titration_setup, fig_titration_curve, fig_gravimetric, fig_combustion,
-       fig_combustion_math]
+       fig_combustion_math, fig_phys_chem, fig_strong_weak, fig_conjugate, fig_zn_cu]
 
 if __name__ == "__main__":
     if "--png" in sys.argv:
