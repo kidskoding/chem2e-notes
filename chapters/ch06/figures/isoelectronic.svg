@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="374.04pt" height="104.987806pt" viewBox="0 0 374.04 104.987806" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T14:44:14.013860</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 104.987806 
+L 374.04 104.987806 
+L 374.04 0 
+L 0 0 
+L 0 104.987806 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 33.893053 72.703555 
+C 41.773399 72.703555 49.332047 69.572661 54.904293 64.000414 
+C 60.476539 58.428168 63.607434 50.86952 63.607434 42.989174 
+C 63.607434 35.108828 60.476539 27.55018 54.904293 21.977934 
+C 49.332047 16.405688 41.773399 13.274793 33.893053 13.274793 
+C 26.012707 13.274793 18.454058 16.405688 12.881812 21.977934 
+C 7.309566 27.55018 4.178672 35.108828 4.178672 42.989174 
+C 4.178672 50.86952 7.309566 58.428168 12.881812 64.000414 
+C 18.454058 69.572661 26.012707 72.703555 33.893053 72.703555 
+z
+" clip-path="url(#p261fa31fa4)" style="fill: #ccefe6; stroke: #00b894; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 94.95 71.482416 
+C 102.506496 71.482416 109.754515 68.480189 115.097765 63.136939 
+C 120.441014 57.793689 123.443242 50.54567 123.443242 42.989174 
+C 123.443242 35.432678 120.441014 28.184659 115.097765 22.841409 
+C 109.754515 17.49816 102.506496 14.495932 94.95 14.495932 
+C 87.393504 14.495932 80.145485 17.49816 74.802235 22.841409 
+C 69.458986 28.184659 66.456758 35.432678 66.456758 42.989174 
+C 66.456758 50.54567 69.458986 57.793689 74.802235 63.136939 
+C 80.145485 68.480189 87.393504 71.482416 94.95 71.482416 
+z
+" clip-path="url(#p261fa31fa4)" style="fill: #ccefe6; stroke: #00b894; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 156.006947 70.057754 
+C 163.185619 70.057754 170.071237 67.205638 175.147324 62.129551 
+C 180.223411 57.053463 183.075527 50.167845 183.075527 42.989174 
+C 183.075527 35.810503 180.223411 28.924885 175.147324 23.848798 
+C 170.071237 18.77271 163.185619 15.920594 156.006947 15.920594 
+C 148.828276 15.920594 141.942658 18.77271 136.866571 23.848798 
+C 131.790484 28.924885 128.938367 35.810503 128.938367 42.989174 
+C 128.938367 50.167845 131.790484 57.053463 136.866571 62.129551 
+C 141.942658 67.205638 148.828276 70.057754 156.006947 70.057754 
+z
+" clip-path="url(#p261fa31fa4)" style="fill: #ccefe6; stroke: #00b894; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 217.063895 62.934444 
+C 222.353442 62.934444 227.427055 60.832884 231.16733 57.092609 
+C 234.907605 53.352335 237.009164 48.278721 237.009164 42.989174 
+C 237.009164 37.699627 234.907605 32.626014 231.16733 28.885739 
+C 227.427055 25.145464 222.353442 23.043905 217.063895 23.043905 
+C 211.774347 23.043905 206.700734 25.145464 202.960459 28.885739 
+C 199.220185 32.626014 197.118625 37.699627 197.118625 42.989174 
+C 197.118625 48.278721 199.220185 53.352335 202.960459 57.092609 
+C 206.700734 60.832884 211.774347 62.934444 217.063895 62.934444 
+z
+" clip-path="url(#p261fa31fa4)" style="fill: #d6e6fa; stroke: #257de0; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 278.120842 59.067504 
+C 282.384865 59.067504 286.474818 57.373389 289.489938 54.35827 
+C 292.505057 51.34315 294.199172 47.253197 294.199172 42.989174 
+C 294.199172 38.725151 292.505057 34.635198 289.489938 31.620078 
+C 286.474818 28.604959 282.384865 26.910845 278.120842 26.910845 
+C 273.856819 26.910845 269.766866 28.604959 266.751746 31.620078 
+C 263.736627 34.635198 262.042513 38.725151 262.042513 42.989174 
+C 262.042513 47.253197 263.736627 51.34315 266.751746 54.35827 
+C 269.766866 57.373389 273.856819 59.067504 278.120842 59.067504 
+z
+" clip-path="url(#p261fa31fa4)" style="fill: #d6e6fa; stroke: #257de0; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 339.177789 54.589994 
+C 342.254363 54.589994 345.205342 53.367659 347.380808 51.192193 
+C 349.556274 49.016727 350.778609 46.065748 350.778609 42.989174 
+C 350.778609 39.912601 349.556274 36.961622 347.380808 34.786156 
+C 345.205342 32.61069 342.254363 31.388354 339.177789 31.388354 
+C 336.101216 31.388354 333.150237 32.61069 330.974771 34.786156 
+C 328.799305 36.961622 327.576969 39.912601 327.576969 42.989174 
+C 327.576969 46.065748 328.799305 49.016727 330.974771 51.192193 
+C 333.150237 53.367659 336.101216 54.589994 339.177789 54.589994 
+z
+" clip-path="url(#p261fa31fa4)" style="fill: #d6e6fa; stroke: #257de0; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="33.893053" y="45.716713" transform="rotate(-0 33.893053 45.716713)">N<tspan baseline-shift="0.4em" font-size="72%">3−</tspan></text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="33.893053" y="79.117708" transform="rotate(-0 33.893053 79.117708)">7 protons</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="33.893053" y="89.778445" transform="rotate(-0 33.893053 89.778445)">146 pm</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="94.95" y="45.716713" transform="rotate(-0 94.95 45.716713)">O<tspan baseline-shift="0.4em" font-size="72%">2−</tspan></text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="94.95" y="79.117708" transform="rotate(-0 94.95 79.117708)">8 protons</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="94.95" y="89.778445" transform="rotate(-0 94.95 89.778445)">140 pm</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="156.006947" y="45.716713" transform="rotate(-0 156.006947 45.716713)">F<tspan baseline-shift="0.4em" font-size="72%">−</tspan></text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="156.006947" y="79.117708" transform="rotate(-0 156.006947 79.117708)">9 protons</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="156.006947" y="89.778445" transform="rotate(-0 156.006947 89.778445)">133 pm</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="217.063895" y="45.716713" transform="rotate(-0 217.063895 45.716713)">Na<tspan baseline-shift="0.4em" font-size="72%">+</tspan></text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="217.063895" y="79.117708" transform="rotate(-0 217.063895 79.117708)">11 protons</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="217.063895" y="89.778445" transform="rotate(-0 217.063895 89.778445)">98 pm</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="278.120842" y="45.716713" transform="rotate(-0 278.120842 45.716713)">Mg<tspan baseline-shift="0.4em" font-size="72%">2+</tspan></text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="278.120842" y="79.117708" transform="rotate(-0 278.120842 79.117708)">12 protons</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="278.120842" y="89.778445" transform="rotate(-0 278.120842 89.778445)">79 pm</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 10.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="339.177789" y="45.717123" transform="rotate(-0 339.177789 45.717123)">Al<tspan baseline-shift="0.4em" font-size="72%">3+</tspan></text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="339.177789" y="79.117708" transform="rotate(-0 339.177789 79.117708)">13 protons</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="339.177789" y="89.778445" transform="rotate(-0 339.177789 89.778445)">57 pm</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="187.02" y="9.338672" transform="rotate(-0 187.02 9.338672)">all have 10 electrons (1s<tspan baseline-shift="0.4em" font-size="72%">2</tspan> 2s<tspan baseline-shift="0.4em" font-size="72%">2</tspan> 2p<tspan baseline-shift="0.4em" font-size="72%">6</tspan>)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p261fa31fa4">
+   <rect x="2.88" y="3.2537" width="368.28" height="98.854105"/>
+  </clipPath>
+ </defs>
+</svg>
