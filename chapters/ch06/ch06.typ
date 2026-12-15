@@ -18,6 +18,8 @@ The story starts with light, because light is how we figured all of this out. At
 
 == Electromagnetic Energy
 
+=== Waves
+
 Light is one kind of *electromagnetic radiation*: energy that travels through space as a wave made of electric and magnetic fields. Visible light, X-rays, microwaves and radio are all the same thing. The only difference between them is the size of the wave.
 
 - *Wavelength (λ)* - the distance between two matching points on a wave, like crest to crest. It's a length, so it's measured in m or nm
@@ -33,7 +35,7 @@ Wavelength and frequency are *inversely* related. If one goes up, the other goes
 
 #fig("figures/wave.svg", [Two waves moving at the same speed. The red one has a long wavelength and a low frequency, and the violet one has a short wavelength and a high frequency], width: 88%) <fig6-wave>
 
-=== The Electromagnetic Spectrum
+==== The Electromagnetic Spectrum
 
 The whole range of electromagnetic radiation is called the *electromagnetic spectrum*. As shown in @fig6-spectrum, it goes from gamma rays (wavelengths smaller than a nucleus) all the way to radio waves (wavelengths longer than a building). The part our eyes can see is a tiny slice in the middle, from about 400 nm (violet) to 700 nm (red).
 
@@ -60,7 +62,7 @@ An easy way to remember the order is that shorter waves carry more energy. That'
 
 That's about the height of a basketball hoop, which is why radio antennas are big and the antenna for visible light (your eye's cone cells) is tiny.
 
-=== Blackbody Radiation and Quantization
+=== Blackbody Radiation and the Ultraviolet Catastrophe
 
 For a long time, physicists thought of light as only a wave, and that energy could come in any amount at all. Then they ran into a problem they couldn't explain.
 
@@ -213,7 +215,9 @@ The Bohr model works perfectly for hydrogen and for any ion with just one electr
 
 The fix for the Bohr model came from flipping the question around. If light (a wave) can act like a particle, can a particle like an electron act like a wave?
 
-=== Electrons as Waves
+=== Behavior in the Microscopic World
+
+==== Electrons as Waves
 
 In 1924, Louis de Broglie said yes. Any moving object has a wavelength:
 
@@ -239,7 +243,7 @@ Thinking of the electron as a wave also explains Bohr's allowed orbits. To under
 
 An electron wave wrapped around a nucleus has the same kind of rule. It has to connect back up with itself after one trip around. If it fits a whole number of wavelengths, it lines up. If it doesn't, it cancels itself out. Only certain wavelengths fit, so only certain energies are allowed. So quantization is just what happens to a wave that's trapped in a small space!
 
-=== The Heisenberg Uncertainty Principle
+==== The Heisenberg Uncertainty Principle
 
 If an electron is a wave, it doesn't have one exact spot, so asking "exactly where is it, and exactly how fast is it going?" doesn't really make sense. Werner Heisenberg put this into an equation in 1927:
 
@@ -249,7 +253,7 @@ $ Delta x dot Delta p >= h / (4 pi) $
 
 This is the final nail in the Bohr model's coffin. An electron can't be moving in a neat circle with an exact path, because that would mean knowing exactly where it is and how fast it's moving at every moment. So instead of orbits, we can only talk about *where the electron is likely to be*.
 
-=== The Schrödinger Equation and Orbitals
+=== The Quantum–Mechanical Model of an Atom
 
 In 1926, Erwin Schrödinger wrote an equation that treats the electron as a 3D wave. Solving it gives a set of *wavefunctions* (ψ, the Greek letter psi), and each one has its own energy.
 
@@ -265,7 +269,9 @@ An orbital isn't a path the electron follows. It's more like a cloud that shows 
 
 A pattern you can see in @fig6-radial: an orbital with a principal quantum number of $n$ has $n - 1$ nodes in total. 1s has none, 2s has one and 3s has two.
 
-=== Quantum Numbers
+=== Understanding Quantum Theory of Electrons in Atoms
+
+==== Quantum Numbers
 
 Each orbital has an address made of *quantum numbers*. There are four of them, and they're laid out in @tab6-qn. The first three come out of the Schrödinger equation and describe the orbital. The fourth one describes the electron in it.
 
@@ -318,7 +324,7 @@ The rules stack on top of each other like this. Pick $n$. That decides which val
 + d means $l = 2$, so $m_l$ can be $-2, -1, 0, +1, +2$
 + That's #ans[5 orbitals], which can hold 10 electrons in total
 
-=== Shapes of the Orbitals
+==== Shapes of the Orbitals
 
 The shape of an orbital depends on $l$, and the sketches in @fig6-orbitals show the usual ones. These are the surfaces that hold most (like 90%) of the electron cloud.
 
@@ -331,7 +337,7 @@ The shape of an orbital depends on $l$, and the sketches in @fig6-orbitals show 
 
 The two colors in @fig6-orbitals aren't positive and negative charges! They're the sign of ψ, like the crest and the trough of a wave. They don't matter yet, but they will in Chapter 8 when we combine orbitals to make bonds.
 
-=== Electron Spin
+==== Electron Spin
 
 The fourth quantum number came from an experiment instead of the Schrödinger equation. In the Stern-Gerlach experiment, a beam of silver atoms was shot through an uneven magnet. As shown in @fig6-sterngerlach, the beam split into exactly two spots, not one smear. So electrons act like tiny magnets that can point only two ways.
 
@@ -357,9 +363,7 @@ To understand this better, let's use a concrete example: sulfur, which has 16 el
 
 The big number is the shell ($n$), the letter is the subshell ($l$), and the little superscript is how many electrons are in that subshell. The superscripts add up to the total number of electrons (2 + 2 + 6 + 2 + 4 = 16).
 
-=== Orbital Energies and the Aufbau Principle
-
-- *Aufbau principle* - electrons fill the lowest-energy orbitals first, and then go up one at a time ("Aufbau" is German for "building up")
+=== Orbital Energies and Atomic Structure
 
 In hydrogen, all the orbitals in a shell have the same energy. Once there's more than one electron, that's not true anymore. The electrons push on each other, and the subshells in a shell split apart, with $s < p < d < f$. The splitting gets big enough that the shells start to overlap, as shown in @fig6-energyboxes. The famous one is that *4s is lower than 3d*, so 4s fills first.
 
@@ -369,18 +373,11 @@ You don't have to memorize the order, because the diagonal rule in @fig6-diagona
 
 #fig("figures/diagonal.svg", [The diagonal rule for the order that subshells fill. Write the subshells in rows by shell and follow each arrow from its top right to its bottom left], width: 88%) <fig6-diagonal>
 
-Even better, the periodic table *is* the filling order. Each block of the table matches the kind of subshell being filled, as shown in @fig6-ptableblocks. So to write a configuration, just read across the table from H until you reach your element.
+=== The Aufbau Principle
 
-- *s block* - groups 1 and 2 (plus He). The last electron goes into an ns subshell
-- *p block* - groups 13 to 18. The last electron goes into np
-- *d block* - groups 3 to 12, the transition metals. The last electron goes into (n − 1)d, one shell behind the row number
-- *f block* - the lanthanides and actinides. The last electron goes into (n − 2)f
+- *Aufbau principle* - electrons fill the lowest-energy orbitals first, and then go up one at a time ("Aufbau" is German for "building up")
 
-#fig("figures/ptable-blocks.svg", [The periodic table split into s, p, d and f blocks. Reading across a row tells you which subshell is filling, so the table works as a map of the filling order], width: 95%) <fig6-ptableblocks>
-
-The d block being one row behind is why the 3d metals (Sc to Zn) are in period 4. The table is basically telling you that 4s fills before 3d.
-
-=== Hund's Rule and Orbital Diagrams
+==== Hund's Rule and Orbital Diagrams
 
 An *orbital diagram* draws each orbital as a box and each electron as an arrow (up or down for its spin). When a subshell has more than one orbital, there's one more rule for how to fill it.
 
@@ -415,7 +412,20 @@ All of period 2 is laid out in @tab6-period2.
   caption: [Electron configurations of the first 10 elements. The number of unpaired electrons comes from Hund's rule],
 ) <tab6-period2>
 
-=== Core and Valence Electrons
+=== Electron Configurations and the Periodic Table
+
+The periodic table *is* the filling order. Each block of the table matches the kind of subshell being filled, as shown in @fig6-ptableblocks. So to write a configuration, just read across the table from H until you reach your element.
+
+- *s block* - groups 1 and 2 (plus He). The last electron goes into an ns subshell
+- *p block* - groups 13 to 18. The last electron goes into np
+- *d block* - groups 3 to 12, the transition metals. The last electron goes into (n − 1)d, one shell behind the row number
+- *f block* - the lanthanides and actinides. The last electron goes into (n − 2)f
+
+#fig("figures/ptable-blocks.svg", [The periodic table split into s, p, d and f blocks. Reading across a row tells you which subshell is filling, so the table works as a map of the filling order], width: 95%) <fig6-ptableblocks>
+
+The d block being one row behind is why the 3d metals (Sc to Zn) are in period 4. The table is basically telling you that 4s fills before 3d.
+
+==== Core and Valence Electrons
 
 Writing out every orbital gets long fast, so we use a shortcut.
 
@@ -423,9 +433,7 @@ Writing out every orbital gets long fast, so we use a shortcut.
 - *Valence electrons* - the outermost electrons, the ones that do the reacting. For main group elements, these are the electrons in the highest ns and np subshells
 - *Noble gas shorthand* - write the noble gas before the element in brackets for the core, then just write the rest. Na is #ec("[Ne] 3s1") instead of #ec("1s2 2s2 2p6 3s1")
 
-@fig6-corevalence shows this for sodium and chlorine. Both have a neon core of 10 electrons. Sodium has 1 valence electron and chlorine has 7, which lines up with their group numbers (1 and 17). This is the whole reason elements in the same group act alike. They have the same number of valence electrons in the same kind of subshell!
-
-#fig("figures/core-valence.svg", [Sodium and chlorine drawn as shells. Both have the same 10 core electrons as neon (gray). Sodium has 1 valence electron and chlorine has 7 (orange)], width: 82%) <fig6-corevalence>
+Sodium and chlorine both have a neon core of 10 electrons. Sodium has 1 valence electron and chlorine has 7, which lines up with their group numbers (1 and 17). This is the whole reason elements in the same group act alike. They have the same number of valence electrons in the same kind of subshell!
 
 *Ex.* Write the full electron configuration and the noble gas shorthand for sulfur. How many valence and unpaired electrons does it have?
 
@@ -435,6 +443,19 @@ Writing out every orbital gets long fast, so we use a shortcut.
 + The noble gas before S is Ne (10 electrons), so the shorthand is #ans[#ec("[Ne] 3s2 3p4")]
 + The valence electrons are everything in shell 3: 2 + 4 = #ans[6 valence electrons] (S is in group 16)
 + For the 3p#super[4], the first three go one per box and the fourth pairs up, just like oxygen in @fig6-hund. That leaves #ans[2 unpaired electrons]
+
+==== Exceptions to the Filling Order
+
+A few transition metals don't follow the diagonal rule. The two you need to know are chromium and copper, shown in @fig6-exceptions.
+
+#fig("figures/exceptions.svg", [Chromium and copper move one 4s electron into 3d, which gives a half-full (Cr) or full (Cu) d subshell], width: 90%) <fig6-exceptions>
+
+- *Cr* - expected #ec("[Ar] 4s2 3d4"), but it's actually #ec("[Ar] 4s1 3d5")
+- *Cu* - expected #ec("[Ar] 4s2 3d9"), but it's actually #ec("[Ar] 4s1 3d10")
+
+4s and 3d are so close in energy that moving one electron over doesn't cost much. In return, chromium gets 6 unpaired electrons that don't have to share a box, and copper gets a completely full d subshell. Both of those are extra stable. The same thing happens below them in the table (Mo, Ag and Au).
+
+=== Electron Configurations of Ions
 
 *Ex.* Write the electron configuration of iron (Fe, 26 electrons), and then of the #ce("Fe^3+") ion.
 
@@ -453,22 +474,13 @@ Writing out every orbital gets long fast, so we use a shortcut.
 + Br has 35 electrons, so #ce("Br^-") has 36
 + #ec("[Ar] 4s2 3d10 4p6"), which is the same as #ans[#ec("[Kr]")]. Bromide has the same configuration as the noble gas krypton
 
-=== Exceptions to the Filling Order
-
-A few transition metals don't follow the diagonal rule. The two you need to know are chromium and copper, shown in @fig6-exceptions.
-
-#fig("figures/exceptions.svg", [Chromium and copper move one 4s electron into 3d, which gives a half-full (Cr) or full (Cu) d subshell], width: 90%) <fig6-exceptions>
-
-- *Cr* - expected #ec("[Ar] 4s2 3d4"), but it's actually #ec("[Ar] 4s1 3d5")
-- *Cu* - expected #ec("[Ar] 4s2 3d9"), but it's actually #ec("[Ar] 4s1 3d10")
-
-4s and 3d are so close in energy that moving one electron over doesn't cost much. In return, chromium gets 6 unpaired electrons that don't have to share a box, and copper gets a completely full d subshell. Both of those are extra stable. The same thing happens below them in the table (Mo, Ag and Au).
-
 == Periodic Variations in Element Properties
 
 Now that we know where the electrons are, we can explain the trends on the periodic table. Almost every trend comes down to one question: *how strongly does the nucleus pull on the outer electrons?*
 
-=== Shielding and Effective Nuclear Charge
+=== Variation in Covalent Radius
+
+==== Shielding and Effective Nuclear Charge
 
 An outer electron doesn't feel the full charge of the nucleus, because the inner electrons are in the way. They repel the outer electron, which cancels out part of the nucleus's pull.
 
@@ -481,7 +493,7 @@ To understand this better, let's use a concrete example: sodium's valence electr
 
 *Going across a period*, each new element adds one proton and one electron, but the new electron goes in the *same shell*. Electrons in the same shell are bad at shielding each other, so $Z_"eff"$ goes up across a period. *Going down a group*, $Z_"eff"$ on the valence electrons stays about the same, but they're in a bigger shell that's farther from the nucleus.
 
-=== Atomic Radius
+==== Atomic Radius
 
 An atom doesn't have a hard edge (the electron cloud just fades out), so we measure its size from bonds.
 
@@ -508,7 +520,7 @@ Plotted against atomic number in @fig6-radiuschart, the trend makes a sawtooth. 
 + Ca is right below Mg in group 2, so it's bigger: Mg < Ca
 + #ans[S < Mg < Ca] (102 pm, 130 pm, 174 pm)
 
-=== Ionic Radius
+=== Variation in Ionic Radii
 
 Ions are a different size than the atoms they came from. Both changes are shown in @fig6-ions.
 
@@ -530,7 +542,7 @@ For an isoelectronic series, the electrons are identical, so the only difference
 + Both have 10 electrons, so they're isoelectronic
 + Na has 11 protons and Mg has 12, so Mg pulls harder. #ans[#ce("Na^+") is bigger] (98 pm vs. 79 pm)
 
-=== Ionization Energy
+=== Variation in Ionization Energies
 
 - *Ionization energy (IE)* - the energy needed to remove the most loosely held electron from an atom in the gas phase: #ce("X(g) -> X^+(g) + e^-")
 - *First ionization energy (IE#sub[1])* - removing the first electron. *Second ionization energy (IE#sub[2])* - removing the next one from the +1 ion, and so on
@@ -551,11 +563,9 @@ There are two dips that break the trend in every period, and both come from elec
 
 #fig("figures/ie-dips.svg", [Why B and O have lower ionization energies than the elements before them. The orange electron is the one that comes off], width: 95%) <fig6-iedips>
 
-=== Successive Ionization Energies
+==== Successive Ionization Energies
 
-Each electron you remove is harder than the one before, because the ion is getting more and more positive. But it's not a smooth climb. As shown in @fig6-successive, there's a huge jump once you run out of valence electrons and have to start pulling from the core. That's because a core electron is in a lower shell, much closer to the nucleus, and barely shielded at all.
-
-#fig("figures/successive.svg", [The first four ionization energies of Na, Mg and Al. Each jumps way up once all the valence electrons are gone and a core electron has to come off (red)], width: 82%) <fig6-successive>
+Each electron you remove is harder than the one before, because the ion is getting more and more positive. But it's not a smooth climb. There's a huge jump once you run out of valence electrons and have to start pulling from the core. That's because a core electron is in a lower shell, much closer to the nucleus, and barely shielded at all.
 
 The exact numbers are in @tab6-succ. Sodium jumps after 1 electron, magnesium after 2 and aluminum after 3, which matches their valence electrons. This is the real reason Na makes #ce("Na^+"), Mg makes #ce("Mg^2+") and Al makes #ce("Al^3+"), and never more than that!
 
@@ -587,7 +597,7 @@ The exact numbers are in @tab6-succ. Sodium jumps after 1 electron, magnesium af
 + All three are in period 3, and IE goes up from left to right
 + #ans[Na < P < Cl] (496, 1012 and 1251 kJ/mol)
 
-=== Electron Affinity
+=== Variation in Electron Affinities
 
 - *Electron affinity (EA)* - the energy change when an atom in the gas phase gains an electron: #ce("X(g) + e^- -> X^-(g)")
 
@@ -602,9 +612,7 @@ The exceptions in @fig6-ea come from configurations again, just like the dips in
 
 === Summary of the Trends
 
-Everything in this section is pulled together in @fig6-trends and @tab6-trends. If you remember just one thing, remember that small atoms hold their electrons tighter. Radius goes one way, and ionization energy and electron affinity go the other.
-
-#fig("figures/trends.svg", [The periodic trends in one picture. Darker squares have bigger values. Atomic radius grows toward the bottom left, while ionization energy grows toward the top right, and so does the size of the electron affinity (it gets more negative)], width: 92%) <fig6-trends>
+Everything in this section is pulled together in @tab6-trends. If you remember just one thing, remember that small atoms hold their electrons tighter. Radius goes one way, and ionization energy and electron affinity go the other.
 
 #figure(
   table(

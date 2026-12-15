@@ -801,34 +801,6 @@ def fig_exceptions():
     save(fig, "exceptions")
 
 
-def shells(ax, cx, cy, z, counts, label, valence_col=ORANGE, r0=0.85, dr=0.7):
-    for i, n in enumerate(counts):
-        r = r0 + i * dr
-        outer = i == len(counts) - 1
-        ax.add_patch(Circle((cx, cy), r, fill=False, edgecolor=MUTED if not outer else valence_col, lw=0.9,
-                            ls="-" if not outer else "--"))
-        for k in range(n):
-            a = math.pi / 2 + 2 * math.pi * k / n
-            ax.add_patch(Circle((cx + r * math.cos(a), cy + r * math.sin(a)), 0.13,
-                                facecolor=valence_col if outer else "#9aa0ad", edgecolor=INK, lw=0.5, zorder=4))
-    core_r = r0 + (len(counts) - 2) * dr + 0.32
-    ax.add_patch(Circle((cx, cy), core_r, facecolor=SOFT_GRAY, edgecolor="none", zorder=0))
-    ax.add_patch(Circle((cx, cy), 0.42, facecolor=RED, edgecolor=INK, lw=0.7, zorder=3))
-    ax.text(cx, cy, f"{z}+", ha="center", va="center", fontsize=8, color="white", zorder=4, fontweight="bold")
-    ax.text(cx, cy - r0 - (len(counts) - 1) * dr - 0.55, label, ha="center", va="top", fontsize=9)
-
-
-def fig_core_valence():
-    fig, ax = canvas(6.4, 2.9, (0, 17), (-4.6, 3.3))
-    shells(ax, 3.3, 0, 11, [2, 8, 1], "Na:  [Ne] 3s¹")
-    shells(ax, 10.6, 0, 17, [2, 8, 7], "Cl:  [Ne] 3s² 3p⁵")
-    ax.add_patch(Circle((14.6, 2.4), 0.13, facecolor="#9aa0ad", edgecolor=INK, lw=0.5))
-    ax.text(14.9, 2.4, "core electrons", ha="left", va="center", fontsize=8.5)
-    ax.add_patch(Circle((14.6, 1.8), 0.13, facecolor=ORANGE, edgecolor=INK, lw=0.5))
-    ax.text(14.9, 1.8, "valence electrons", ha="left", va="center", fontsize=8.5)
-    save(fig, "core-valence")
-
-
 # ---------------------------------------------------------------- 6.5
 
 RADIUS = [37, 32, 134, 90, 82, 77, 75, 73, 71, 69, 154, 130, 118, 111, 106, 102, 99, 97, 196, 174, 144, 136, 125,
@@ -997,34 +969,6 @@ def fig_ie_dips():
     save(fig, "ie-dips")
 
 
-SUCC = [("Na", [496, 4562, 6912, 9543]), ("Mg", [738, 1451, 7733, 10540]), ("Al", [578, 1817, 2745, 11577])]
-
-
-def fig_successive():
-    import numpy as np
-    fig, ax = plt.subplots(figsize=(6.2, 3.0))
-    w = 0.2
-    for i, (el, vals) in enumerate(SUCC):
-        nval = i + 1
-        for k, v in enumerate(vals):
-            x = i + (k - 1.5) * w
-            core = k >= nval
-            ax.bar(x, v, width=w * 0.9, color=RED if core else BLUE, alpha=0.85 if core else 0.75, zorder=3)
-            ax.text(x, v + 180, f"{v}", ha="center", va="bottom", fontsize=6.8, rotation=90, color=INK)
-    ax.set_xticks(range(3))
-    ax.set_xticklabels([f"{e}" for e, _ in SUCC], fontsize=10)
-    ax.set_ylim(0, 14500)
-    ax.set_ylabel("ionization energy (kJ/mol)", fontsize=9)
-    ax.tick_params(axis="y", labelsize=8.5)
-    ax.bar([0], [0], color=BLUE, alpha=0.75, label="removing a valence electron")
-    ax.bar([0], [0], color=RED, alpha=0.85, label="removing a core electron")
-    ax.legend(frameon=False, fontsize=8.5, loc="upper left")
-    ax.set_xlabel("bars in each group: 1st, 2nd, 3rd, 4th ionization energy", fontsize=8.5, color=MUTED)
-    plot_style(ax)
-    ax.grid(axis="x", visible=False)
-    save(fig, "successive")
-
-
 EA = [("Li", -60), ("Be", None), ("B", -27), ("C", -122), ("N", None), ("O", -141), ("F", -328), ("Ne", None),
       ("Na", -53), ("Mg", None), ("Al", -43), ("Si", -134), ("P", -72), ("S", -200), ("Cl", -349), ("Ar", None)]
 
@@ -1055,33 +999,10 @@ def fig_ea():
     save(fig, "ea")
 
 
-def fig_trends():
-    fig, ax = canvas(7.0, 2.7, (0, 23.4), (-0.9, 8.1))
-    for k, (x0, title, rev, col) in enumerate(((0.5, "atomic radius", True, ORANGE),
-                                              (12.4, "ionization energy and electron affinity", False, VIOLET))):
-        for r in range(6):
-            for c in range(9):
-                t = ((8 - c) + (5 - r)) / 13 if rev else (c + r) / 13
-                ax.add_patch(Rectangle((x0 + 0.6 + c * 1.0, 0.6 + r * 1.0), 0.94, 0.94, facecolor=col,
-                                       alpha=0.08 + 0.55 * t, edgecolor="white", lw=0.8))
-        if rev:
-            arrow(ax, x0 + 9.9, 7.2, x0 + 0.8, 7.2, color=col, lw=1.6, ms=13)
-            arrow(ax, x0 + 10.2, 6.6, x0 + 10.2, 0.6, color=col, lw=1.6, ms=13)
-            ax.text(x0 + 5.2, 7.55, "gets bigger right to left", ha="center", va="bottom", fontsize=8.5, color=col)
-            ax.text(x0 + 10.5, 3.6, "gets bigger\ngoing down", ha="left", va="center", fontsize=8.5, color=col)
-        else:
-            arrow(ax, x0 + 0.8, 7.2, x0 + 9.9, 7.2, color=col, lw=1.6, ms=13)
-            arrow(ax, x0 + 10.2, 0.6, x0 + 10.2, 6.6, color=col, lw=1.6, ms=13)
-            ax.text(x0 + 5.2, 7.55, "gets bigger left to right", ha="center", va="bottom", fontsize=8.5, color=col)
-            ax.text(x0 + 10.5, 3.6, "gets bigger\ngoing up", ha="left", va="center", fontsize=8.5, color=col)
-        ax.text(x0 + 5.1, -0.3, title, ha="center", va="center", fontsize=9.5, fontweight="bold", color=col)
-    save(fig, "trends")
-
-
 ALL = [fig_wave, fig_spectrum, fig_blackbody, fig_photoelectric, fig_line_spectra, fig_bohr, fig_h_levels,
        fig_standing, fig_radial, fig_orbitals, fig_stern_gerlach, fig_diagonal, fig_energy_boxes, fig_hund,
-       fig_ptable_blocks, fig_exceptions, fig_core_valence, fig_shielding, fig_radius_chart, fig_radius_grid,
-       fig_ions, fig_isoelectronic, fig_ie_chart, fig_ie_dips, fig_successive, fig_ea, fig_trends]
+       fig_ptable_blocks, fig_exceptions, fig_shielding, fig_radius_chart, fig_radius_grid,
+       fig_ions, fig_isoelectronic, fig_ie_chart, fig_ie_dips, fig_ea]
 
 if __name__ == "__main__":
     if "--png" in sys.argv:
