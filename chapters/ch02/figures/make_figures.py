@@ -172,7 +172,6 @@ def legend(ax, items, x, y, step=2.1, scale=0.8, fs=8):
         ax.text(x + i * step + 0.4, y, lab, va="center", fontsize=fs, color=MUTED)
 
 
-
 PT = [
     "H . . . . . . . . . . . . . . . . He",
     "Li Be . . . . . . . . . . B C N O F Ne",
@@ -249,27 +248,6 @@ def fig_dalton():
     ax.text(8.1, -0.45, "X and Y are made-up elements, just to show the idea", ha="center", fontsize=7.5,
             color=MUTED, fontstyle="italic")
     save(fig, "dalton")
-
-
-def fig_definite():
-    fig, ax = plt.subplots(figsize=(6.4, 2.5))
-    samples = [("sample 1", 3.06, 4.08), ("sample 2", 10.2, 13.6)]
-    for i, (name, c, o) in enumerate(samples):
-        y = 1 - i
-        ax.barh(y, c, color=MUTED, height=0.5, edgecolor=INK, lw=0.6)
-        ax.barh(y, o, left=c, color=RED, height=0.5, edgecolor=INK, lw=0.6)
-        ax.text(c + o + 0.4, y, f"O : C = {o:.3g} / {c:.3g} = {o / c:.2f}", va="center", fontsize=8.5, color=INK)
-    ax.set_yticks([1, 0], [s[0] for s in samples])
-    ax.set_xlim(0, 37)
-    ax.set_ylim(-0.6, 1.75)
-    ax.set_xlabel("mass (g)")
-    ax.text(25.5, -0.45, "same ratio → same compound", fontsize=8.5, color=GREEN, ha="center")
-    from matplotlib.patches import Patch
-    ax.legend(handles=[Patch(facecolor=MUTED, edgecolor=INK, lw=0.6, label="mass of carbon"),
-                       Patch(facecolor=RED, edgecolor=INK, lw=0.6, label="mass of oxygen")],
-              fontsize=8, frameon=False, loc="upper right")
-    clean_axes(ax)
-    save(fig, "definite")
 
 
 def fig_multiple():
@@ -660,23 +638,6 @@ def fig_reps():
     save(fig, "reps")
 
 
-def fig_empirical():
-    fig, ax = canvas(6.8, 2.8, (0, 15), (0, 6.2))
-    mols = [("formaldehyde", "CH₂O", "÷ 1"), ("acetic acid (vinegar)", "C₂H₄O₂", "÷ 2"),
-            ("glucose (blood sugar)", "C₆H₁₂O₆", "÷ 6")]
-    for k, (name, f, d) in enumerate(mols):
-        y = 5.0 - k * 1.9
-        rbox(ax, 3.0, y, 3.4, 1.15, f"{f}\n", fc=SOFT_BLUE, ec=BLUE, fs=12)
-        ax.text(3.0, y - 0.3, name, ha="center", va="center", fontsize=7.5, color=MUTED)
-        arrow(ax, 4.85, y, 9.55, 3.1 + (1 - k) * 0.35, color=MUTED, lw=1.1)
-        ax.text(6.9, (y + 3.1 + (1 - k) * 0.35) / 2 + 0.3, d, ha="center", fontsize=9, color=ORANGE)
-    rbox(ax, 11.6, 3.1, 4.2, 1.5, "CH₂O\n", fc=SOFT_GREEN, ec=GREEN, fs=15, weight="bold")
-    ax.text(11.6, 2.75, "same empirical formula", ha="center", fontsize=7.5, color=GREEN)
-    ax.text(11.6, 1.2, "1 C : 2 H : 1 O, the smallest\nwhole-number ratio", ha="center", fontsize=8,
-            color=INK, linespacing=1.15)
-    save(fig, "empirical")
-
-
 def chain(ax, x0, y, atoms, gap=1.15, fs=12):
     xs = [x0 + i * gap for i in range(len(atoms) + 2)]
     seq = ["H"] + atoms + ["H"]
@@ -791,21 +752,6 @@ def fig_ptregions():
         ax.add_patch(Rectangle((x, y - 0.2), 0.45, 0.4, facecolor=col, edgecolor=MUTED, lw=0.5))
         ax.text(x + 0.6, y, lab, va="center", fontsize=7.5)
     save(fig, "ptregions")
-
-
-def fig_elembox():
-    fig, ax = canvas(5.4, 2.4, (0, 11.5), (0, 5.0))
-    ax.add_patch(Rectangle((1.0, 0.5), 3.6, 4.0, facecolor=SOFT_BLUE, edgecolor=BLUE, lw=1.4))
-    ax.text(2.8, 3.95, "6", ha="center", va="center", fontsize=14)
-    ax.text(2.8, 2.65, "C", ha="center", va="center", fontsize=34, fontweight="bold")
-    ax.text(2.8, 1.5, "carbon", ha="center", va="center", fontsize=10)
-    ax.text(2.8, 0.95, "12.011", ha="center", va="center", fontsize=10)
-    for y0, y1, t, col in ((3.95, 4.3, "atomic number (number of protons)", GREEN),
-                           (2.65, 3.0, "symbol", INK), (1.5, 1.85, "name", INK),
-                           (0.95, 0.75, "average atomic mass (amu)", RED)):
-        ax.annotate(t, (3.6, y0), (5.3, y1), fontsize=8.5, color=col, va="center",
-                    arrowprops=dict(arrowstyle="-", color=col, lw=0.8))
-    save(fig, "elembox")
 
 
 # ---------------------------------------------------------------- 2.6
@@ -997,38 +943,10 @@ def fig_oxyanions():
     save(fig, "oxyanions")
 
 
-def fig_hydrate():
-    fig, ax = canvas(6.6, 2.5, (0, 14.4), (-0.6, 5.0))
-    import random
-    rnd = random.Random(9)
-
-    def dish(x, fill, n):
-        ax.add_patch(Polygon([(x - 1.6, 1.8), (x + 1.6, 1.8), (x + 1.3, 1.1), (x - 1.3, 1.1)], closed=True,
-                             facecolor="#f4f5f7", edgecolor=INK, lw=1.2, zorder=2))
-        for _ in range(n):
-            px, py = rnd.uniform(x - 1.1, x + 1.1), rnd.uniform(1.85, 2.2)
-            ax.add_patch(Polygon([(px - 0.18, py), (px, py + 0.22), (px + 0.18, py), (px, py - 0.12)], closed=True,
-                                 facecolor=fill, edgecolor=INK, lw=0.4, zorder=3))
-
-    dish(2.6, "#2f7fd8", 16)
-    dish(10.6, "#f7f7f2", 16)
-    ax.text(2.6, 0.55, "CuSO₄·5H₂O", ha="center", fontsize=10)
-    ax.text(2.6, -0.1, "blue, copper(II) sulfate pentahydrate", ha="center", fontsize=7.5, color=MUTED)
-    ax.text(10.6, 0.55, "CuSO₄", ha="center", fontsize=10)
-    ax.text(10.6, -0.1, "white, anhydrous (no water)", ha="center", fontsize=7.5, color=MUTED)
-    arrow(ax, 4.9, 1.8, 8.3, 1.8, lw=1.6)
-    ax.text(6.6, 2.15, "heat", ha="center", fontsize=8.5, color=ORANGE)
-    for dx in (-0.3, 0.1, 0.5):
-        ys = [2.9 + t * 0.15 for t in range(10)]
-        ax.plot([10.6 + dx + 0.15 * math.sin(t * 1.2) for t in range(10)], ys, color=MUTED, lw=1)
-    ax.text(11.6, 4.1, "5 H₂O(g) leaves", fontsize=8, color=MUTED)
-    save(fig, "hydrate")
-
-
-ALL = [fig_dalton, fig_definite, fig_multiple, fig_cathode, fig_millikan, fig_drops, fig_goldfoil, fig_models,
+ALL = [fig_dalton, fig_multiple, fig_cathode, fig_millikan, fig_drops, fig_goldfoil, fig_models,
        fig_timeline, fig_atom, fig_symbol, fig_hisotopes, fig_massspec, fig_mgspec, fig_weighted, fig_reps,
-       fig_empirical, fig_isomers, fig_diatomic, fig_ptregions, fig_elembox, fig_ions, fig_charges, fig_chargebal,
-       fig_nacl, fig_naming, fig_oxyanions, fig_hydrate]
+       fig_isomers, fig_diatomic, fig_ptregions, fig_ions, fig_charges, fig_chargebal,
+       fig_nacl, fig_naming, fig_oxyanions]
 
 
 if __name__ == "__main__":

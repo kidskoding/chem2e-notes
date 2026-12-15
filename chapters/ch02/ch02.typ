@@ -51,9 +51,7 @@ This was found by Joseph Proust, and Dalton's theory explains it really nicely. 
   $ "sample 1:" quad (4.08 "g O") / (3.06 "g C") = 1.33 quad quad "sample 2:" quad (13.6 "g O") / (10.2 "g C") = 1.33 $
 + The ratios match, so #ans[yes, they're the same compound]
 
-As shown in @fig2-definite, sample 2 is a lot bigger than sample 1, but the red (oxygen) part of each bar is the same fraction of the bar. The size of the sample doesn't matter, only the ratio. (This gas is actually carbon monoxide, CO.)
-
-#fig("figures/definite.svg", [Two samples of the same compound. The second sample is over three times bigger, but the ratio of oxygen to carbon is 1.33 in both], width: 85%) <fig2-definite>
+The size of the sample doesn't matter, only the ratio. (This gas is actually carbon monoxide, CO.)
 
 === The Law of Multiple Proportions
 
@@ -161,7 +159,7 @@ An atom has a tiny nucleus made of protons and neutrons, with electrons moving a
 
 #fig("figures/atom.svg", [The structure of an atom. The protons and neutrons are packed into a tiny nucleus, and the electrons spread out over a space about 100,000 times wider], width: 90%) <fig2-atom>
 
-=== Subatomic Particles
+==== Subatomic Particles
 
 The masses of these particles are SO small that grams are really annoying to use. Instead we use the *atomic mass unit*:
 
@@ -191,7 +189,7 @@ $ #xq($9.109 times 10^(-31)$, "kg") times (1000 #x("g")) / (1 #x("kg")) times (1
 
 That's the 0.00055 amu in @tab2-particles. It's less than a thousandth of a proton!
 
-=== Atomic Number and Mass Number
+==== Atomic Number and Mass Number
 
 - *Atomic number (Z)* - the number of protons in the nucleus. This is what decides which element an atom is. Every carbon atom has 6 protons, and anything with 6 protons is carbon
 - *Mass number (A)* - the total number of protons and neutrons in the nucleus
@@ -208,6 +206,8 @@ A neutral atom has the same number of electrons as protons, so the charges cance
 $ "charge" = "protons" - "electrons" $
 
 A trick I use for remembering which is which: ca#strong[t]ion has a "t" in it that looks like a plus sign. And the protons NEVER change when an ion forms, only the electrons. If the protons changed, it would be a different element.
+
+=== Chemical Symbols
 
 All of this gets packed into one symbol. In @fig2-symbol, the mass number goes on the top left, the atomic number on the bottom left and the charge on the top right. So #nuc[27][13][Al][3+] has 13 protons, 27 − 13 = 14 neutrons and 13 − 3 = 10 electrons. The atomic number is sometimes left off, since the symbol Al already tells you it's 13.
 
@@ -242,7 +242,7 @@ Hydrogen is the only element whose isotopes get their own names. In @fig2-hisoto
 
 Isotopes of an element act basically the same in chemical reactions, because chemistry is all about the electrons, and isotopes have the same number of electrons. The only big difference is mass (and some isotopes, like tritium and carbon-14, are radioactive).
 
-=== Average Atomic Mass
+=== Atomic Mass
 
 Because most elements are a mix of isotopes, the mass on the periodic table is an average. But it's NOT a normal average where you add them up and divide by how many there are. It's a *weighted average*, where each isotope counts according to how common it is.
 
@@ -281,7 +281,7 @@ You can also go backwards and use the average to find the abundances. Since all 
 + So copper is #ans[69.15% copper-63] (and 30.85% copper-65)
 + Quick check: the average (63.546) is closer to 63 than to 65, so there should be more copper-63. And there is!
 
-=== Mass Spectrometry
+==== Mass Spectrometry
 
 The masses and percents of isotopes are measured with a *mass spectrometer*. The steps are in @fig2-massspec:
 
@@ -323,9 +323,7 @@ So if a question says "oxygen gas", it means #ce("O2"), not O. And the subscript
 
 - *Empirical formula* - the simplest whole-number ratio of the atoms in a compound
 
-To get the empirical formula from a molecular formula, divide all the subscripts by the biggest number that goes into all of them. In @fig2-empirical, formaldehyde (#ce("CH2O")), acetic acid (#ce("C2H4O2")) and glucose (#ce("C6H12O6")) are three totally different compounds, but they all reduce to the same 1 : 2 : 1 ratio, so they have the same empirical formula, #ce("CH2O").
-
-#fig("figures/empirical.svg", [Three different compounds with the same empirical formula, #ce("CH2O"). Dividing each molecular formula by the right number gives the same ratio], width: 88%) <fig2-empirical>
+To get the empirical formula from a molecular formula, divide all the subscripts by the biggest number that goes into all of them. Formaldehyde (#ce("CH2O")), acetic acid (#ce("C2H4O2")) and glucose (#ce("C6H12O6")) are three totally different compounds, but they all reduce to the same 1 : 2 : 1 ratio, so they have the same empirical formula, #ce("CH2O").
 
 *Ex.* What are the empirical formulas of hydrogen peroxide (#ce("H2O2")), octane (#ce("C8H18")), benzene (#ce("C6H6")) and water (#ce("H2O"))?
 
@@ -373,9 +371,7 @@ Today the table is in order of *atomic number*, not atomic mass. Mendeleev used 
 
 === Reading the Periodic Table
 
-Each element gets its own box, like the one for carbon in @fig2-elembox. The atomic number is on top, then the symbol, then the name and the average atomic mass. Some tables leave the name off or put the numbers in different spots, but the atomic number is always the whole number and the mass is always the one with decimals.
-
-#fig("figures/elembox.svg", [The box for carbon on the periodic table], width: 70%) <fig2-elembox>
+Each element gets its own box. The atomic number is on top, then the symbol, then the name and the average atomic mass. Some tables leave the name off or put the numbers in different spots, but the atomic number is always the whole number and the mass is always the one with decimals.
 
 The table itself is set up in rows and columns:
 
@@ -402,7 +398,9 @@ Remember from Chapter 1 that metals are on the left of the staircase line and no
 
 There are two main ways atoms hold together in compounds. They can transfer electrons and make ions that stick together (ionic compounds), or they can share electrons (molecular compounds).
 
-=== Forming Ions
+=== Ionic Compounds
+
+==== Forming Ions
 
 Atoms gain or lose electrons to end up with the same number of electrons as the nearest noble gas. Noble gases are super stable (that's why they don't react), so other atoms "want" that same electron count.
 
@@ -429,7 +427,7 @@ A shortcut for the nonmetals: charge = group number − 18. So oxygen in group 1
 
 Transition metals are the annoying ones. A lot of them can form more than one ion (iron can be #ce("Fe^2+") or #ce("Fe^3+")), so you have to figure out the charge from the compound, which we will do in the nomenclature section.
 
-=== Polyatomic Ions
+==== Polyatomic Ions
 
 - *Polyatomic ion* - a group of atoms that are bonded together and have an overall charge. The whole group acts like one ion
 
@@ -461,7 +459,7 @@ The most common ones are in @tab2-polyatomic. These have to be *MEMORIZED!!!* Th
   caption: [Common polyatomic ions. *MEMORIZE* these!!!],
 ) <tab2-polyatomic>
 
-=== Formulas of Ionic Compounds
+==== Formulas of Ionic Compounds
 
 - *Ionic compound* - a compound made of cations and anions held together by the attraction between opposite charges (*ionic bonds*). Usually a metal with a nonmetal
 
@@ -487,7 +485,7 @@ A shortcut is the *criss-cross method*: the number from one ion's charge becomes
 + #ce("NH4^+") and #ce("SO4^2-"): we need 2 ammonium ions to cancel one sulfate. #ans[#ce("(NH4)2SO4")]
 + #ce("Fe^3+") and #ce("O^2-"): same idea as aluminum oxide. #ans[#ce("Fe2O3")]
 
-=== Ionic Compounds Don't Have Molecules
+==== Ionic Compounds Don't Have Molecules
 
 This is a really important point. An ionic compound isn't made of separate molecules. It's a huge 3D grid of ions called a *crystal lattice*, where every ion is surrounded by ions of the opposite charge. In @fig2-nacl, there's no single "NaCl molecule" you can point to. Each #ce("Na^+") is touching several #ce("Cl^-") ions and the other way around.
 
@@ -543,24 +541,32 @@ The first step is always figuring out what type of compound it is, because each 
 
 #fig("figures/naming.svg", [How to decide which naming rules to use], width: 95%) <fig2-naming>
 
-=== Naming Ionic Compounds
+=== Ionic Compounds
 
 The name is just the cation's name followed by the anion's name.
 
+=== Compounds Containing Only Monatomic Ions
+
 - *Monatomic cation* - just the name of the element (#ce("Na^+") is sodium, #ce("Ca^2+") is calcium)
 - *Monatomic anion* - the root of the element's name with *-ide* on the end (#ce("Cl^-") is chloride, #ce("O^2-") is oxide, #ce("N^3-") is nitride, #ce("S^2-") is sulfide)
-- *Polyatomic ion* - use its name from @tab2-polyatomic
 
 Some examples:
 
 - NaCl - sodium chloride
 - #ce("CaF2") - calcium fluoride. NOT "calcium difluoride"! Ionic names never use prefixes, since the charges already tell you how many of each ion there are
 - #ce("Al2O3") - aluminum oxide
+
+=== Compounds Containing Polyatomic Ions
+
+- *Polyatomic ion* - use its name from @tab2-polyatomic
+
+Some examples:
+
 - #ce("K2CO3") - potassium carbonate
 - #ce("(NH4)2SO4") - ammonium sulfate
 - #ce("Mg(OH)2") - magnesium hydroxide
 
-=== Metals with More Than One Charge
+=== Compounds Containing a Metal Ion with a Variable Charge
 
 When the metal can have more than one charge (mostly the transition metals), the name has to say which one it is. We put the charge in Roman numerals in parentheses right after the metal. This is called the *Stock system*. So #ce("FeCl2") is iron(II) chloride and #ce("FeCl3") is iron(III) chloride. Without the numeral, "iron chloride" could mean either one.
 
@@ -598,16 +604,14 @@ There's also an older system you'll still see on bottles and in older books. It 
 
 You don't need a Roman numeral for metals that only ever have one charge, like the group 1 and group 2 metals, aluminum, zinc (#ce("Zn^2+")) and silver (#ce("Ag^+")). So it's just "zinc chloride", not "zinc(II) chloride".
 
-=== Hydrates
+=== Ionic Hydrates
 
 - *Hydrate* - an ionic compound with water molecules built into its crystal. The water is written after a dot in the formula
 - *Anhydrous* - the compound with the water removed
 
-The number of waters gets a Greek prefix (from @tab2-prefixes) in front of the word "hydrate". So #ce("CuSO4·5H2O") is copper(II) sulfate pentahydrate. As shown in @fig2-hydrate, the hydrate is bright blue, but if you heat it the water leaves and you're left with white anhydrous #ce("CuSO4"). Other ones you might see are #ce("MgSO4·7H2O"), magnesium sulfate heptahydrate (Epsom salt), and #ce("CaSO4·2H2O"), calcium sulfate dihydrate (gypsum).
+The number of waters gets a Greek prefix (from @tab2-prefixes) in front of the word "hydrate". So #ce("CuSO4·5H2O") is copper(II) sulfate pentahydrate. The hydrate is bright blue, but if you heat it the water leaves and you're left with white anhydrous #ce("CuSO4"). Other ones you might see are #ce("MgSO4·7H2O"), magnesium sulfate heptahydrate (Epsom salt), and #ce("CaSO4·2H2O"), calcium sulfate dihydrate (gypsum).
 
-#fig("figures/hydrate.svg", [Heating copper(II) sulfate pentahydrate drives the water out, which turns the blue crystals into white anhydrous copper(II) sulfate], width: 80%) <fig2-hydrate>
-
-=== Naming Molecular Compounds
+=== Molecular (Covalent) Compounds
 
 Molecular compounds don't have charges to tell you how many of each atom there are, so the name has to say it directly with Greek prefixes. *MEMORIZE* the prefixes in @tab2-prefixes!!!
 
@@ -624,6 +628,8 @@ Molecular compounds don't have charges to tell you how many of each atom there a
   ),
   caption: [Greek prefixes for naming molecular compounds and hydrates],
 ) <tab2-prefixes>
+
+=== Compounds Composed of Two Elements
 
 The rules for binary molecular compounds (two elements):
 
@@ -646,13 +652,15 @@ A few molecular compounds have common names that everybody just uses, like water
 
 Don't mix the two systems up! Prefixes are ONLY for molecular compounds. #ce("CaCl2") is calcium chloride (ionic, no prefixes), but #ce("SCl2") is sulfur dichloride (molecular, prefixes).
 
-=== Naming Acids
+=== Binary Acids
 
 - *Acid* - for now, a compound that makes #ce("H^+") ions when it dissolves in water. Its formula usually starts with H. We will go a lot deeper into acids in Chapter 4 and Chapter 14
 
 Acids are named based on the anion that's left after you take the H off.
 
 *Binary acids* (H plus a nonmetal, with no oxygen): use *hydro-* + the root + *-ic acid*. So HCl dissolved in water is hydrochloric acid. The "(aq)" matters here, because pure HCl gas is just called hydrogen chloride. It's only an acid when it's dissolved.
+
+=== Oxyacids
 
 *Oxyacids* (H plus an oxyanion): there's no hydro-. The ending of the acid comes from the ending of the anion:
 
@@ -687,6 +695,8 @@ Notice that the number of H's in the acid is just whatever it takes to cancel th
 Some elements make a whole series of oxyanions with different numbers of oxygens. Chlorine has four of them, and they're lined up in @fig2-oxyanions. The two in the middle follow the normal -ate/-ite rule (chlorate and chlorite). The one with one MORE oxygen than chlorate gets *per-* on the front (perchlorate), and the one with one LESS oxygen than chlorite gets *hypo-* (hypochlorite). The acids keep the per- and hypo- and just switch the ending. Bromine and iodine work the same way (bromate, periodate, ...).
 
 #fig("figures/oxyanions.svg", [The four oxyanions of chlorine and their acids. Going up the list adds one oxygen each time, but the charge stays −1], width: 90%) <fig2-oxyanions>
+
+=== Mixed Naming Practice
 
 *Ex.* Name each compound: #ce("SnF2"), #ce("N2O3"), #ce("HBr(aq)"), #ce("HClO"), #ce("Ca(NO2)2"), #ce("Hg2Cl2")
 
