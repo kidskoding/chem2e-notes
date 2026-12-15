@@ -174,22 +174,6 @@ def legend(ax, items, x, y, step=2.1, scale=0.8, fs=8):
 
 # ---------------------------------------------------------------- 1.1
 
-def fig_central():
-    fig, ax = canvas(6.6, 4.3, (-7.2, 7.2), (-4.6, 4.8))
-    fields = [("biology", BLUE), ("medicine", MAGENTA), ("physics", VIOLET), ("geology", ORANGE),
-              ("environmental\nscience", GREEN), ("materials\nscience", YELLOW), ("food science", RED),
-              ("chemical\nengineering", AQUA), ("agriculture", GREEN), ("computer\nscience", BLUE)]
-    n = len(fields)
-    for i, (name, col) in enumerate(fields):
-        a = math.pi / 2 - 2 * math.pi * i / n
-        x, y = 5.4 * math.cos(a), 3.7 * math.sin(a)
-        ax.plot([0, x * 0.85], [0, y * 0.85], color=col, lw=1.4, zorder=1)
-        rbox(ax, x, y, 2.6 if "\n" in name else 2.2, 0.95 if "\n" in name else 0.6, name, fc="white", ec=col, fs=8.5)
-    ax.add_patch(Circle((0, 0), 1.65, facecolor=SOFT_BLUE, edgecolor=BLUE, lw=1.6, zorder=3))
-    ax.text(0, 0.15, "Chemistry", ha="center", va="center", fontsize=12, fontweight="bold", zorder=4)
-    ax.text(0, -0.45, "the central science", ha="center", va="center", fontsize=7, color=MUTED, zorder=4)
-    save(fig, "central")
-
 
 def fig_method():
     fig, ax = canvas(7.2, 3.4, (0, 16.4), (0, 7))
@@ -473,30 +457,6 @@ def fig_physchem():
     save(fig, "physchem")
 
 
-def milk_jug(ax, x, y, w, h, label):
-    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=0.25", facecolor="white",
-                                edgecolor=INK, lw=1.3, zorder=2))
-    ax.add_patch(Rectangle((x + 0.05, y + 0.05), w - 0.1, h * 0.8, facecolor="#f5f5ef", edgecolor="none", zorder=3))
-    ax.text(x + w / 2, y + h * 0.4, label, ha="center", va="center", fontsize=9, zorder=4)
-
-
-def fig_extint():
-    fig, ax = canvas(7.0, 2.9, (0, 16), (-1.6, 5.2))
-    milk_jug(ax, 0.8, 0, 1.4, 1.6, "1 cup")
-    milk_jug(ax, 4.2, 0, 2.8, 4.0, "1 gallon")
-    for x, m in ((1.5, "mass ≈ 0.24 kg"), (5.6, "mass ≈ 3.9 kg")):
-        ax.text(x, -0.55, m, ha="center", fontsize=9, color=ORANGE)
-        ax.text(x, -1.15, "temperature 20 °C", ha="center", fontsize=9, color=BLUE)
-    ax.text(8.3, 2.0, "+", fontsize=20, ha="center", va="center")
-    arrow(ax, 9.0, 2.0, 10.0, 2.0, lw=1.6, ms=14)
-    milk_jug(ax, 10.9, 0, 3.2, 4.4, "combined")
-    ax.text(12.5, -0.55, "mass ≈ 4.1 kg (adds up)", ha="center", fontsize=9, color=ORANGE)
-    ax.text(12.5, -1.15, "temperature still 20 °C", ha="center", fontsize=9, color=BLUE)
-    ax.text(8.0, 4.8, "extensive: depends on how much", ha="center", fontsize=9, color=ORANGE, fontweight="bold")
-    ax.text(8.0, 4.25, "intensive: doesn't", ha="center", fontsize=9, color=BLUE, fontweight="bold")
-    save(fig, "extint")
-
-
 def fig_nfpa():
     fig, ax = canvas(6.8, 3.2, (0, 15), (-0.4, 6.6))
     cx, cy, s = 3.2, 3.1, 1.45
@@ -580,46 +540,6 @@ def fig_ptable():
 
 
 # ---------------------------------------------------------------- 1.4
-
-def fig_measure():
-    fig, ax = canvas(6.0, 1.9, (0, 13), (0, 4.1))
-    ax.text(3.62, 2.1, "6.7", fontsize=30, ha="right", va="center")
-    two = ax.text(3.62, 2.1, "2", fontsize=30, ha="left", va="center")
-    ax.text(5.45, 2.1, "g", fontsize=30, ha="center", va="center")
-    # Size the highlight from the digit itself so it always sits on the "2".
-    fig.canvas.draw()
-    bb = two.get_window_extent().transformed(ax.transData.inverted())
-    cx = (bb.x0 + bb.x1) / 2
-    ax.add_patch(Rectangle((cx - 0.31, 1.35), 0.62, 1.5, facecolor=SOFT_ORANGE, edgecolor=ORANGE, lw=1, zorder=0))
-    ax.plot([1.6, 1.6, 4.4, 4.4], [1.15, 0.95, 0.95, 1.15], color=BLUE, lw=1.2)
-    ax.text(3.0, 0.5, "number (magnitude)", ha="center", fontsize=9, color=BLUE)
-    ax.plot([5.0, 5.0, 5.9, 5.9], [1.15, 0.95, 0.95, 1.15], color=GREEN, lw=1.2)
-    ax.text(5.45, 0.5, "unit", ha="center", fontsize=9, color=GREEN)
-    ax.text(3.93, 3.75, "last digit is estimated, so it", ha="center", fontsize=8.5, color=ORANGE)
-    ax.text(3.93, 3.3, "really means 6.72 ± 0.01 g (uncertainty)", ha="center", fontsize=8.5, color=ORANGE)
-    arrow(ax, cx, 3.05, cx, 2.9, color=ORANGE, lw=1, ms=8)
-    ax.text(7.2, 2.6, "“100” alone is useless:", fontsize=8.5, color=MUTED)
-    ax.text(7.2, 2.05, "100 mg of a drug = a normal dose", fontsize=8.5, color=GREEN)
-    ax.text(7.2, 1.5, "100 g of a drug = way past lethal", fontsize=8.5, color=RED)
-    save(fig, "measure")
-
-
-def fig_lengths():
-    fig, ax = canvas(6.4, 2.2, (0, 13.5), (-0.3, 4.4))
-    m = 11.0
-    yd = m / 1.0936
-    for y, L, lab, col in ((3.6, m, "1 meter (m)", BLUE), (2.6, yd, "1 yard (yd)", ORANGE)):
-        ax.add_patch(Rectangle((0.3, y - 0.22), L, 0.44, facecolor=col, edgecolor=INK, lw=0.7, alpha=0.85))
-        ax.text(0.3 + L + 0.15, y, lab, va="center", fontsize=8.5)
-    ax.text(0.3, 1.95, "1 m ≈ 1.094 yd (a meter is a little longer than a yard)", fontsize=8.5, color=MUTED)
-    cm = 1.2
-    inch = cm * 2.54
-    for y, L, lab, col in ((1.1, inch, "1 inch (in.)", ORANGE), (0.3, cm, "1 centimeter (cm)", BLUE)):
-        ax.add_patch(Rectangle((0.3, y - 0.22), L, 0.44, facecolor=col, edgecolor=INK, lw=0.7, alpha=0.85))
-        ax.text(0.3 + L + 0.15, y, lab, va="center", fontsize=8.5)
-    ax.text(6.6, 0.7, "1 in. = 2.54 cm exactly", fontsize=8.5, color=MUTED)
-    ax.text(13.3, 0.05, "not to scale between the two pairs", fontsize=7, color=MUTED, ha="right")
-    save(fig, "lengths")
 
 
 def iso_cube(ax, x, y, s, fc, ec=INK, lw=1.2, depth=0.45, z=2):
@@ -913,8 +833,8 @@ def fig_fc():
     save(fig, "fc")
 
 
-ALL = [fig_central, fig_method, fig_domains, fig_states, fig_classify, fig_particles, fig_electrolysis, fig_hgo,
-       fig_earth, fig_physchem, fig_extint, fig_nfpa, fig_ptable, fig_measure, fig_lengths, fig_liter, fig_density,
+ALL = [fig_method, fig_domains, fig_states, fig_classify, fig_particles, fig_electrolysis, fig_hgo,
+       fig_earth, fig_physchem, fig_nfpa, fig_ptable, fig_liter, fig_density,
        fig_displace, fig_meniscus, fig_zeros, fig_addsub, fig_targets, fig_dispensers, fig_chain, fig_thermo, fig_fc]
 
 

@@ -16,9 +16,9 @@ This chapter sets up everything else in the course. We will talk about what chem
 - *Chemistry* - the study of the composition, properties and interactions of matter
 - *Alchemy* - the early version of chemistry (roughly 300 BCE to 1500s), where people tried to turn cheap metals into gold and find an "elixir of life". They never managed either, but they did invent a lot of the lab equipment and techniques we still use
 
-Chemistry is called the *central science* because it connects to pretty much every other science. Biologists need it to understand what's going on inside cells, geologists need it for rocks and minerals, doctors need it for drugs, and engineers need it to design new materials. As shown in @fig1-central, chemistry sits in the middle and every other field branches off of it.
+=== Chemistry: The Central Science
 
-#fig("figures/central.svg", [Chemistry as the central science. Each field around the outside depends on chemistry to explain what's happening in it], width: 80%) <fig1-central>
+Chemistry is called the *central science* because it connects to pretty much every other science. Biologists need it to understand what's going on inside cells, geologists need it for rocks and minerals, doctors need it for drugs, and engineers need it to design new materials.
 
 === The Scientific Method
 
@@ -57,7 +57,7 @@ Good chemists bounce between all three domains all the time. When you see #ce("H
 
 Mass and weight are NOT the same thing! An astronaut on the Moon weighs about one sixth of what they weigh on Earth, because the Moon's gravity is weaker. Their mass doesn't change at all though, since they're still made of the same amount of stuff.
 
-=== States of Matter
+==== States of Matter
 
 Matter on Earth usually comes in three states (also called phases):
 
@@ -70,7 +70,7 @@ The easiest way to keep these straight is to look at the particles. Notice in @f
 
 #fig("figures/states.svg", [Particles in a solid, a liquid and a gas. The particles get farther apart and move more freely going from left to right], width: 92%) <fig1-states>
 
-=== Conservation of Matter
+==== Conservation of Matter
 
 - *Law of conservation of matter* - there is no detectable change in the total amount of matter during a chemical reaction or a physical change
 
@@ -155,9 +155,7 @@ Iron rusting is a really common chemical change. Iron reacts with oxygen and wat
 
 A good way to test this is to imagine pouring two samples together. If the property adds up, it's extensive. If it stays the same, it's intensive.
 
-In @fig1-extint, a cup of milk and a gallon of milk are both at 20 °C. The gallon has way more mass (about 3.9 kg compared to 0.24 kg), so mass is extensive. But the gallon isn't any hotter than the cup, so temperature is intensive.
-
-#fig("figures/extint.svg", [A cup and a gallon of milk at the same temperature. Mass depends on how much milk you have (extensive), but temperature doesn't (intensive)], width: 88%) <fig1-extint>
+A cup of milk and a gallon of milk are both at 20 °C. The gallon has way more mass (about 3.9 kg compared to 0.24 kg), so mass is extensive. But the gallon isn't any hotter than the cup, so temperature is intensive.
 
 Heat and temperature are related, but they're NOT the same. Heat is extensive and temperature is intensive. A bathtub of warm water and a cup of warm water can be the same temperature, but the bathtub holds a lot more heat, which is why it takes way longer to cool off.
 
@@ -194,11 +192,9 @@ Every measurement has three parts:
 - *Unit* - what the number is being compared to (grams, meters, seconds)
 - *Uncertainty* - how far off the number could be. It's shown by the last digit we write, which is always a little bit estimated
 
-You always NEED the unit. Saying a dose of medicine is "100" is useless, since 100 milligrams and 100 grams are wildly different amounts. As shown in @fig1-measure, if a mass is written as 6.72 g, the 6 and the 7 are certain and the 2 is estimated, so it really means 6.72 ± 0.01 g.
+You always NEED the unit. Saying a dose of medicine is "100" is useless, since 100 milligrams and 100 grams are wildly different amounts. If a mass is written as 6.72 g, the 6 and the 7 are certain and the 2 is estimated, so it really means 6.72 ± 0.01 g.
 
-#fig("figures/measure.svg", [The parts of a measurement. The number gives the size, the unit says what it's measured in, and the last digit is where the uncertainty is], width: 88%) <fig1-measure>
-
-=== SI Units
+=== SI Base Units
 
 Scientists use the *International System of Units* (SI) so that everybody measures things the same way. There are seven base units, listed in @tab1-si. Every other unit is built from these.
 
@@ -240,20 +236,29 @@ Units can get way too big or too small for what we're measuring, so we stick a *
   caption: [Common SI prefixes. *MEMORIZE* at least milli, centi, kilo, micro and nano!!!],
 ) <tab1-prefix>
 
-The base units we use most in chemistry:
+The base units we use most in chemistry are length, mass, temperature and time.
+
+=== Length
 
 - *Length (meter, m)* - a meter is a little longer than a yard (1 m = 39.37 in). The centimeter is used a lot too, and 1 in. = 2.54 cm exactly
+
+=== Mass
+
 - *Mass (kilogram, kg)* - in 2019 the kilogram was redefined using a fundamental constant of nature (Planck's constant), so it doesn't depend on a metal cylinder in France anymore. The gram is 1/1000 of a kilogram
+
+=== Temperature
+
 - *Temperature (kelvin, K)* - the kelvin is the same size as a degree Celsius, but 0 K is absolute zero, the coldest anything can get. We will convert between temperature scales at the end of this chapter
+
+=== Time
+
 - *Time (second, s)* - the second is used for everything from very fast reactions (nanoseconds) to really slow ones (hours or days)
 
-In @fig1-lengths, you can compare the SI units with the ones we use in the US. A meter is a little longer than a yard, and an inch is about two and a half centimeters.
-
-#fig("figures/lengths.svg", [A meter next to a yard, and an inch next to a centimeter], width: 82%) <fig1-lengths>
-
-=== Derived Units: Volume and Density
+=== Derived SI Units
 
 A *derived unit* is made by multiplying or dividing base units together. Volume and density are the two big ones for now.
+
+=== Volume
 
 - *Volume* - the amount of space something takes up. The SI unit is the cubic meter (#ce("m^3")), but that's huge, so in lab we use liters and milliliters
 - *Liter (L)* - the volume of a cube that's 10 cm (1 dm) on each side, so 1 L = 1 #ce("dm^3") = 1000 #ce("cm^3")
@@ -262,6 +267,8 @@ A *derived unit* is made by multiplying or dividing base units together. Volume 
 The mL = #ce("cm^3") one trips a lot of people up, so look at @fig1-liter. The big cube is 1 L, and the tiny orange cube in the corner is 1 #ce("cm^3"). It would take 10 × 10 × 10 = 1000 of the tiny cubes to fill the big one, which is why 1 L = 1000 mL.
 
 #fig("figures/liter.svg", [A liter is a cube 10 cm on each side. It holds 1000 cubes that are 1 cm on each side, and each of those small cubes is 1 mL], width: 85%) <fig1-liter>
+
+=== Density
 
 - *Density* - the mass of a substance divided by its volume
 
@@ -299,6 +306,9 @@ Let's do one more. A piece of wood with a mass of 1.95 g is held just under the 
 
 - *Exact number* - a number we get by counting or by definition. It has no uncertainty at all (12 eggs in a dozen, 1000 g in 1 kg, 1 in. = 2.54 cm)
 - *Measured number* - a number we get from a measuring tool. It always has some uncertainty because the last digit is estimated
+
+=== Significant Figures in Measurement
+
 - *Significant figures* - all the certain digits in a measurement plus the one estimated digit at the end
 
 To read a measuring tool, write down every digit you're sure about, then estimate one more digit between the smallest marks. In @fig1-meniscus, the liquid in the graduated cylinder is past the 21 mL line, so the 21 is certain. The bottom of the curve sits about 6/10 of the way to the next line, so the 6 is our estimate. The reading is 21.6 mL, which has 3 significant figures.
@@ -307,7 +317,7 @@ To read a measuring tool, write down every digit you're sure about, then estimat
 
 #fig("figures/meniscus.svg", [Reading a graduated cylinder. Read at the bottom of the meniscus and estimate one digit past the smallest marked line], width: 80%) <fig1-meniscus>
 
-=== Counting Significant Figures
+==== Counting Significant Figures
 
 The rules for which digits count:
 
@@ -323,7 +333,7 @@ All of these zeros are color coded in @fig1-zeros. For 0.008020, the three zeros
 
 Exact numbers have an infinite number of significant figures, so they never limit your answer.
 
-=== Rounding
+==== Rounding
 
 When you round, look at the first digit you're dropping:
 
@@ -399,7 +409,7 @@ Say a factory has three machines that are supposed to fill bottles of cough syru
 
 == Mathematical Treatment of Measurement Results
 
-=== Dimensional Analysis
+=== Conversion Factors and Dimensional Analysis
 
 - *Conversion factor* - a ratio of two equal amounts in different units, like (1 in. / 2.54 cm). Since the top and bottom are equal, the ratio equals 1, so multiplying by it doesn't change the actual amount, only the unit
 - *Dimensional analysis* (also called the factor-label method) - using conversion factors and canceling units to get from the unit you have to the unit you want
@@ -446,7 +456,7 @@ The grams cancel and leave ounces. 125 g has 3 sig figs, so the answer gets 3.
 + Divide:
   $ d = (4.20 times 10^3 "g") / (3.79 times 10^3 "mL") = #ans[1.11 g/mL] $
 
-=== Multi-Step Problems
+==== Multi-Step Problems
 
 A lot of problems need several conversions in a row, or two separate conversions that you combine at the end. Map out the path first, then do the math.
 
@@ -469,7 +479,7 @@ The plan is drawn in @fig1-chain. We need miles on top and gallons on the bottom
 
 (That's pretty terrible gas mileage, but I guess if you own a Lamborghini you don't care!)
 
-=== Temperature Conversions
+=== Conversion of Temperature Units
 
 Temperature conversions are different from the other ones, because the scales don't all start at zero in the same place. You can't just multiply by a single factor, you also have to add or subtract.
 
