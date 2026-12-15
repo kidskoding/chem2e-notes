@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="351.72pt" height="154.788923pt" viewBox="0 0 351.72 154.788923" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T14:41:27.546992</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 154.788923 
+L 351.72 154.788923 
+L 351.72 0 
+L 0 0 
+L 0 154.788923 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="font-size: 46px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="151.908923" y="89.345477" transform="rotate(-0 151.908923 89.345477)">Al</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 18px; font-family: 'New Computer Modern'; text-anchor: end; fill: #257de0" x="118.643538" y="58.119166" transform="rotate(-0 118.643538 58.119166)">27</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 18px; font-family: 'New Computer Modern'; text-anchor: end; fill: #008a17" x="118.643538" y="107.351935" transform="rotate(-0 118.643538 107.351935)">13</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 18px; font-family: 'New Computer Modern'; text-anchor: start; fill: #ec4647" x="185.174308" y="56.78855" transform="rotate(-0 185.174308 56.78855)">3+</text>
+   </g>
+   <g id="patch_2">
+    <path d="M 73.356973 32.233591 
+Q 85.215249 40.918041 97.073524 49.602491 
+" style="fill: none; stroke: #257de0; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #257de0" transform="translate(8.202462 15.954894)">mass number (A)</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #257de0" transform="translate(8.202462 26.156555)">= protons + neutrons</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 71.504777 125.222073 
+Q 84.286655 115.870784 97.068532 106.519494 
+" style="fill: none; stroke: #008a17; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #008a17" transform="translate(8.202462 135.709947)">atomic number (Z)</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #008a17" transform="translate(8.202462 145.912271)">= number of protons</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 257.267578 31.783451 
+Q 234.126474 40.915792 210.98537 50.048134 
+" style="fill: none; stroke: #ec4647; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #ec4647" transform="translate(242.390769 15.954562)">charge</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #ec4647" transform="translate(242.390769 26.156887)">= protons − electrons</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 253.219532 118.481538 
+Q 211.507666 106.204181 169.795801 93.926825 
+" style="fill: none; stroke: #1f2430; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="242.390769" y="127.504955" transform="rotate(-0 242.390769 127.504955)">element symbol</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="242.390769" y="74.733231" transform="rotate(-0 242.390769 74.733231)">13 protons</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="242.390769" y="86.708769" transform="rotate(-0 242.390769 86.708769)">27 − 13 = 14 neutrons</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="242.390769" y="98.684308" transform="rotate(-0 242.390769 98.684308)">13 − 3 = 10 electrons</text>
+   </g>
+  </g>
+ </g>
+</svg>

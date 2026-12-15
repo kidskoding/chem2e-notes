@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="407.52pt" height="172.005517pt" viewBox="0 0 407.52 172.005517" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T14:43:11.285491</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 172.005517 
+L 407.52 172.005517 
+L 407.52 0 
+L 0 0 
+L 0 172.005517 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 52.522759 50.906483 
+L 341.143448 50.906483 
+Q 346.915862 50.906483 346.915862 45.134069 
+L 346.915862 34.512828 
+Q 346.915862 28.740414 341.143448 28.740414 
+L 52.522759 28.740414 
+Q 46.750345 28.740414 46.750345 34.512828 
+L 46.750345 45.134069 
+Q 46.750345 50.906483 52.522759 50.906483 
+z
+" clip-path="url(#pdc152a7a0b)" style="fill: #6a4ce2; opacity: 0.13"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 52.522759 80.923034 
+L 341.143448 80.923034 
+Q 346.915862 80.923034 346.915862 75.150621 
+L 346.915862 64.529379 
+Q 346.915862 58.756966 341.143448 58.756966 
+L 52.522759 58.756966 
+Q 46.750345 58.756966 46.750345 64.529379 
+L 46.750345 75.150621 
+Q 46.750345 80.923034 52.522759 80.923034 
+z
+" clip-path="url(#pdc152a7a0b)" style="fill: #257de0; opacity: 0.13"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 52.522759 110.939586 
+L 341.143448 110.939586 
+Q 346.915862 110.939586 346.915862 105.167172 
+L 346.915862 94.545931 
+Q 346.915862 88.773517 341.143448 88.773517 
+L 52.522759 88.773517 
+Q 46.750345 88.773517 46.750345 94.545931 
+L 46.750345 105.167172 
+Q 46.750345 110.939586 52.522759 110.939586 
+z
+" clip-path="url(#pdc152a7a0b)" style="fill: #00b894; opacity: 0.13"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 52.522759 140.956138 
+L 341.143448 140.956138 
+Q 346.915862 140.956138 346.915862 135.183724 
+L 346.915862 124.562483 
+Q 346.915862 118.790069 341.143448 118.790069 
+L 52.522759 118.790069 
+Q 46.750345 118.790069 46.750345 124.562483 
+L 46.750345 135.183724 
+Q 46.750345 140.956138 52.522759 140.956138 
+z
+" clip-path="url(#pdc152a7a0b)" style="fill: #008a17; opacity: 0.13"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 173.743448 39.823448 
+Q 186.442759 39.823448 198.024035 39.823448 
+" clip-path="url(#pdc152a7a0b)" style="fill: none; stroke: #5b6170; stroke-linecap: round"/>
+    <path d="M 194.824035 38.223448 
+L 198.024035 39.823448 
+L 194.824035 41.423448 
+z
+" clip-path="url(#pdc152a7a0b)" style="fill: #5b6170; stroke: #5b6170; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 173.743448 69.84 
+Q 186.442759 69.84 198.024035 69.84 
+" clip-path="url(#pdc152a7a0b)" style="fill: none; stroke: #5b6170; stroke-linecap: round"/>
+    <path d="M 194.824035 68.24 
+L 198.024035 69.84 
+L 194.824035 71.44 
+z
+" clip-path="url(#pdc152a7a0b)" style="fill: #5b6170; stroke: #5b6170; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 173.743448 99.856552 
+Q 186.442759 99.856552 198.024035 99.856552 
+" clip-path="url(#pdc152a7a0b)" style="fill: none; stroke: #5b6170; stroke-linecap: round"/>
+    <path d="M 194.824035 98.256552 
+L 198.024035 99.856552 
+L 194.824035 101.456552 
+z
+" clip-path="url(#pdc152a7a0b)" style="fill: #5b6170; stroke: #5b6170; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 173.743448 129.873103 
+Q 186.442759 129.873103 198.024035 129.873103 
+" clip-path="url(#pdc152a7a0b)" style="fill: none; stroke: #5b6170; stroke-linecap: round"/>
+    <path d="M 194.824035 128.273103 
+L 198.024035 129.873103 
+L 194.824035 131.473103 
+z
+" clip-path="url(#pdc152a7a0b)" style="fill: #5b6170; stroke: #5b6170; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 25.969655 136.8 
+Q 25.969655 83.693793 25.969655 32.376441 
+" clip-path="url(#pdc152a7a0b)" style="fill: none; stroke: #ec4647; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 23.569655 37.176441 
+L 25.969655 32.376441 
+L 28.369655 37.176441 
+z
+" clip-path="url(#pdc152a7a0b)" style="fill: #ec4647; stroke: #ec4647; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="72.148966" y="15.57931" transform="rotate(-0 72.148966 15.57931)">ion</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="134.491034" y="15.57931" transform="rotate(-0 134.491034 15.57931)">ion name</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="224.54069" y="15.57931" transform="rotate(-0 224.54069 15.57931)">acid</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="293.809655" y="15.57931" transform="rotate(-0 293.809655 15.57931)">acid name</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="72.148966" y="42.6813" transform="rotate(-0 72.148966 42.6813)">ClO<tspan baseline-shift="-0.25em" font-size="72%">4</tspan><tspan baseline-shift="0.4em" font-size="72%">−</tspan></text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #6a4ce2" x="134.491034" y="42.16169" transform="rotate(-0 134.491034 42.16169)">perchlorate</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="224.54069" y="42.6813" transform="rotate(-0 224.54069 42.6813)">HClO<tspan baseline-shift="-0.25em" font-size="72%">4</tspan></text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #6a4ce2" x="293.809655" y="42.16169" transform="rotate(-0 293.809655 42.16169)">perchloric acid</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="72.148966" y="72.697852" transform="rotate(-0 72.148966 72.697852)">ClO<tspan baseline-shift="-0.25em" font-size="72%">3</tspan><tspan baseline-shift="0.4em" font-size="72%">−</tspan></text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #257de0" x="134.491034" y="72.178242" transform="rotate(-0 134.491034 72.178242)">chlorate</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="224.54069" y="72.697852" transform="rotate(-0 224.54069 72.697852)">HClO<tspan baseline-shift="-0.25em" font-size="72%">3</tspan></text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #257de0" x="293.809655" y="72.178242" transform="rotate(-0 293.809655 72.178242)">chloric acid</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="72.148966" y="102.714403" transform="rotate(-0 72.148966 102.714403)">ClO<tspan baseline-shift="-0.25em" font-size="72%">2</tspan><tspan baseline-shift="0.4em" font-size="72%">−</tspan></text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #00b894" x="134.491034" y="102.194794" transform="rotate(-0 134.491034 102.194794)">chlorite</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="224.54069" y="102.714403" transform="rotate(-0 224.54069 102.714403)">HClO<tspan baseline-shift="-0.25em" font-size="72%">2</tspan></text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #00b894" x="293.809655" y="102.194794" transform="rotate(-0 293.809655 102.194794)">chlorous acid</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="72.148966" y="132.730955" transform="rotate(-0 72.148966 132.730955)">ClO<tspan baseline-shift="0.4em" font-size="72%">−</tspan></text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #008a17" x="134.491034" y="132.211346" transform="rotate(-0 134.491034 132.211346)">hypochlorite</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="224.54069" y="132.730955" transform="rotate(-0 224.54069 132.730955)">HClO</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #008a17" x="293.809655" y="132.211346" transform="rotate(-0 293.809655 132.211346)">hypochlorous acid</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #ec4647" transform="translate(17.657435 109.873793) rotate(-90)">more oxygen</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #257de0" x="353.842759" y="56.909849" transform="rotate(-0 353.842759 56.909849)">-ate → -ic</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #00b894" x="353.842759" y="86.926401" transform="rotate(-0 353.842759 86.926401)">-ite → -ous</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pdc152a7a0b">
+   <rect x="2.88" y="2.88" width="401.76" height="166.245517"/>
+  </clipPath>
+ </defs>
+</svg>

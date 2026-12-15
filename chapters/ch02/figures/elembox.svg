@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="307.08pt" height="136.768696pt" viewBox="0 0 307.08 136.768696" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T14:41:28.917722</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 136.768696 
+L 307.08 136.768696 
+L 307.08 0 
+L 0 0 
+L 0 136.768696 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 29.081739 120.787826 
+L 123.408 120.787826 
+L 123.408 15.98087 
+L 29.081739 15.98087 
+z
+" clip-path="url(#p6faae01aaf)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 14px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="76.24487" y="34.028545" transform="rotate(-0 76.24487 34.028545)">6</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 34px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="76.24487" y="73.286118" transform="rotate(-0 76.24487 73.286118)">C</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="76.24487" y="97.184134" transform="rotate(-0 76.24487 97.184134)">carbon</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="76.24487" y="111.5947" transform="rotate(-0 76.24487 111.5947)">12.011</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 137.75505 27.343914 
+Q 118.478041 28.7929 99.201032 30.241886 
+" style="fill: none; stroke: #008a17; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #008a17" x="141.749217" y="23.429557" transform="rotate(-0 141.749217 23.429557)">atomic number (number of protons)</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 137.772768 58.232381 
+Q 118.47867 61.191526 99.184571 64.150672 
+" style="fill: none; stroke: #1f2430; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="141.749217" y="57.491818" transform="rotate(-0 141.749217 57.491818)">symbol</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 137.77201 87.985431 
+Q 118.475796 91.125215 99.179583 94.264998 
+" style="fill: none; stroke: #1f2430; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="141.749217" y="87.623486" transform="rotate(-0 141.749217 87.623486)">name</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 137.751523 111.040797 
+Q 118.47619 110.069191 99.200858 109.097585 
+" style="fill: none; stroke: #ec4647; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #ec4647" x="141.749217" y="116.445731" transform="rotate(-0 141.749217 116.445731)">average atomic mass (amu)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6faae01aaf">
+   <rect x="2.88" y="2.88" width="301.32" height="131.008696"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="391.898469pt" height="149.904pt" viewBox="0 0 391.898469 149.904" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T14:42:07.332816</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 149.904 
+L 391.898469 149.904 
+L 391.898469 0 
+L 0 0 
+L 0 149.904 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 12.4896 74.952 
+L 377.6544 74.952 
+" clip-path="url(#pb5b533af1c)" style="fill: none; stroke: #1f2430; stroke-width: 1.6; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 38.916 74.952 
+L 38.916 64.1412 
+" clip-path="url(#pb5b533af1c)" style="fill: none; stroke: #257de0; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 101.3784 74.952 
+L 101.3784 85.7628 
+" clip-path="url(#pb5b533af1c)" style="fill: none; stroke: #f47230; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 163.8408 74.952 
+L 163.8408 64.1412 
+" clip-path="url(#pb5b533af1c)" style="fill: none; stroke: #f47230; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 226.3032 74.952 
+L 226.3032 85.7628 
+" clip-path="url(#pb5b533af1c)" style="fill: none; stroke: #008a17; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 288.7656 74.952 
+L 288.7656 64.1412 
+" clip-path="url(#pb5b533af1c)" style="fill: none; stroke: #ec4647; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 351.228 74.952 
+L 351.228 85.7628 
+" clip-path="url(#pb5b533af1c)" style="fill: none; stroke: #6a4ce2; stroke-width: 1.2; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 38.916 78.79584 
+C 39.935398 78.79584 40.913182 78.390829 41.634005 77.670005 
+C 42.354829 76.949182 42.75984 75.971398 42.75984 74.952 
+C 42.75984 73.932602 42.354829 72.954818 41.634005 72.233995 
+C 40.913182 71.513171 39.935398 71.10816 38.916 71.10816 
+C 37.896602 71.10816 36.918818 71.513171 36.197995 72.233995 
+C 35.477171 72.954818 35.07216 73.932602 35.07216 74.952 
+C 35.07216 75.971398 35.477171 76.949182 36.197995 77.670005 
+C 36.918818 78.390829 37.896602 78.79584 38.916 78.79584 
+z
+" clip-path="url(#pb5b533af1c)" style="fill: #257de0"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #257de0" x="38.916" y="58.495608" transform="rotate(-0 38.916 58.495608)">1803  Dalton</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.5px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(11.563266 35.674177)">atoms are tiny</text>
+    <text style="font-size: 7.5px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(13.84725 44.067731)">solid spheres</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 101.3784 78.79584 
+C 102.397798 78.79584 103.375582 78.390829 104.096405 77.670005 
+C 104.817229 76.949182 105.22224 75.971398 105.22224 74.952 
+C 105.22224 73.932602 104.817229 72.954818 104.096405 72.233995 
+C 103.375582 71.513171 102.397798 71.10816 101.3784 71.10816 
+C 100.359002 71.10816 99.381218 71.513171 98.660395 72.233995 
+C 97.939571 72.954818 97.53456 73.932602 97.53456 74.952 
+C 97.53456 75.971398 97.939571 76.949182 98.660395 77.670005 
+C 99.381218 78.390829 100.359002 78.79584 101.3784 78.79584 
+z
+" clip-path="url(#pb5b533af1c)" style="fill: #f47230"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #f47230" x="101.3784" y="95.825072" transform="rotate(-0 101.3784 95.825072)">1897  Thomson</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7.5px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(67.900861 110.701894)">finds the electron</text>
+    <text style="font-size: 7.5px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(74.053205 118.172011)">(cathode rays)</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 163.8408 78.79584 
+C 164.860198 78.79584 165.837982 78.390829 166.558805 77.670005 
+C 167.279629 76.949182 167.68464 75.971398 167.68464 74.952 
+C 167.68464 73.932602 167.279629 72.954818 166.558805 72.233995 
+C 165.837982 71.513171 164.860198 71.10816 163.8408 71.10816 
+C 162.821402 71.10816 161.843618 71.513171 161.122795 72.233995 
+C 160.401971 72.954818 159.99696 73.932602 159.99696 74.952 
+C 159.99696 75.971398 160.401971 76.949182 161.122795 77.670005 
+C 161.843618 78.390829 162.821402 78.79584 163.8408 78.79584 
+z
+" clip-path="url(#pb5b533af1c)" style="fill: #f47230"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #f47230" x="163.8408" y="58.495608" transform="rotate(-0 163.8408 58.495608)">1904  Thomson</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.5px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(137.445488 35.764411)">plum pudding</text>
+    <text style="font-size: 7.5px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(152.207597 44.794294)">model</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 226.3032 78.79584 
+C 227.322598 78.79584 228.300382 78.390829 229.021205 77.670005 
+C 229.742029 76.949182 230.14704 75.971398 230.14704 74.952 
+C 230.14704 73.932602 229.742029 72.954818 229.021205 72.233995 
+C 228.300382 71.513171 227.322598 71.10816 226.3032 71.10816 
+C 225.283802 71.10816 224.306018 71.513171 223.585195 72.233995 
+C 222.864371 72.954818 222.45936 73.932602 222.45936 74.952 
+C 222.45936 75.971398 222.864371 76.949182 223.585195 77.670005 
+C 224.306018 78.390829 225.283802 78.79584 226.3032 78.79584 
+z
+" clip-path="url(#pb5b533af1c)" style="fill: #008a17"/>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #008a17" x="226.3032" y="95.825072" transform="rotate(-0 226.3032 95.825072)">1909  Millikan</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.5px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(200.682497 110.701894)">measures the</text>
+    <text style="font-size: 7.5px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(193.282106 118.172011)">electron's charge</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 288.7656 78.79584 
+C 289.784998 78.79584 290.762782 78.390829 291.483605 77.670005 
+C 292.204429 76.949182 292.60944 75.971398 292.60944 74.952 
+C 292.60944 73.932602 292.204429 72.954818 291.483605 72.233995 
+C 290.762782 71.513171 289.784998 71.10816 288.7656 71.10816 
+C 287.746202 71.10816 286.768418 71.513171 286.047595 72.233995 
+C 285.326771 72.954818 284.92176 73.932602 284.92176 74.952 
+C 284.92176 75.971398 285.326771 76.949182 286.047595 77.670005 
+C 286.768418 78.390829 287.746202 78.79584 288.7656 78.79584 
+z
+" clip-path="url(#pb5b533af1c)" style="fill: #ec4647"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #ec4647" x="288.7656" y="58.495608" transform="rotate(-0 288.7656 58.495608)">1911  Rutherford</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.5px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(272.1906 36.544294)">finds the</text>
+    <text style="font-size: 7.5px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(274.076733 44.794294)">nucleus</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 351.228 78.79584 
+C 352.247398 78.79584 353.225182 78.390829 353.946005 77.670005 
+C 354.666829 76.949182 355.07184 75.971398 355.07184 74.952 
+C 355.07184 73.932602 354.666829 72.954818 353.946005 72.233995 
+C 353.225182 71.513171 352.247398 71.10816 351.228 71.10816 
+C 350.208602 71.10816 349.230818 71.513171 348.509995 72.233995 
+C 347.789171 72.954818 347.38416 73.932602 347.38416 74.952 
+C 347.38416 75.971398 347.789171 76.949182 348.509995 77.670005 
+C 349.230818 78.390829 350.208602 78.79584 351.228 78.79584 
+z
+" clip-path="url(#pb5b533af1c)" style="fill: #6a4ce2"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #6a4ce2" x="351.228" y="95.825072" transform="rotate(-0 351.228 95.825072)">1932  Chadwick</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.5px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(334.653 110.701894)">finds the</text>
+    <text style="font-size: 7.5px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(336.205734 118.653066)">neutron</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7px; font-family: 'New Computer Modern'; text-anchor: end; fill: #5b6170" x="377.6544" y="141.018" transform="rotate(-0 377.6544 141.018)">(evenly spaced, not to scale)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb5b533af1c">
+   <rect x="2.88" y="2.88" width="384.384" height="144.144"/>
+  </clipPath>
+ </defs>
+</svg>

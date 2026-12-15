@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="381.32129pt" height="160.992pt" viewBox="0 0 381.32129 160.992" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T14:42:35.751438</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 160.992 
+L 381.32129 160.992 
+L 381.32129 -0 
+L 0 -0 
+L 0 160.992 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 36.93089 48.823665 
+L 119.053626 48.823665 
+Q 122.058116 48.823665 122.058116 45.819174 
+L 122.058116 20.030632 
+Q 122.058116 17.026142 119.053626 17.026142 
+L 36.93089 17.026142 
+Q 33.9264 17.026142 33.9264 20.030632 
+L 33.9264 45.819174 
+Q 33.9264 48.823665 36.93089 48.823665 
+z
+" clip-path="url(#pc1916e9f2a)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 124.311484 32.924903 
+Q 183.149419 52.328903 240.819392 71.347724 
+" clip-path="url(#pc1916e9f2a)" style="fill: none; stroke: #5b6170; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 237.012555 67.565134 
+L 240.819392 71.347724 
+L 235.509217 72.12364 
+z
+" clip-path="url(#pc1916e9f2a)" style="fill: #5b6170; stroke: #5b6170; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 36.93089 96.394761 
+L 119.053626 96.394761 
+Q 122.058116 96.394761 122.058116 93.390271 
+L 122.058116 67.601729 
+Q 122.058116 64.597239 119.053626 64.597239 
+L 36.93089 64.597239 
+Q 33.9264 64.597239 33.9264 67.601729 
+L 33.9264 93.390271 
+Q 33.9264 96.394761 36.93089 96.394761 
+z
+" clip-path="url(#pc1916e9f2a)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 124.311484 80.496 
+Q 183.149419 80.496 240.757517 80.496 
+" clip-path="url(#pc1916e9f2a)" style="fill: none; stroke: #5b6170; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 235.957517 78.096 
+L 240.757517 80.496 
+L 235.957517 82.896 
+z
+" clip-path="url(#pc1916e9f2a)" style="fill: #5b6170; stroke: #5b6170; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 36.93089 143.965858 
+L 119.053626 143.965858 
+Q 122.058116 143.965858 122.058116 140.961368 
+L 122.058116 115.172826 
+Q 122.058116 112.168335 119.053626 112.168335 
+L 36.93089 112.168335 
+Q 33.9264 112.168335 33.9264 115.172826 
+L 33.9264 140.961368 
+Q 33.9264 143.965858 36.93089 143.965858 
+z
+" clip-path="url(#pc1916e9f2a)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 124.311484 128.067097 
+Q 183.149419 108.663097 240.819392 89.644276 
+" clip-path="url(#pc1916e9f2a)" style="fill: none; stroke: #5b6170; stroke-width: 1.1; stroke-linecap: round"/>
+    <path d="M 235.509217 88.86836 
+L 240.819392 89.644276 
+L 237.012555 93.426866 
+z
+" clip-path="url(#pc1916e9f2a)" style="fill: #5b6170; stroke: #5b6170; stroke-width: 1.1; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 242.237729 100.77631 
+L 344.3904 100.77631 
+Q 347.39489 100.77631 347.39489 97.771819 
+L 347.39489 63.220181 
+Q 347.39489 60.21569 344.3904 60.21569 
+L 242.237729 60.21569 
+Q 239.233239 60.21569 239.233239 63.220181 
+L 239.233239 97.771819 
+Q 239.233239 100.77631 242.237729 100.77631 
+z
+" clip-path="url(#pc1916e9f2a)" style="fill: #e6f4ea; stroke: #008a17; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 12px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(60.844446 29.792716)">CH<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>O</text>
+    <text style="font-size: 12px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(77.992258 40.424903)"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="77.992258" y="42.384664" transform="rotate(-0 77.992258 42.384664)">formaldehyde</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #f47230" x="175.638194" y="44.817677" transform="rotate(-0 175.638194 44.817677)">÷ 1</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 12px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(56.033196 77.363812)">C<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>H<tspan baseline-shift="-0.25em" font-size="72%">4</tspan>O<tspan baseline-shift="-0.25em" font-size="72%">2</tspan></text>
+    <text style="font-size: 12px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(77.992258 87.996)"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="77.992258" y="89.955761" transform="rotate(-0 77.992258 89.955761)">acetic acid (vinegar)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #f47230" x="175.638194" y="72.984774" transform="rotate(-0 175.638194 72.984774)">÷ 2</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(53.627571 124.934909)">C<tspan baseline-shift="-0.25em" font-size="72%">6</tspan>H<tspan baseline-shift="-0.25em" font-size="72%">12</tspan>O<tspan baseline-shift="-0.25em" font-size="72%">6</tspan></text>
+    <text style="font-size: 12px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(77.992258 135.567097)"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="77.992258" y="137.526858" transform="rotate(-0 77.992258 137.526858)">glucose (blood sugar)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #f47230" x="175.638194" y="101.151871" transform="rotate(-0 175.638194 101.151871)">÷ 6</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(270.440236 76.580766)">CH<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>O</text>
+    <text style="font-weight: 700; font-size: 15px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(293.314065 89.871)"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #008a17" x="293.314065" y="89.259097" transform="rotate(-0 293.314065 89.259097)">same empirical formula</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(237.30969 118.378972)">1 C : 2 H : 1 O, the smallest</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(253.25844 128.067097)">whole-number ratio</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc1916e9f2a">
+   <rect x="2.88" y="2.88" width="375.56129" height="155.232"/>
+  </clipPath>
+ </defs>
+</svg>

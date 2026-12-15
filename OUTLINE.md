@@ -11,7 +11,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 | Ch | Title | Status | AP notes |
 |---|---|---|---|
 | 1 | Essential Ideas | in progress | ap-ch4 p11 (physical vs. chemical change) |
-| 2 | Atoms, Molecules, and Ions | not started | |
+| 2 | Atoms, Molecules, and Ions | done | |
 | 3 | Composition of Substances and Solutions | not started | ap-ch4 p39 (molarity, molality) |
 | 4 | Stoichiometry of Chemical Reactions | done | ap-ch4 p01-p39 |
 | 5 | Thermochemistry | not started | |
@@ -43,7 +43,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 - 1.5 Measurement Uncertainty, Accuracy, and Precision
 - 1.6 Mathematical Treatment of Measurement Results
 
-### 2. Atoms, Molecules, and Ions (not started)
+### 2. Atoms, Molecules, and Ions (done)
 
 - 2.1 Early Ideas in Atomic Theory
 - 2.2 Evolution of Atomic Theory
