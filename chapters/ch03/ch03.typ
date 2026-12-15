@@ -14,6 +14,8 @@ This chapter is about counting atoms when they're way too small to count. The tr
 
 == Formula Mass and the Mole Concept
 
+=== Formula Mass
+
 - *Atomic mass unit (amu)* - the unit for the mass of one atom. It's defined as 1/12 the mass of one carbon-12 atom, so 1 amu is about the mass of one proton or neutron
 - *Average atomic mass* - the number under each element on the periodic table. It's an average over all the isotopes of that element, weighted by how common each one is
 - *Formula mass* - the sum of the average atomic masses of all the atoms in a formula
@@ -36,9 +38,9 @@ These are the atomic masses we will use in this chapter. They're rounded the way
   caption: [Average atomic masses used in this chapter. The same numbers in g/mol are the molar masses],
 ) <tab3-masses>
 
-=== Formula Mass of a Covalent Compound
-
 To find a formula mass, count how many of each atom are in the formula, multiply each count by that element's atomic mass, and add everything up. The subscripts tell you how many of each atom there are, so this is just multiplication and addition.
+
+=== Formula Mass for Covalent Substances
 
 To understand this better, let's use a concrete example: chloroform, #ce("CHCl3"). One molecule has 1 carbon, 1 hydrogen and 3 chlorines. In @fig3-formula-mass, I drew the molecule and added up the atoms one element at a time. The 3 chlorines are most of the mass (106.35 out of 119.37 amu), because chlorine is a lot heavier than carbon and hydrogen.
 
@@ -54,7 +56,7 @@ To understand this better, let's use a concrete example: chloroform, #ce("CHCl3"
 
 Watch out for parentheses! A subscript outside a parenthesis multiplies *everything* inside it. #ce("Ca(OH)2") has 2 O and 2 H, not 1 O and 2 H.
 
-=== Ionic Compounds and Formula Units
+=== Formula Mass for Ionic Compounds
 
 Ionic compounds aren't made of molecules. As shown in @fig3-formula-unit, a water molecule is a real particle you could (in theory) pick out by itself, but a crystal of NaCl is just a huge grid of #ce("Na^+") and #ce("Cl^-") ions packed together. There's no "one NaCl molecule" in there.
 
@@ -84,16 +86,14 @@ We still find the formula mass the exact same way. The only difference is the wo
 + Multiply and add:
   $ 3(40.08) + 2(30.97) + 8(16.00) = 120.24 + 61.94 + 128.00 = #ans[310.18 amu] $
 
-=== The Mole and Avogadro's Number
+=== The Mole
 
 One atom is way too small to weigh, so chemists count atoms in really big groups. The group they use is called the mole.
 
 - *Mole (mol)* - the amount of substance that contains exactly 6.02214076 × 10#super[23] particles (atoms, molecules, formula units or ions). We usually round to #avo
 - *Avogadro's number* ($N_A$) - the number of particles in one mole, #avo per mole
 
-A mole is just a counting word, like a dozen. A dozen is always 12, whether it's 12 eggs or 12 cars, and a mole is always #avo, whether it's atoms of carbon or molecules of water. @fig3-counting puts the mole next to some counting words you already know.
-
-#fig("figures/counting-units.svg", [Counting words. A mole works the same way as a pair, a dozen or a ream. It's just a much bigger number], width: 90%) <fig3-counting>
+A mole is just a counting word, like a dozen. A dozen is always 12, whether it's 12 eggs or 12 cars, and a mole is always #avo, whether it's atoms of carbon or molecules of water.
 
 The number is ridiculously big. If you counted one particle every second, it would take you #avo seconds to count a mole, which is about 1.9 × 10#super[16] years. That's over a million times longer than the universe has existed! @fig3-avogadro puts it on a scale with some other big numbers. Each tick on that axis is 100,000 times the one before it, and the mole is still way out past everything else.
 
@@ -101,13 +101,11 @@ The number is ridiculously big. If you counted one particle every second, it wou
 
 So why such a weird number? It was picked so that the numbers work out nicely with the periodic table, which is the next part.
 
-=== Molar Mass
+==== Molar Mass
 
 - *Molar mass* ($cal(M)$) - the mass of one mole of a substance, in grams per mole (g/mol)
 
-Here's the really nice part. The molar mass in g/mol is the *same number* as the formula mass in amu. One water molecule weighs 18.02 amu, and one mole of water weighs 18.02 g. As shown in @fig3-amu-bridge, the number doesn't change, only the unit does. Avogadro's number is #avo because that's how many amu fit in one gram.
-
-#fig("figures/amu-bridge.svg", [The same number in two units. One water molecule is 18.02 amu, and a mole of water molecules is 18.02 g, which is about a tablespoon of water], width: 92%) <fig3-amu-bridge>
+Here's the really nice part. The molar mass in g/mol is the *same number* as the formula mass in amu. One water molecule weighs 18.02 amu, and one mole of water weighs 18.02 g. The number doesn't change, only the unit does. Avogadro's number is #avo because that's how many amu fit in one gram.
 
 So to get a molar mass, just do the formula mass calculation and write g/mol instead of amu. The aspirin from before is 180.15 g/mol, and calcium phosphate is 310.18 g/mol.
 
@@ -115,7 +113,7 @@ Even though every mole has the same *number* of particles, different substances 
 
 #fig("figures/mole-samples.svg", [The mass of one mole of six different substances. Each bar has the same number of particles, but the molar mass depends on what the particles are], width: 85%) <fig3-mole-samples>
 
-=== Converting Between Grams, Moles and Particles
+==== Converting Between Grams, Moles and Particles
 
 The molar mass and Avogadro's number are both conversion factors, so we can use them in dimensional analysis. The map in @fig3-mole-map shows every path. Grams to moles uses the molar mass, moles to particles uses Avogadro's number, and particles to atoms of one element uses the subscript in the formula.
 
@@ -213,7 +211,7 @@ Here's something kind of surprising. Different compounds can have the *exact sam
 
 This means percent composition by itself can only tell you the *empirical* formula. To get the molecular formula, you need one more piece of information, the molar mass.
 
-=== Empirical Formulas from Percent Composition
+=== Determination of Empirical Formulas
 
 Subscripts count atoms (or moles of atoms), not grams. So to go from percents to a formula, we have to turn the masses into moles. The steps are in @fig3-empirical-flow.
 
@@ -267,11 +265,9 @@ Real lab data almost never gives perfect whole numbers. If a number comes out re
 + So the formula is (this is magnetite, a magnetic iron ore):
   #align(center)[#ans[empirical formula is #ce("Fe3O4")]]
 
-@fig3-fe-ratio shows how the numbers change at each step. Dividing by the smallest gets iron to 1, but oxygen is stuck at 1.333, and multiplying by 3 fixes both at once. Don't round 1.333 down to 1! That would give FeO, which is a different compound.
+Dividing by the smallest gets iron to 1, but oxygen is stuck at 1.333, and multiplying by 3 fixes both at once. Don't round 1.333 down to 1! That would give FeO, which is a different compound.
 
-#fig("figures/fe-ratio.svg", [The mole ratio of iron to oxygen at each step of the iron oxide example. Multiplying by 3 is what turns 1 : 1.333 into the whole numbers 3 : 4], width: 78%) <fig3-fe-ratio>
-
-=== Molecular Formulas
+=== Derivation of Molecular Formulas
 
 To get from the empirical formula to the molecular formula, we need the molar mass (usually measured with a mass spectrometer, or from gas or freezing point data that come later in the book). The molecular formula is the empirical formula multiplied by some whole number $n$:
 
@@ -315,15 +311,15 @@ Then multiply every subscript in the empirical formula by $n$.
   caption: [Empirical formula of vitamin C, one column per step. The 1.334 for hydrogen means everything gets multiplied by 3],
 ) <tab3-vitc>
 
-As shown in @fig3-vitc, the molecular formula is just two empirical formula units stuck together. The molar mass is exactly twice the empirical formula mass, so $n = 2$.
-
-#fig("figures/vitc.svg", [Empirical vs. molecular formula for vitamin C. Two #ce("C3H4O3") units make one #ce("C6H8O6") molecule, so the molar mass doubles too], width: 80%) <fig3-vitc>
+The molecular formula is just two empirical formula units stuck together. The molar mass is exactly twice the empirical formula mass, so $n = 2$.
 
 If $n$ comes out to 1, the empirical and molecular formulas are the same. Water (#ce("H2O")) and carbon dioxide (#ce("CO2")) are both like that.
 
 == Molarity
 
 Most chemistry happens in solutions, not in piles of solid, so we need a way to say how much stuff is dissolved.
+
+=== Solutions
 
 - *Solution* - a homogeneous mixture (the same all the way through) of two or more substances
 - *Solute* - the thing being dissolved. It's usually the smaller amount
@@ -337,7 +333,7 @@ Most chemistry happens in solutions, not in piles of solid, so we need a way to 
 
 #fig("figures/solution.svg", [Dissolving salt in water. The solute (NaCl) breaks into ions that spread out evenly in the solvent (water) to make an aqueous solution], width: 95%) <fig3-solution>
 
-=== Calculating Molarity
+==== Calculating Molarity
 
 The most common unit for concentration in chemistry is molarity:
 
@@ -387,7 +383,7 @@ $ #xq("0.0300", "mol C6H12O6") times (#q("1", "L"))/(#xq("0.250", "mol C6H12O6")
 
 The decimal point after 120 shows that the zero counts, so the answer has 3 sig figs.
 
-=== Concentrations of Ions
+==== Concentrations of Ions
 
 When an ionic compound dissolves, it splits into its ions (like in @fig3-solution). So the concentration of each ion depends on how many of that ion come from one formula unit.
 
@@ -404,7 +400,7 @@ When an ionic compound dissolves, it splits into its ions (like in @fig3-solutio
 
 #fig("figures/ion-conc.svg", [Calcium chloride in water. One formula unit gives one calcium ion and two chloride ions, so in 0.25 M #ce("CaCl2") the chloride concentration is 0.50 M], width: 92%) <fig3-ion-conc>
 
-=== Molarity in Reaction Problems
+==== Molarity in Reaction Problems
 
 Molarity is the bridge between a solution's volume and moles, so it fits right into the stoichiometry from Chapter 4. You go from volume of A → moles of A → (mole ratio) → moles of B, and then to whatever the question wants.
 
@@ -420,7 +416,7 @@ Molarity is the bridge between a solution's volume and moles, so it fits right i
 
 The last two fractions are just "divide by 50 mL" and "turn mL into L." What's left at the end is mol NaOH per L, which is molarity.
 
-=== Dilution
+=== Dilution of Solutions
 
 - *Dilution* - adding more solvent to a solution to make it less concentrated
 - *Stock solution* - a concentrated solution that you keep around and dilute when you need it
@@ -476,6 +472,24 @@ The bottom is the mass of the whole *solution* (solute + solvent), not just the 
 + 7.4% by mass means 7.4 g NaOCl for every 100 g of solution:
   $ #xq("1.00", "kg bleach") times (#xq($10^3$, "g"))/(#xq("1", "kg")) times (#q("7.4", "g NaOCl"))/(#xq("100", "g bleach")) = #ans[74 g NaOCl] $
 
+=== Volume Percentage
+
+- *Volume percentage* - the volume of solute divided by the volume of solution, times 100. It's written as "% (v/v)" and is used when the solute is a liquid, like alcohol
+
+$ "volume percentage" = "volume of solute" / "volume of solution" times 100% $
+
+Rubbing alcohol that says 70% isopropyl alcohol is 70 mL of isopropyl alcohol in every 100 mL of solution, so a 473 mL bottle of 70.0% (v/v) has 473 × 0.700 = 331 mL of isopropyl alcohol.
+
+=== Mass-Volume Percentage
+
+- *Mass-volume percentage* - the grams of solute per 100 mL of solution. It's written as "% (m/v)" and is common in medicine
+
+$ "mass-volume percentage" = "g of solute" / "mL of solution" times 100% $
+
+Normal saline for an IV is 0.9% (m/v) NaCl, which is 0.9 g of NaCl in every 100 mL. A 1.00 L bag has 0.9 g × 10 = 9 g of NaCl in it.
+
+The (w/w), (v/v) and (m/v) labels matter! "5% alcohol" means something different by volume than by mass, so always check which one a label means.
+
 === Parts per Million and Parts per Billion
 
 When there's only a tiny bit of solute, like a pollutant in drinking water, the percent would be a super small decimal. So instead we use parts per million (ppm) or parts per billion (ppb). They're the same idea as percent, just with a bigger multiplier.
@@ -501,18 +515,6 @@ $ "ppm" = (3.0 times 10^(-4) #x("g")) / (500. #x("g")) times 10^6 = #ans[0.60 pp
   $ "ppb" = (2.5 times 10^(-6) #x("g")) / (1000 #x("g")) times 10^9 = #ans[2.5 ppb Pb] $
 
 This also shows the shortcut from @fig3-ppm-scale: 2.5 µg in 1 L of water is 2.5 ppb.
-
-=== Volume Percentage and Mass-Volume Percentage
-
-- *Volume percentage* - the volume of solute divided by the volume of solution, times 100. It's written as "% (v/v)" and is used when the solute is a liquid, like alcohol
-- *Mass-volume percentage* - the grams of solute per 100 mL of solution. It's written as "% (m/v)" and is common in medicine
-
-$ "volume percentage" = "volume of solute" / "volume of solution" times 100% $
-$ "mass-volume percentage" = "g of solute" / "mL of solution" times 100% $
-
-Rubbing alcohol that says 70% isopropyl alcohol is 70 mL of isopropyl alcohol in every 100 mL of solution, so a 473 mL bottle of 70.0% (v/v) has 473 × 0.700 = 331 mL of isopropyl alcohol. Normal saline for an IV is 0.9% (m/v) NaCl, which is 0.9 g of NaCl in every 100 mL. A 1.00 L bag has 0.9 g × 10 = 9 g of NaCl in it.
-
-The (w/w), (v/v) and (m/v) labels matter! "5% alcohol" means something different by volume than by mass, so always check which one a label means.
 
 === Molality
 

@@ -284,33 +284,6 @@ def fig_formula_unit():
     save(fig, "formula-unit")
 
 
-def fig_counting_units():
-    fig, ax = canvas(7.0, 2.35, (0, 14), (0, 4.7))
-    boxes = [(1.6, "1 pair", "= 2"), (5.0, "1 dozen", "= 12"), (8.4, "1 ream", "= 500 sheets"),
-             (11.9, "1 mole", "= 6.022 × 10²³")]
-    for i, (x, name, n) in enumerate(boxes):
-        mole = i == 3
-        ax.add_patch(FancyBboxPatch((x - 1.4, 0.3), 2.8, 3.95, boxstyle="round,pad=0,rounding_size=0.25",
-                                    facecolor=SOFT_ORANGE if mole else SOFT_BLUE, edgecolor=ORANGE if mole else BLUE,
-                                    lw=1.2, zorder=0))
-        ax.text(x, 1.15, name, ha="center", va="center", fontsize=10.5, fontweight="bold", color=INK)
-        ax.text(x, 0.68, n, ha="center", va="center", fontsize=9, color=ORANGE if mole else MUTED)
-    for k in range(2):
-        ax.add_patch(Circle((1.6 - 0.35 + k * 0.7, 2.75), 0.28, facecolor="#f6e6c8", edgecolor=INK, lw=0.8))
-    for r in range(2):
-        for k in range(6):
-            ax.add_patch(Circle((5.0 - 1.0 + k * 0.4, 2.45 + r * 0.55), 0.17, facecolor="#f6e6c8",
-                                edgecolor=INK, lw=0.7))
-    for k in range(9):
-        ax.add_patch(Rectangle((8.4 - 0.85, 1.8 + k * 0.17), 1.7, 0.11, facecolor="white", edgecolor=MUTED, lw=0.6))
-    pts = scatter_points(70, 10.75, 1.65, 2.3, 2.35, seed=4, gap=0.2)
-    for (px, py) in pts:
-        ax.add_patch(Circle((px, py), 0.06, facecolor=ORANGE, edgecolor="none"))
-    ax.text(11.9, 3.5, "too many to draw", ha="center", va="center", fontsize=8, color=INK, fontstyle="italic",
-            bbox=dict(boxstyle="round,pad=0.25", facecolor="white", edgecolor="none"))
-    save(fig, "counting-units")
-
-
 def fig_avogadro_scale():
     fig, ax = plt.subplots(figsize=(6.8, 1.9))
     ax.set_xscale("log")
@@ -351,26 +324,6 @@ def fig_mole_samples():
     ax.text(-0.3, 375, "every bar is 6.022 × 10²³ particles", ha="left", va="center", fontsize=8.5,
             color=MUTED, fontstyle="italic")
     save(fig, "mole-samples")
-
-
-def fig_amu_bridge():
-    fig, ax = canvas(7.0, 2.7, (0, 14), (0, 5.4))
-    panel(ax, 0.2, 0.2, 4.4, 5.0, fc=SOFT_BLUE)
-    panel(ax, 8.6, 0.2, 5.2, 5.0, fc=SOFT_ORANGE)
-    molecule(ax, "H2O", 2.4, 3.1, scale=2.2)
-    ax.text(2.4, 1.35, "one H₂O molecule", ha="center", va="center", fontsize=9.5, color=INK)
-    ax.text(2.4, 0.8, "18.02 amu", ha="center", va="center", fontsize=11, color=BLUE, fontweight="bold")
-    arrow(ax, 4.9, 3.0, 8.3, 3.0, color=ORANGE, lw=2.0, ms=16)
-    ax.text(6.6, 3.55, "× 6.022 × 10²³", ha="center", va="center", fontsize=10, color=ORANGE, fontweight="bold")
-    ax.text(6.6, 2.4, "same number,\nnew unit", ha="center", va="center", fontsize=8.5, color=MUTED,
-            linespacing=1.3)
-    beaker(ax, 9.9, 1.75, 2.6, 2.9, liquid=0.72)
-    for k, (px, py) in enumerate(scatter_points(9, 10.3, 2.05, 1.8, 1.55, seed=11, gap=0.66)):
-        molecule(ax, "H2O", px, py, scale=0.55, rot=k * 0.9)
-    ax.text(11.2, 1.2, "one mole of H₂O", ha="center", va="center", fontsize=9.5, color=INK)
-    ax.text(11.2, 0.65, "18.02 g (about 18 mL)", ha="center", va="center", fontsize=11, color=ORANGE,
-            fontweight="bold")
-    save(fig, "amu-bridge")
 
 
 def fig_mole_map():
@@ -456,52 +409,6 @@ def fig_empirical_flow():
          fc=SOFT_GRAY, ec=GRID, fs=8.8)
     arrow(ax, 9.65, 1.35, 11.25, 1.35, color=VIOLET, lw=1.2, ms=10)
     save(fig, "empirical-flow")
-
-
-def fig_fe_ratio():
-    fig, ax = plt.subplots(figsize=(6.0, 2.6))
-    groups = ["moles in 100 g", "÷ the smallest (1.296)", "× 3"]
-    fe = [1.296, 1.000, 3]
-    o = [1.728, 1.333, 4]
-    xs = range(3)
-    w = 0.34
-    ax.bar([x - w / 2 for x in xs], fe, width=w, color=ATOM["Fe"][0], edgecolor=INK, lw=0.6, label="Fe")
-    ax.bar([x + w / 2 for x in xs], o, width=w, color=RED, edgecolor=INK, lw=0.6, label="O")
-    labs_fe = ["1.296", "1.000", "3"]
-    labs_o = ["1.728", "1.333", "4"]
-    for x, a, b, la, lb in zip(xs, fe, o, labs_fe, labs_o):
-        ax.text(x - w / 2, a + 0.08, la, ha="center", va="bottom", fontsize=8.5, color=INK)
-        ax.text(x + w / 2, b + 0.08, lb, ha="center", va="bottom", fontsize=8.5, color=INK,
-                fontweight="bold" if lb == "1.333" else "normal")
-    ax.set_xticks(list(xs))
-    ax.set_xticklabels(groups, fontsize=9)
-    ax.set_ylabel("moles (relative)")
-    ax.set_ylim(0, 5.1)
-    clean_axes(ax)
-    ax.legend(frameon=False, fontsize=9, loc="upper left")
-    ax.annotate("1.333 isn't whole,\nso multiply by 3", (1 + w / 2, 1.5), (1.25, 2.9), fontsize=8.5, color=ORANGE,
-                ha="center", arrowprops=dict(arrowstyle="-|>", color=ORANGE, lw=1.0))
-    ax.text(2, 4.85, "Fe₃O₄", ha="center", va="center", fontsize=11, color=GREEN, fontweight="bold")
-    save(fig, "fe-ratio")
-
-
-def fig_vitc():
-    fig, ax = canvas(6.6, 1.9, (0, 14), (0, 4.0))
-    unit = 5.2
-    ax.add_patch(FancyBboxPatch((1.0, 2.5), unit, 0.95, boxstyle="round,pad=0,rounding_size=0.15",
-                                facecolor=SOFT_BLUE, edgecolor=BLUE, lw=1.2))
-    ax.text(1.0 + unit / 2, 2.97, "C₃H₄O₃   88.06 g/mol", ha="center", va="center", fontsize=9.5, color=INK)
-    ax.text(0.8, 2.97, "empirical", ha="right", va="center", fontsize=9, color=BLUE)
-    for k in range(2):
-        ax.add_patch(FancyBboxPatch((1.0 + k * unit, 0.85), unit, 0.95, boxstyle="round,pad=0,rounding_size=0.15",
-                                    facecolor=SOFT_ORANGE, edgecolor=ORANGE, lw=1.2))
-        ax.text(1.0 + k * unit + unit / 2, 1.32, "C₃H₄O₃", ha="center", va="center", fontsize=9.5, color=INK)
-    ax.text(0.8, 1.32, "molecular", ha="right", va="center", fontsize=9, color=ORANGE)
-    ax.text(1.0 + unit, 0.4, "C₆H₈O₆   176.12 g/mol", ha="center", va="center", fontsize=9.5, color=ORANGE,
-            fontweight="bold")
-    ax.text(12.0, 2.15, "n = 176.12 ÷ 88.06\n= 2.000", ha="left", va="center", fontsize=9.5, color=GREEN,
-            linespacing=1.3)
-    save(fig, "vitc")
 
 
 # ---------------------------------------------------------------- 3.3
@@ -706,10 +613,9 @@ def fig_molarity_molality():
             fontweight="bold")
     save(fig, "molarity-molality")
 
-ALL = [fig_formula_mass, fig_formula_unit, fig_counting_units, fig_avogadro_scale, fig_mole_samples, fig_amu_bridge,
-       fig_mole_map, fig_mass_vs_atoms, fig_same_percent, fig_empirical_flow, fig_fe_ratio, fig_vitc, fig_solution,
-       fig_flask_prep, fig_concentrations, fig_dilution, fig_dilution_curve, fig_ion_conc, fig_ppm_scale,
-       fig_molarity_molality]
+ALL = [fig_formula_mass, fig_formula_unit, fig_avogadro_scale, fig_mole_samples, fig_mole_map, fig_mass_vs_atoms,
+       fig_same_percent, fig_empirical_flow, fig_solution, fig_flask_prep, fig_concentrations, fig_dilution,
+       fig_dilution_curve, fig_ion_conc, fig_ppm_scale, fig_molarity_molality]
 
 
 if __name__ == "__main__":
