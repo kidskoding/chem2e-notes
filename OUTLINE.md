@@ -10,11 +10,11 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 
 | Ch | Title | Status | AP notes |
 |---|---|---|---|
-| 1 | Essential Ideas | in progress | ap-ch4 p11 (physical vs. chemical change) |
+| 1 | Essential Ideas | done | ap-ch4 p11 (physical vs. chemical change) |
 | 2 | Atoms, Molecules, and Ions | done | |
-| 3 | Composition of Substances and Solutions | not started | ap-ch4 p39 (molarity, molality) |
+| 3 | Composition of Substances and Solutions | done | ap-ch4 p39 (molarity, molality) |
 | 4 | Stoichiometry of Chemical Reactions | done | ap-ch4 p01-p39 |
-| 5 | Thermochemistry | not started | |
+| 5 | Thermochemistry | done | |
 | 6 | Electronic Structure and Periodic Properties of Elements | done | |
 | 7 | Chemical Bonding and Molecular Geometry | not started | |
 | 8 | Advanced Theories of Covalent Bonding | not started | |
@@ -23,7 +23,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 | 11 | Solutions and Colloids | not started | |
 | 12 | Kinetics | not started | |
 | 13 | Fundamental Equilibrium Concepts | not started | |
-| 14 | Acid-Base Equilibria | not started | ap-ch8 p01-p57, ap-ch4 p32-p35 |
+| 14 | Acid-Base Equilibria | done | ap-ch8 p01-p57, ap-ch4 p32-p35 |
 | 15 | Equilibria of Other Reaction Classes | not started | ap-ch8 p01 (Lewis definition) |
 | 16 | Thermodynamics | not started | |
 | 17 | Electrochemistry | not started | ap-ch4 p26-p30 (balancing in acid and base) |
@@ -34,7 +34,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 
 ## Chapters
 
-### 1. Essential Ideas (in progress)
+### 1. Essential Ideas (done)
 
 - 1.1 Chemistry in Context
 - 1.2 Phases and Classification of Matter
@@ -53,7 +53,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 - 2.6 Ionic and Molecular Compounds
 - 2.7 Chemical Nomenclature
 
-### 3. Composition of Substances and Solutions (not started)
+### 3. Composition of Substances and Solutions (done)
 
 - 3.1 Formula Mass and the Mole Concept
 - 3.2 Determining Empirical and Molecular Formulas
@@ -70,13 +70,13 @@ Written in the CS 225 style, with colored figures and numbered tables. `chapters
 - 4.4 Reaction Yields (ap-ch4 p16-p21: limiting and excess reactant, percent yield)
 - 4.5 Quantitative Chemical Analysis (ap-ch4 p35-p39: AP 4.6 titrations, oxalate/permanganate redox titration)
 
-### 5. Thermochemistry (not started)
+### 5. Thermochemistry (done)
 
 - 5.1 Energy Basics
 - 5.2 Calorimetry
 - 5.3 Enthalpy
 
-### 6. Electronic Structure and Periodic Properties of Elements (not started)
+### 6. Electronic Structure and Periodic Properties of Elements (done)
 
 - 6.1 Electromagnetic Energy
 - 6.2 The Bohr Model
@@ -143,7 +143,7 @@ Written in the CS 225 style, with colored figures and numbered tables. `chapters
 - 13.3 Shifting Equilibria: Le Châtelier's Principle
 - 13.4 Equilibrium Calculations
 
-### 14. Acid-Base Equilibria (not started)
+### 14. Acid-Base Equilibria (done)
 
 All the acids, bases and buffers notes from AP Unit 8 go here.
 
