@@ -24,7 +24,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 | 12 | Kinetics | done | |
 | 13 | Fundamental Equilibrium Concepts | done | |
 | 14 | Acid-Base Equilibria | done | ap-ch8 p01-p57, ap-ch4 p32-p35 |
-| 15 | Equilibria of Other Reaction Classes | not started | ap-ch8 p01 (Lewis definition) |
+| 15 | Equilibria of Other Reaction Classes | done | ap-ch8 p01 (Lewis definition) |
 | 16 | Thermodynamics | not started | |
 | 17 | Electrochemistry | not started | ap-ch4 p26-p30 (balancing in acid and base) |
 | 18 | Representative Metals, Metalloids, and Nonmetals | not started | |
@@ -161,7 +161,9 @@ All the acids, bases and buffers notes from AP Unit 8 go here.
 
 Review pages: ap-ch8 p39 and p55 are formula summaries for the whole chapter.
 
-### 15. Equilibria of Other Reaction Classes (not started)
+### 15. Equilibria of Other Reaction Classes (done)
+
+Written in the CS 225 style, with colored figures and numbered tables. `chapters/ch15/`.
 
 - 15.1 Precipitation and Dissolution
 - 15.2 Lewis Acids and Bases (ap-ch8 p01: Lewis definition)

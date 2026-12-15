@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="367.090344pt" height="199.8pt" viewBox="0 0 367.090344 199.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 199.8 
+L 367.090344 199.8 
+L 367.090344 0 
+L -0 0 
+L -0 199.8 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 12.782344 42.90075 
+L 252.098344 42.90075 
+Q 255.332344 42.90075 255.332344 39.66675 
+L 255.332344 14.60325 
+Q 255.332344 11.36925 252.098344 11.36925 
+L 12.782344 11.36925 
+Q 9.548344 11.36925 9.548344 14.60325 
+L 9.548344 39.66675 
+Q 9.548344 42.90075 12.782344 42.90075 
+z
+" clip-path="url(#pe75cad0fb5)" style="fill: #f2f3f6; stroke: #d9dce3; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 12.782344 102.19075 
+L 252.098344 102.19075 
+Q 255.332344 102.19075 255.332344 98.95675 
+L 255.332344 73.89325 
+Q 255.332344 70.65925 252.098344 70.65925 
+L 12.782344 70.65925 
+Q 9.548344 70.65925 9.548344 73.89325 
+L 9.548344 98.95675 
+Q 9.548344 102.19075 12.782344 102.19075 
+z
+" clip-path="url(#pe75cad0fb5)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 12.782344 161.48075 
+L 252.098344 161.48075 
+Q 255.332344 161.48075 255.332344 158.24675 
+L 255.332344 133.18325 
+Q 255.332344 129.94925 252.098344 129.94925 
+L 12.782344 129.94925 
+Q 9.548344 129.94925 9.548344 133.18325 
+L 9.548344 158.24675 
+Q 9.548344 161.48075 12.782344 161.48075 
+z
+" clip-path="url(#pe75cad0fb5)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 179.602844 43.305 
+Q 118.291594 56.78 58.509105 69.919009 
+" clip-path="url(#pe75cad0fb5)" style="fill: none; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 63.278784 71.123235 
+L 58.509105 69.919009 
+L 62.334293 66.825801 
+z
+" clip-path="url(#pe75cad0fb5)" style="fill: #f47230; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 183.645344 102.595 
+Q 120.312844 116.07 58.511322 129.21926 
+" clip-path="url(#pe75cad0fb5)" style="fill: none; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 63.272825 130.455419 
+L 58.511322 129.21926 
+L 62.357151 126.151753 
+z
+" clip-path="url(#pe75cad0fb5)" style="fill: #f47230; stroke: #f47230; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9.4px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="132.440344" y="29.485" transform="rotate(-0 132.440344 29.485)">CaCO<tspan baseline-shift="-0.25em" font-size="72%">3</tspan>(s)  ⇌  Ca<tspan baseline-shift="0.4em" font-size="72%">2+</tspan>(aq)  +  CO<tspan baseline-shift="-0.25em" font-size="72%">3</tspan><tspan baseline-shift="0.4em" font-size="72%">2−</tspan>(aq)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #5b6170" x="276.622844" y="29.8278" transform="rotate(-0 276.622844 29.8278)">K<tspan baseline-shift="-0.25em" font-size="72%">sp</tspan> = 8.7 × 10<tspan baseline-shift="0.4em" font-size="72%">−9</tspan></text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.4px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="132.440344" y="88.775" transform="rotate(-0 132.440344 88.775)">CO<tspan baseline-shift="-0.25em" font-size="72%">3</tspan><tspan baseline-shift="0.4em" font-size="72%">2−</tspan>(aq)  +  H<tspan baseline-shift="-0.25em" font-size="72%">3</tspan>O<tspan baseline-shift="0.4em" font-size="72%">+</tspan>(aq)  ⇌  HCO<tspan baseline-shift="-0.25em" font-size="72%">3</tspan><tspan baseline-shift="0.4em" font-size="72%">−</tspan>(aq)  +  H<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>O(l)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #5b6170" x="276.622844" y="88.8494" transform="rotate(-0 276.622844 88.8494)">1/K<tspan baseline-shift="-0.25em" font-size="72%">a2</tspan> = 2.1 × 10<tspan baseline-shift="0.4em" font-size="72%">10</tspan></text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.4px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="132.440344" y="148.065" transform="rotate(-0 132.440344 148.065)">HCO<tspan baseline-shift="-0.25em" font-size="72%">3</tspan><tspan baseline-shift="0.4em" font-size="72%">−</tspan>(aq)  +  H<tspan baseline-shift="-0.25em" font-size="72%">3</tspan>O<tspan baseline-shift="0.4em" font-size="72%">+</tspan>(aq)  ⇌  H<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>CO<tspan baseline-shift="-0.25em" font-size="72%">3</tspan>(aq)  +  H<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>O(l)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #5b6170" x="276.622844" y="148.1394" transform="rotate(-0 276.622844 148.1394)">1/K<tspan baseline-shift="-0.25em" font-size="72%">a1</tspan> = 2.3 × 10<tspan baseline-shift="0.4em" font-size="72%">6</tspan></text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.4px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #f47230" x="189.035344" y="60.647762" transform="rotate(-0 189.035344 60.647762)">the CO<tspan baseline-shift="-0.25em" font-size="72%">3</tspan><tspan baseline-shift="0.4em" font-size="72%">2−</tspan> made above gets used up here</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.4px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #f47230" x="189.035344" y="119.9879" transform="rotate(-0 189.035344 119.9879)">and so does the HCO<tspan baseline-shift="-0.25em" font-size="72%">3</tspan><tspan baseline-shift="0.4em" font-size="72%">−</tspan></text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.6px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="132.440344" y="180.4028" transform="rotate(-0 132.440344 180.4028)">H<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>CO<tspan baseline-shift="-0.25em" font-size="72%">3</tspan> falls apart into CO<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>(g) + H<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>O(l), and the CO<tspan baseline-shift="-0.25em" font-size="72%">2</tspan> bubbles away</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe75cad0fb5">
+   <rect x="3.080344" y="2.88" width="361.13" height="194.04"/>
+  </clipPath>
+ </defs>
+</svg>
