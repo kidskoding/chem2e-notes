@@ -578,12 +578,3 @@ The equations from this chapter:
 - *Coupled equilibria* - add the reactions and multiply the K's: $K = K_"sp" times K_f$ for dissolving with a ligand, $K = K_"sp" \/ K_a$ for dissolving a salt of a weak acid in acid
 
 Every $K_"sp"$ problem starts the same way: write the dissolution equation, figure out how many of each ion you get per formula unit, and remember the coefficient goes in front of x *and* in the exponent.
-
-The things to *MEMORIZE!!!*
-
-- *Lewis acid* - accepts an electron pair. *Lewis base* - donates an electron pair
-- *Comparing solubility* - only compare $K_"sp"$ directly for the same formula type. Otherwise calculate $s$
-- *Mercury(I)* - is #ce("Hg2^2+"), so #ce("Hg2Cl2") gives one #ce("Hg2^2+") and two #ce("Cl^-")
-- *Selective precipitation* - the solid that needs the *lowest* concentration of the added ion comes out first (calculate it, don't just compare $K_"sp"$)
-- *Acids dissolve salts of weak acids* (carbonates, hydroxides, sulfides, phosphates, fluorides), but not salts of strong acids (chlorides, bromides, iodides)
-- *Amphoteric hydroxides* like #ce("Al(OH)3") dissolve in both acid and strong base

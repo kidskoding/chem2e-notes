@@ -570,12 +570,3 @@ The calculations from this chapter:
 - *Percent by mass* - $"mass of part" / "mass of sample" times 100%$
 
 Every problem follows the same path: given amount → moles → (mole ratio) → moles → what's asked. The limiting reactant is the one that makes the *least* product.
-
-The things to *MEMORIZE!!!*
-
-- *Diatomics* - #ce("H2"), #ce("N2"), #ce("O2"), #ce("F2"), #ce("Cl2"), #ce("Br2"), #ce("I2")
-- *Strong acids* - HCl, HBr, HI, #ce("HNO3"), #ce("HClO4"), #ce("H2SO4")
-- *Strong bases* - Group 1 hydroxides, #ce("Ca(OH)2"), #ce("Sr(OH)2"), #ce("Ba(OH)2")
-- *Always soluble* - Group 1, #ce("NH4^+"), nitrates and acetates (@tab4-solubility has the rest)
-- *Oxidation numbers* - an element is 0, F is −1, O is usually −2, H is +1 (−1 with metals), and everything adds up to the charge
-- *OIL RIG* - oxidation is loss, reduction is gain

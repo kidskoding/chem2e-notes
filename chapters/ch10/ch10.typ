@@ -605,14 +605,3 @@ The equations from this chapter:
 - *Bragg equation* - $n lambda = 2 d sin theta$
 
 Stronger IMFs mean a higher boiling point, higher melting point, higher viscosity, higher surface tension, bigger $dHvap$ and *lower* vapor pressure.
-
-The things to *MEMORIZE!!!*
-
-- *The three IMFs* - dispersion (everything has it, grows with size), dipole-dipole (polar molecules) and hydrogen bonding (H on N, O or F)
-- *Boiling* - happens when the vapor pressure equals the outside pressure. The normal boiling point is at 1 atm
-- *Phase changes* - melting, vaporization and sublimation are endothermic. Freezing, condensation and deposition are exothermic
-- *Flat parts of a heating curve* - the temperature doesn't change while the phase is changing
-- *Phase diagram points* - triple point (all three phases) and critical point (end of the liquid-gas line)
-- *Four types of solids* - ionic, metallic, covalent network and molecular
-- *Cubic cells* - simple cubic 1 atom ($a = 2r$), BCC 2 atoms ($4r = a sqrt(3)$), FCC 4 atoms ($4r = a sqrt(2)$)
-- *Sharing* - corner 1/8, edge 1/4, face 1/2, center 1

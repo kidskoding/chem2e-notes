@@ -612,12 +612,3 @@ The equations from this chapter:
 - *From formation enthalpies* - $#dHrxn = sum n #dHf ("products") - sum n #dHf ("reactants")$
 
 Every heat problem uses two ideas: energy is conserved (whatever one thing loses, something else gains), and enthalpy is a state function (only the start and the end matter).
-
-The things to *MEMORIZE!!!*
-
-- *Specific heat of water* - 4.184 #shu
-- *Calories* - 1 cal = 4.184 J, and 1 food Calorie = 1 kcal = 4.184 kJ
-- *Signs* - everything is from the system's point of view. Energy in is +, energy out is −. Exothermic is $Delta H < 0$ and endothermic is $Delta H > 0$
-- *Changing an equation* - reverse it, flip the sign of $Delta H$. Multiply it, multiply $Delta H$
-- *Elements in their standard state* - $#dHf = 0$
-- *Products minus reactants* - for $#dHrxn$ from the formation table, times the coefficients

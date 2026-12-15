@@ -646,7 +646,7 @@ The big ideas from this chapter:
 - *Colloids* - particles 1 to 1000 nm. They don't settle, but they scatter light (Tyndall effect)
 - *Soap* - nonpolar tail in the grease, ionic head in the water
 
-The equations to *MEMORIZE!!!* are all in @tab11-eqs.
+All the equations from this chapter are in @tab11-eqs.
 
 #figure(
   table(

@@ -407,9 +407,3 @@ The big ideas from this chapter:
 - *Bond order* - $("bonding" - "antibonding") \/ 2$. Bigger means stronger and shorter, and 0 means it doesn't form
 - *MO order* - #sp and #pp swap places between #ce("N2") and #ce("O2") because of s–p mixing
 - *Magnetism* - unpaired electrons mean paramagnetic (#ce("O2"), #ce("B2")), and all paired means diamagnetic
-
-The things to *MEMORIZE!!!*
-
-- *@tab8-hyb* - regions, hybridization, geometry and angle
-- *Both MO orders* - with mixing (Li#sub[2] to N#sub[2]) #s2, #s2x, #pp, #sp, #ppx, #spx, and without mixing (O#sub[2] to Ne#sub[2]) #s2, #s2x, #sp, #pp, #ppx, #spx
-- *#ce("O2") is paramagnetic* - it has two unpaired electrons in #ppx

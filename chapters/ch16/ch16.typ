@@ -577,13 +577,3 @@ The equations from this chapter:
 - *Equilibrium* - $#dGo = -R T ln K$, so $K = e^(-#dGo \/ R T)$, with R = 8.314 #jmk
 
 The big idea is that a spontaneous change spreads matter and energy out, which means the entropy of the universe goes up. $Delta G$ is just a way to check that using only numbers about the system.
-
-The things to *MEMORIZE!!!*
-
-- *Negative $Delta G$ means spontaneous* - positive means the reverse goes, and zero means equilibrium
-- *Spontaneous doesn't mean fast* - that's kinetics
-- *Entropy goes up with* - solid → liquid → gas, higher temperature, bigger molecules, mixing, and more moles of gas
-- *Elements are not zero for #So* - only $#dHf$ and $#dGf$ are zero for elements
-- *Units* - $Delta H$ is in kJ but $Delta S$ is in #jk. Convert before you subtract
-- *The four cases* - − and + is always spontaneous, + and − is never, and when the signs match, temperature decides (low T if both are −, high T if both are +)
-- *K and #dGo* - $#dGo < 0$ means K > 1, and $#dGo > 0$ means K < 1
