@@ -4,7 +4,7 @@
 #show table: set par(justify: false)
 
 // image() resolves paths from the file that calls it, so this must live here, not in the template.
-#let fig(path, caption, width: 85%, placement: top) = figure(image(path, width: width), caption: caption, placement: placement)
+#let fig(path, caption, width: 85%) = figure(image(path, width: width), caption: caption)
 #let q(n, s) = [#n #ce(s)]
 #let xq(n, s) = [#n #x(s)]
 #let nuc(a, z, s, ..c) = {
@@ -516,7 +516,6 @@ The two types of compounds act really differently, which is summarized in @tab2-
     [conducts electricity], [when melted or dissolved], [usually not],
   ),
   caption: [Ionic compounds compared to molecular compounds],
-  placement: top,
 ) <tab2-ionicmol>
 
 Ionic compounds conduct electricity when they're melted or dissolved in water because the ions can move around and carry charge. As a solid, the ions are locked in place, so they don't conduct.

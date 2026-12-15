@@ -3,7 +3,7 @@
 #show: chapter.with(18)
 
 // image() resolves paths from the file that calls it, so this must live here, not in the template.
-#let fig(path, caption, width: 85%, placement: top) = figure(image(path, width: width), caption: caption, placement: placement)
+#let fig(path, caption, width: 85%) = figure(image(path, width: width), caption: caption)
 #let q(n, s) = [#n #ce(s)]
 #let xq(n, s) = [#n #x(s)]
 // A reaction arrow with a condition (Δ, electrolysis, catalyst) written over it, stretched to fit the condition.
@@ -308,7 +308,6 @@ Each one has its own personality, based on its electron configuration:
 In a metal, the atoms are just packed together in a sea of electrons. In the metalloids, the atoms are held together by actual *covalent bonds*, and each one has a specific structure, listed in @tab18-metalloids.
 
 #figure(
-  placement: top,
   table(
     columns: (auto, 1fr, auto),
     align: (left, left, center),
@@ -837,7 +836,6 @@ Humans fix nitrogen too, on a huge scale, with the Haber process. Ammonia is the
 Nitrogen makes oxides in every positive oxidation state from +1 to +5, listed in @tab18-noxides.
 
 #figure(
-  placement: top,
   table(
     columns: (auto, auto, auto, 1fr),
     align: (left, center, left, left),

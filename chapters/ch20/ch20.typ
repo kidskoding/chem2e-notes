@@ -3,7 +3,7 @@
 #show: chapter.with(20)
 
 // image() resolves paths from the file that calls it, so this must live here, not in the template.
-#let fig(path, caption, width: 85%, placement: top) = figure(image(path, width: width), caption: caption, placement: placement)
+#let fig(path, caption, width: 85%) = figure(image(path, width: width), caption: caption)
 #let q(n, s) = [#n #ce(s)]
 #let xq(n, s) = [#n #x(s)]
 
@@ -136,7 +136,7 @@ The other reaction is *substitution*. With heat or light, an H on an alkane can 
 
 No C–C bonds break, and every carbon stays sp#super[3] with four single bonds. One atom just gets traded for another.
 
-#fig("figures/sub-add.svg", [Top: in a substitution, one H on ethane gets traded for a Cl, and the carbons keep four single bonds. Bottom: in an addition, the π bond of ethene breaks and each carbon picks up a new atom, so the alkene turns into a saturated compound], width: 92%, placement: none) <fig20-sub-add>
+#fig("figures/sub-add.svg", [Top: in a substitution, one H on ethane gets traded for a Cl, and the carbons keep four single bonds. Bottom: in an addition, the π bond of ethene breaks and each carbon picks up a new atom, so the alkene turns into a saturated compound], width: 92%) <fig20-sub-add>
 
 === The Basics of Organic Nomenclature: Naming Alkanes
 
@@ -610,7 +610,6 @@ Kevlar is about *five times* stronger than steel for the same weight. The long c
     [amine], [#ce("R-NH2"), #ce("R2NH"), #ce("R3N")], [#ce("CH3CH2NH2"), ethylamine], [-amine],
     [amide], [#ce("R-CONH2")], [#ce("CH3CONH2"), acetamide], [-amide],
   ),
-  placement: none,
   caption: [The functional groups in this chapter. R and R′ stand for carbon groups (or H for the simplest members)],
 ) <tab20-groups>
 

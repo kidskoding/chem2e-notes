@@ -3,7 +3,7 @@
 #show: chapter.with(12)
 
 // image() resolves paths from the file that calls it, so this must live here, not in the template.
-#let fig(path, caption, width: 85%, placement: top) = figure(image(path, width: width), caption: caption, placement: placement)
+#let fig(path, caption, width: 85%) = figure(image(path, width: width), caption: caption)
 #let q(n, s) = [#n #ce(s)]
 #let xq(n, s) = [#n #x(s)]
 #let c(s) = [\[#ce(s)\]]
@@ -447,7 +447,6 @@ Everything from this section is put together in @tab12-summary. *This table is o
     [Half-life], [$[A]_0 \/ 2 k$], [$0.693 \/ k$], [$1 \/ (k [A]_0)$],
   ),
   caption: [Summary of zero-, first- and second-order reactions],
-  placement: none,
 ) <tab12-summary>
 
 == Collision Theory <sec12-collision>
@@ -523,7 +522,6 @@ So *a graph of ln k vs. 1/T is a straight line with a slope of $-E_a \/ R$*. Tha
     [781], [3.95 × 10#super[−2]], [1.28 × 10#super[−3]], [−3.231],
   ),
   caption: [Rate constants for the decomposition of HI at five temperatures],
-  placement: none,
 ) <tab12-hi>
 
 *Solution*

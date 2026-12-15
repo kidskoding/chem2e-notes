@@ -3,7 +3,7 @@
 #show: chapter.with(6)
 
 // image() resolves paths from the file that calls it, so this must live here, not in the template.
-#let fig(path, caption, width: 85%, placement: top) = figure(image(path, width: width), caption: caption, placement: placement)
+#let fig(path, caption, width: 85%) = figure(image(path, width: width), caption: caption)
 // Electron configurations from plain strings: "[Ne] 3s2 3p4".
 #let ec(s) = s.split(" ").map(t => {
   let m = t.match(regex("^(\d+[spdf])(\d+)$"))
@@ -579,7 +579,6 @@ The exact numbers are in @tab6-succ. Sodium jumps after 1 electron, magnesium af
     [Al], [578], [1817], [2745], table.cell(fill: warn-soft)[11577],
   ),
   caption: [Successive ionization energies in kJ/mol. The shaded ones remove a core electron, and each element's big jump comes right after its last valence electron],
-  placement: none,
 ) <tab6-succ>
 
 *Ex.* An element in period 3 has these ionization energies (kJ/mol): IE#sub[1] = 578, IE#sub[2] = 1817, IE#sub[3] = 2745, IE#sub[4] = 11577. Which element is it?
@@ -625,7 +624,6 @@ Everything in this section is pulled together in @tab6-trends. Small atoms hold 
     [ionic radius], [cations smaller than atoms, anions bigger], [increases],
   ),
   caption: [The periodic trends and the reason for each one],
-  placement: none,
 ) <tab6-trends>
 
 #place.flush()

@@ -61,8 +61,10 @@
 #let ans(body) = box(stroke: 1.2pt + answer-line, inset: (x: 5pt, y: 1.5pt), outset: (y: 3pt), radius: 2pt, body)
 
 #let in-book = state("in-book", false)
+#let figure-placement = json("/figure-placement.json")
 
-#let base(body) = {
+#let base(doc, body) = {
+  let placement = figure-placement.at(doc, default: (:))
   set page(paper: "us-letter", margin: 1in, numbering: "1")
   set text(font: "New Computer Modern", size: 11pt)
   set par(justify: true)
@@ -81,15 +83,32 @@
   set figure(gap: 1em, numbering: n => numbering("1.1", counter(heading).get().first(), n))
   // Tables get their own "Table 4.1" counter, with the caption above the table like a textbook.
   show figure.where(kind: table): set figure.caption(position: top)
-  // Figures float to the top of a page. At the bottom, a worked example too tall for the space left above one jumped to the next page and left a hole.
-  set figure(placement: top)
   set place(clearance: 2em)
+  // A figure sits where it's talked about, unless it won't fit in what's left of the page.
+  // Then it floats to the top of the next page and the text keeps filling this one, like LaTeX's "here if it fits".
+  // tools/place_figures.py measures each figure and writes the choice to figure-placement.json.
+  show figure: it => {
+    if it.placement != none or not it.has("label") { return it }
+    let key = str(it.label)
+    // The anchor sits just before the figure, so it stays on this page even when the figure doesn't fit.
+    place(context [#metadata((
+      key: key,
+      page: here().page(),
+      y: here().position().y.pt(),
+      need: measure(block(width: page.width - 2in, it)).height.pt(),
+    )) <fig-anchor>])
+    let where = placement.at(key, default: "here")
+    if where == "here" { it } else {
+      place(if where == "next" { top } else { bottom }, float: true, [#it#place(context [#metadata((key: key, page: here().page())) <fig-float>])])
+    }
+  }
 
   show heading.where(level: 1): it => {
     counter(figure.where(kind: image)).update(0)
     counter(figure.where(kind: table)).update(0)
     // Figures still waiting to be placed go out with their own chapter, never above the next chapter's title.
-    if it.outlined { place.flush() }
+    // A chapter built on its own has nothing before it, and flushing there would start it with a blank page.
+    if it.outlined and doc == "book" { place.flush() }
     pagebreak(weak: true)
     v(2em)
     text(size: 1.6em, it)
@@ -135,7 +154,7 @@
     counter(heading).update(n - 1)
     body
   } else {
-    show: base
+    show: base.with(str(n))
     counter(heading).update(n - 1)
     body
   }
@@ -143,7 +162,7 @@
 
 #let book(body) = {
   set document(title: "Chemistry 2e Notes", author: "Anirudh Konidala")
-  show: base
+  show: base.with("book")
 
   align(center + horizon)[
     #link("https://openstax.org/details/books/chemistry-2e", text(size: 2.4em, weight: "bold", fill: black)[Chemistry 2e])

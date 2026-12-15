@@ -3,7 +3,7 @@
 #show: chapter.with(8)
 
 // image() resolves paths from the file that calls it, so this must live here, not in the template.
-#let fig(path, caption, width: 85%, placement: top) = figure(image(path, width: width), caption: caption, placement: placement)
+#let fig(path, caption, width: 85%) = figure(image(path, width: width), caption: caption)
 #let sp2 = [sp#super[2]]
 #let sp3 = [sp#super[3]]
 #let sp3d = [sp#super[3]d]
@@ -364,7 +364,7 @@ If we do this for every second-period diatomic, we get @tab8-diatomics. Bond ord
 
 @fig8-trend lines the bond orders up with real measurements for #ce("B2") through #ce("F2"). Higher bond order means a higher bond energy and a shorter bond, and #ce("N2") wins both. Look at #ce("C2") and #ce("O2"): both have a bond order of 2, and their bond lengths are almost the same (124 and 121 pm).
 
-#fig("figures/bond-trend.svg", [Bond energy (left) and bond length (right) for #ce("B2") through #ce("F2"), labeled with each bond order (BO). As bond order goes up, bonds get stronger and shorter. Values are approximate experimental data], width: 95%, placement: top) <fig8-trend>
+#fig("figures/bond-trend.svg", [Bond energy (left) and bond length (right) for #ce("B2") through #ce("F2"), labeled with each bond order (BO). As bond order goes up, bonds get stronger and shorter. Values are approximate experimental data], width: 95%) <fig8-trend>
 
 *Ex.* Draw the MO configuration for #ce("C2"). What is its bond order, and how many unpaired electrons does it have?
 

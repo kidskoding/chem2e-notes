@@ -30,6 +30,7 @@ just watch 4   # rebuild only Chapter 4 on every save
 just open      # open chem2e.pdf
 just open 4    # open Chapter 4's PDF
 just all 4     # redraw Chapter 4's figures, then rebuild it and chem2e.pdf
+just place     # choose where every figure goes (build does this first)
 ```
 
 Or without `just`:
@@ -38,6 +39,8 @@ Or without `just`:
 typst compile --root . chem2e.typ
 typst compile --root . chapters/ch04/ch04.typ
 ```
+
+Each figure sits right after the paragraph that mentions it. If it doesn't fit in what's left of the page, it moves to the top of the next page and the text keeps filling this one, the way printed books do it. `tools/place_figures.py` works this out by building and measuring, and saves the choices in `figure-placement.json`. `just build` runs it first. `just watch` and plain `typst compile` reuse the saved choices, so after a big edit run `just place` once to fit the figures again.
 
 Figures are drawn with matplotlib (`python3 chapters/ch04/figures/make_figures.py`, or `just figures 4`) and saved as SVG. Text in them is set in the book's serif font, and they keep color (CPK-style atoms, colored ions and arrows) so the parts are easy to tell apart.
 
