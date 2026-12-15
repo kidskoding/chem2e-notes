@@ -262,49 +262,6 @@ def fig_ionic_beakers():
 
 # ---------------------------------------------------------------- 4.2
 
-def fig_reaction_types():
-    fig, ax = canvas(7.2, 3.3, (0, 15), (0, 7))
-    rbox(ax, 7.5, 6.2, 6.2, 0.9, "Chemical reactions in Ch. 4", fc=INK, ec=INK, tc="white", weight="bold", fs=10)
-    cols = [
-        (2.4, "Precipitation", ORANGE, SOFT_ORANGE,
-         "two solutions mix and\nan insoluble solid forms", "Ag⁺ + Cl⁻ → AgCl(s)"),
-        (7.5, "Acid–base", AQUA, "#e3f6f1",
-         "an H⁺ ion moves from\nthe acid to the base", "H₃O⁺ + OH⁻ → 2H₂O"),
-        (12.6, "Oxidation–reduction", VIOLET, "#eeeafc",
-         "electrons move, so\noxidation numbers change", "Zn + Cu²⁺ → Zn²⁺ + Cu"),
-    ]
-    for x, name, ec, fc, what, ex in cols:
-        arrow(ax, 7.5, 5.7, x, 4.95, color=MUTED, lw=1.1, ms=10, style="-")
-        rbox(ax, x, 4.5, 4.3, 0.85, name, fc=fc, ec=ec, weight="bold", fs=10)
-        ax.text(x, 3.45, what, ha="center", va="center", fontsize=8.8, color=INK, linespacing=1.3)
-        ax.text(x, 2.35, ex, ha="center", va="center", fontsize=9, color=ec, fontweight="bold")
-    ax.text(7.5, 1.35, "neutralization:\nacid + base → salt + water", ha="center", fontsize=8.5, color=MUTED,
-            va="center", linespacing=1.3)
-    ax.text(12.6, 1.35, "includes combustion and\nsingle displacement", ha="center", fontsize=8.5, color=MUTED,
-            va="center", linespacing=1.3)
-    ax.text(2.4, 1.35, "also called double displacement\nor metathesis", ha="center", fontsize=8.5, color=MUTED,
-            va="center", linespacing=1.3)
-    save(fig, "reaction-types")
-
-
-def fig_precip_flow():
-    fig, ax = canvas(7.2, 3.9, (0, 15), (0, 8.4))
-    rbox(ax, 3.0, 7.4, 5.4, 1.0, "Mix two ionic solutions\nAB(aq) + CD(aq)", fs=9)
-    arrow(ax, 3.0, 6.8, 3.0, 6.05)
-    rbox(ax, 3.0, 5.1, 5.4, 1.5, "Swap partners\n(cation of one, anion of other)\nmakes AD and CB", fs=8.6)
-    arrow(ax, 3.0, 4.25, 3.0, 3.5)
-    rbox(ax, 3.0, 2.85, 5.4, 1.0, "Check AD and CB against\nthe solubility rules", fs=8.8)
-    arrow(ax, 5.85, 2.95, 8.5, 4.9, color=GREEN)
-    arrow(ax, 5.85, 2.75, 8.5, 1.3, color=RED)
-    ax.text(7.3, 3.35, "one is insoluble", fontsize=8.3, color=GREEN, ha="left", va="center")
-    ax.text(7.3, 2.55, "both are soluble", fontsize=8.3, color=RED, ha="left", va="center")
-    rbox(ax, 11.7, 4.9, 5.8, 1.6, "Precipitate forms!\nWrite it as (s) and keep it\ntogether in the net ionic equation",
-         fc=SOFT_GREEN, ec=GREEN, fs=8.8)
-    rbox(ax, 11.7, 1.3, 5.8, 1.3, "No reaction (NR)\nall four ions just stay dissolved", fc="#fdecec", ec=RED,
-         fs=8.8)
-    save(fig, "precip-flow")
-
-
 def fig_neutralization():
     fig, ax = canvas(7.2, 2.7, (0, 15.5), (-0.9, 4.4))
     # left: acid and base ions
@@ -326,28 +283,6 @@ def fig_neutralization():
     ax.text(11.1, 3.35, "2 H₂O(l)", fontsize=8.5, ha="center", color=INK)
     ax.text(13.8, 0.45, "spectators", fontsize=8, ha="center", color=MUTED, fontstyle="italic")
     save(fig, "neutralization")
-
-
-def fig_oxnum_line():
-    fig, ax = plt.subplots(figsize=(7.0, 2.7))
-    ax.set_xlim(-3.4, 3.4)
-    ax.set_ylim(-1.6, 1.9)
-    ax.axis("off")
-    ax.plot([-3.0, 3.0], [0, 0], color=INK, lw=1.4)
-    for v in range(-3, 4):
-        ax.plot([v * 0.9, v * 0.9], [-0.08, 0.08], color=INK, lw=1.2)
-        ax.text(v * 0.9, -0.3, f"{v:+d}" if v else "0", ha="center", va="top", fontsize=10, color=INK)
-    ax.text(3.15, 0, "oxidation\nnumber", fontsize=8.5, color=MUTED, va="center")
-    ax.add_patch(FancyArrowPatch((0, 0.25), (2.7, 0.25), connectionstyle="arc3,rad=-0.45", arrowstyle="-|>",
-                                 mutation_scale=14, color=ORANGE, lw=2))
-    ax.text(1.35, 1.45, "Fe: 0 → +3   oxidized (loses 3 e⁻)", ha="center", fontsize=9.5, color=ORANGE,
-            fontweight="bold")
-    ax.add_patch(FancyArrowPatch((0, -0.75), (-1.8, -0.75), connectionstyle="arc3,rad=-0.45", arrowstyle="-|>",
-                                 mutation_scale=14, color=BLUE, lw=2))
-    ax.text(-0.9, -1.55, "O: 0 → −2   reduced (gains 2 e⁻)", ha="center", fontsize=9.5, color=BLUE,
-            fontweight="bold")
-    ax.text(-3.35, 1.35, "4Fe(s) + 3O₂(g) → 2Fe₂O₃(s)", fontsize=9.5, color=INK)
-    save(fig, "oxnum-line")
 
 
 # ---------------------------------------------------------------- 4.3
@@ -470,43 +405,6 @@ def fig_h2_cl2():
         atom(ax, el, 0.55 + i * 2.4, -1.25, 0.75)
         ax.text(0.95 + i * 2.4, -1.25, lab, va="center", fontsize=8, color=MUTED)
     save(fig, "h2-cl2")
-
-
-def fig_limiting_bars():
-    fig, ax = plt.subplots(figsize=(6.6, 2.1))
-    labels = ["from 7.10 g BaCl₂", "from 5.45 g AgF"]
-    vals = [5.98, 3.77]
-    colors = [MUTED, ORANGE]
-    ax.barh([1, 0], vals, height=0.5, color=colors, edgecolor="white", linewidth=2)
-    for y, v, lab in zip([1, 0], vals, labels):
-        ax.text(v + 0.08, y, f"{v:.2f} g BaF₂", va="center", fontsize=9.5, color=INK)
-    ax.set_yticks([1, 0], labels, fontsize=9.5)
-    ax.set_xlim(0, 8.4)
-    ax.set_xlabel("grams of BaF₂ each reactant could make", fontsize=9)
-    for s in ("top", "right", "left"):
-        ax.spines[s].set_visible(False)
-    ax.tick_params(axis="y", length=0)
-    ax.grid(axis="x", color=GRID, lw=0.7)
-    ax.set_axisbelow(True)
-    save(fig, "limiting-bars")
-
-
-def fig_yield():
-    fig, ax = plt.subplots(figsize=(6.2, 2.0))
-    theo, act = 3.77, 3.12
-    ax.barh([1], [theo], height=0.45, color="#c9cdd6", edgecolor="white", linewidth=2)
-    ax.barh([0], [act], height=0.45, color=GREEN, edgecolor="white", linewidth=2)
-    ax.set_yticks([1, 0], ["theoretical yield", "actual yield"], fontsize=9.5)
-    ax.text(theo + 0.06, 1, f"{theo:.2f} g (calculated)", va="center", fontsize=9)
-    ax.text(act + 0.06, 0, f"{act:.2f} g (weighed in lab)", va="center", fontsize=9)
-    ax.set_xlim(0, 5.6)
-    ax.set_xlabel("grams of BaF₂", fontsize=9)
-    for s in ("top", "right", "left"):
-        ax.spines[s].set_visible(False)
-    ax.tick_params(axis="y", length=0)
-    ax.grid(axis="x", color=GRID, lw=0.7)
-    ax.set_axisbelow(True)
-    save(fig, "yield")
 
 
 # ---------------------------------------------------------------- 4.5
@@ -632,23 +530,6 @@ def fig_combustion():
     save(fig, "combustion")
 
 
-def fig_combustion_math():
-    fig, ax = canvas(7.4, 2.9, (0, 16), (0, 6.2))
-    rbox(ax, 2.0, 4.9, 3.2, 1.0, "0.00394 g CO₂", fs=9)
-    rbox(ax, 6.6, 4.9, 3.2, 1.0, "mol CO₂", fs=9)
-    rbox(ax, 11.2, 4.9, 3.6, 1.0, "8.95×10⁻⁵ mol C", fs=9, fc=INK, ec=INK, tc="white", weight="bold")
-    rbox(ax, 2.0, 1.6, 3.2, 1.0, "0.00161 g H₂O", fs=9)
-    rbox(ax, 6.6, 1.6, 3.2, 1.0, "mol H₂O", fs=9)
-    rbox(ax, 11.2, 1.6, 3.6, 1.0, "1.79×10⁻⁴ mol H", fs=9, fc=INK, ec=INK, tc="white", weight="bold")
-    arrow(ax, 3.7, 4.9, 4.9, 4.9); ax.text(4.3, 5.6, "÷ 44.01", ha="center", fontsize=8.2, color=BLUE)
-    arrow(ax, 8.3, 4.9, 9.5, 4.9); ax.text(8.9, 5.6, "× 1 C/CO₂", ha="center", fontsize=8.2, color=ORANGE)
-    arrow(ax, 3.7, 1.6, 4.9, 1.6); ax.text(4.3, 2.3, "÷ 18.02", ha="center", fontsize=8.2, color=BLUE)
-    arrow(ax, 8.3, 1.6, 9.5, 1.6); ax.text(8.9, 2.3, "× 2 H/H₂O", ha="center", fontsize=8.2, color=ORANGE)
-    arrow(ax, 12.9, 4.6, 13.9, 3.6, color=MUTED); arrow(ax, 12.9, 1.9, 13.9, 2.9, color=MUTED)
-    rbox(ax, 14.9, 3.25, 1.9, 1.5, "H : C\n= 2 : 1\n→ CH₂", fs=9, fc=SOFT_GREEN, ec=GREEN, weight="bold")
-    save(fig, "combustion-math")
-
-
 # ---------------------------------------------------------------- added figures
 
 def panel(ax, x0, y0, w, h):
@@ -754,10 +635,9 @@ def fig_zn_cu():
     save(fig, "zn-cu")
 
 
-ALL = [fig_anatomy, fig_methane_particles, fig_ionic_beakers, fig_reaction_types, fig_precip_flow,
-       fig_neutralization, fig_oxnum_line, fig_mole_map, fig_mole_ratio, fig_sandwich, fig_h2_cl2,
-       fig_limiting_bars, fig_yield, fig_titration_setup, fig_titration_curve, fig_gravimetric, fig_combustion,
-       fig_combustion_math, fig_phys_chem, fig_strong_weak, fig_conjugate, fig_zn_cu]
+ALL = [fig_anatomy, fig_methane_particles, fig_ionic_beakers, fig_neutralization, fig_mole_map, fig_mole_ratio,
+       fig_sandwich, fig_h2_cl2, fig_titration_setup, fig_titration_curve, fig_gravimetric, fig_combustion,
+       fig_phys_chem, fig_strong_weak, fig_conjugate, fig_zn_cu]
 
 if __name__ == "__main__":
     if "--png" in sys.argv:

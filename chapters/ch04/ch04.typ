@@ -20,7 +20,7 @@ A *chemical equation* is a way to show a chemical reaction using formulas instea
 - *Coefficient* - the big number in front of a formula. It tells you how many units (atoms, molecules or formula units) of that substance react or get made. A coefficient of 1 is never written
 - *Subscript* - the small number inside a formula. It tells you how many atoms are in *one* unit of that substance
 
-The arrow shows the transformation that occurs between the reactants and products. In parentheses after each formula, we write the state of matter: (s) for solid, (l) for liquid, (g) for gas and (aq) for dissolved in water ("aqueous").
+The arrow shows the transformation that occurs between the reactants and products.
 
 Let's use methane (natural gas) burning in oxygen as the example. In @fig4-anatomy, I labeled every part of this equation.
 
@@ -77,18 +77,9 @@ Let's look at one more: magnesium burning in air. Magnesium reacts with oxygen *
 
 The *diatomic elements* come in pairs when they're by themselves: #ce("H2"), #ce("N2"), #ce("O2"), #ce("F2"), #ce("Cl2"), #ce("Br2") and #ce("I2"). *MEMORIZE THEM!!!*
 
-=== Physical vs. Chemical Change
+=== Additional Information in Chemical Equations
 
-Only one of these actually needs a chemical equation, so it helps to know the difference.
-
-- *Physical change* - the substance stays the same substance (melting ice, dissolving sugar, cutting paper)
-- *Chemical change* - new substances form. Signs of a chemical change are a color change (like iron rusting from gray to reddish brown), gas bubbles, a precipitate, light, or heat given off or taken in
-
-The easiest way to tell them apart is to look at the molecules. In @fig4-physchem, the ice on the left melts, and every molecule is still an #ce("H2O") molecule afterwards. They just moved apart and started sliding around. On the right, the #ce("H2") and #ce("O2") molecules break apart and the atoms come back together as #ce("H2O"), which is a completely different substance. If the bonds inside the molecules break and new ones form, it's a chemical change.
-
-#fig("figures/phys-chem.svg", [A physical change (ice melting) next to a chemical change (hydrogen burning). Melting keeps the same molecules, while burning breaks bonds and makes new molecules (highlighted)], width: 95%) <fig4-physchem>
-
-Be careful with the signs, because they're only clues. Boiling water makes bubbles too, but that's still a physical change, since the gas is just water vapor.
+In parentheses after each formula, we write the state of matter: (s) for solid, (l) for liquid, (g) for gas and (aq) for dissolved in water ("aqueous").
 
 === Equations for Ionic Reactions
 
@@ -131,13 +122,24 @@ Why are we allowed to cross the spectators out? It works just like algebra. If t
 
 Make sure the net ionic equation is balanced for atoms *and* for charge! Here the left side is 2(−1) = −2 and the right side is (−1) + (−1) = −2.
 
+=== Physical vs. Chemical Change
+
+Only one of these actually needs a chemical equation, so it helps to know the difference.
+
+- *Physical change* - the substance stays the same substance (melting ice, dissolving sugar, cutting paper)
+- *Chemical change* - new substances form. Signs of a chemical change are a color change (like iron rusting from gray to reddish brown), gas bubbles, a precipitate, light, or heat given off or taken in
+
+The easiest way to tell them apart is to look at the molecules. In @fig4-physchem, the ice on the left melts, and every molecule is still an #ce("H2O") molecule afterwards. They just moved apart and started sliding around. On the right, the #ce("H2") and #ce("O2") molecules break apart and the atoms come back together as #ce("H2O"), which is a completely different substance. If the bonds inside the molecules break and new ones form, it's a chemical change.
+
+#fig("figures/phys-chem.svg", [A physical change (ice melting) next to a chemical change (hydrogen burning). Melting keeps the same molecules, while burning breaks bonds and makes new molecules (highlighted)], width: 95%) <fig4-physchem>
+
+Be careful with the signs, because they're only clues. Boiling water makes bubbles too, but that's still a physical change, since the gas is just water vapor.
+
 == Classifying Chemical Reactions
 
-There are a ton of reactions out there, so it helps to sort them. This chapter uses three big types: precipitation, acid–base and oxidation–reduction (redox). Each one is summarized in @fig4-types.
+There are a ton of reactions out there, so it helps to sort them. This chapter uses three big types: precipitation, acid–base and oxidation–reduction (redox).
 
-#fig("figures/reaction-types.svg", [The three main reaction types in this chapter, with what happens in each and an example net ionic equation], width: 95%) <fig4-types>
-
-=== Precipitation Reactions
+=== Precipitation Reactions and Solubility Rules
 
 - *Precipitation reaction* - two solutions are mixed and an insoluble solid comes out of the solution
 - *Precipitate* - the insoluble solid that forms
@@ -166,9 +168,7 @@ To predict if a precipitate forms, we need the solubility rules in @tab4-solubil
   caption: [Solubility rules for ionic compounds in water (from Chemistry 2e). Soluble ones stay as ions in solution, and insoluble ones come out as a precipitate],
 ) <tab4-solubility>
 
-For a "does it precipitate?" problem, follow the steps in @fig4-precip-flow: swap the partners, then check both new compounds against the table.
-
-#fig("figures/precip-flow.svg", [How to decide whether mixing two ionic solutions makes a precipitate], width: 88%) <fig4-precip-flow>
+For a "does it precipitate?" problem, swap the partners, then check both new compounds against the table.
 
 *Ex.* What happens when potassium iodide and lead(II) nitrate solutions are mixed?
 
@@ -180,7 +180,7 @@ For a "does it precipitate?" problem, follow the steps in @fig4-precip-flow: swa
 + #ce("K^+") and #ce("NO3^-") are spectators, so the net ionic equation is
   #align(center, ans(ce("Pb^2+(aq) + 2I^-(aq) -> PbI2(s)")))
 
-=== Acid–Base Reactions
+=== Acid-Base Reactions
 
 - *Acid–base reaction* - a reaction where a hydrogen ion (#ce("H^+")) gets transferred from one thing to another
 - *Acid* - a substance that donates #ce("H^+"). In water, it makes hydronium (#ce("H3O^+"))
@@ -236,7 +236,7 @@ This one uses a single arrow because a strong acid plus a strong base goes to co
 + #ce("Ba(OH)2") has 2 #ce("OH^-"), so it needs 2 #ce("HNO3") and makes 2 waters:
   #align(center, ans(ce("Ba(OH)2(aq) + 2HNO3(aq) -> Ba(NO3)2(aq) + 2H2O(l)")))
 
-=== Oxidation–Reduction (Redox) Reactions
+=== Oxidation-Reduction Reactions
 
 - *Oxidation* - losing electrons. The oxidation number goes *up*
 - *Reduction* - gaining electrons. The oxidation number goes *down* (it's "reduced")
@@ -272,9 +272,7 @@ Now let's use oxidation numbers on iron rusting:
 
 #rxn("4Fe(s) + 3O2(g) -> 2Fe2O3(s)")
 
-Iron starts at 0 (it's an element) and ends at +3 in #ce("Fe2O3"). Oxygen starts at 0 and ends at −2. As shown in @fig4-oxline, iron went *up*, so iron is oxidized (it's the reducing agent). Oxygen went *down*, so oxygen is reduced (it's the oxidizing agent).
-
-#fig("figures/oxnum-line.svg", [Oxidation numbers for iron rusting. Iron goes from 0 to +3 (oxidized) and oxygen goes from 0 to −2 (reduced)], width: 85%) <fig4-oxline>
+Iron starts at 0 (it's an element) and ends at +3 in #ce("Fe2O3"). Oxygen starts at 0 and ends at −2. Iron went *up*, so iron is oxidized (it's the reducing agent). Oxygen went *down*, so oxygen is reduced (it's the oxidizing agent).
 
 Some redox reactions have their own names:
 
@@ -282,7 +280,7 @@ Some redox reactions have their own names:
 - *Single displacement* - an element kicks another element out of a compound, like #ce("Zn(s) + Cu^2+(aq) -> Zn^2+(aq) + Cu(s)")
 - *Disproportionation* - the same element is both oxidized and reduced, like #ce("2H2O2(aq) -> 2H2O(l) + O2(g)") (O goes from −1 to −2 and to 0)
 
-=== Balancing Redox Reactions: the Half-Reaction Method
+=== Balancing Redox Reactions via the Half-Reaction Method
 
 A *half-reaction* is the oxidation part or the reduction part of a redox reaction written by itself, with the electrons shown.
 
@@ -409,6 +407,8 @@ $ #xq("2.88", "mol NaN3") times (#q("3", "mol N2"))/(#xq("2", "mol NaN3")) = #an
 
 == Reaction Yields
 
+=== Limiting Reactant
+
 In real life, you almost never have the exact amounts the recipe calls for. One reactant runs out first, and that stops the reaction.
 
 - *Limiting reactant* - the reactant that runs out first. It decides (limits) how much product you can make
@@ -437,16 +437,14 @@ To find it, convert the grams of both reactants into the grams of one of the pro
   $ #xq("7.10", "g BaCl2") times (#q("1", "mol BaCl2"))/(#xq("208.23", "g BaCl2")) times (#q("1", "mol BaF2"))/(#xq("1", "mol BaCl2")) times (#q("175.32", "g BaF2"))/(#xq("1", "mol BaF2")) = #q("5.98", "g BaF2") $
 + Do the same for the grams of AgF. Our mole ratio is 2 mol AgF : 1 mol #ce("BaF2"):
   $ #xq("5.45", "g AgF") times (#q("1", "mol AgF"))/(#xq("126.87", "g AgF")) times (#q("1", "mol BaF2"))/(#xq("2", "mol AgF")) times (#q("175.32", "g BaF2"))/(#xq("1", "mol BaF2")) = #q("3.77", "g BaF2") $
-+ AgF makes less, which you can see in @fig4-limiting. That means AgF runs out first and #ce("BaCl2") is in excess:
++ AgF makes less. That means AgF runs out first and #ce("BaCl2") is in excess:
 
   #ans[Limiting reactant: AgF] #h(1em) #ans[Theoretical yield: 3.77 g #ce("BaF2")]
 + To find the leftover, figure out how much #ce("BaCl2") actually gets used up by all the AgF:
   $ #xq("5.45", "g AgF") times (#q("1", "mol AgF"))/(#xq("126.87", "g AgF")) times (#q("1", "mol BaCl2"))/(#xq("2", "mol AgF")) times (#q("208.23", "g BaCl2"))/(#xq("1", "mol BaCl2")) = #q("4.47", "g BaCl2 used") $
 + So the amount left over is 7.10 g − 4.47 g = #ans[2.63 g #ce("BaCl2") in excess]
 
-#fig("figures/limiting-bars.svg", [How much barium fluoride each reactant could make by itself. AgF makes less, so it's the limiting reactant], width: 82%) <fig4-limiting>
-
-=== Theoretical, Actual and Percent Yield
+=== Percent Yield
 
 - *Theoretical yield* - the most product you could possibly make, calculated from the limiting reactant (what we just did!)
 - *Actual yield* - how much product you really get in the lab (you weigh it)
@@ -462,10 +460,6 @@ Usually the actual yield is less than the theoretical yield. Some product sticks
 
 + The theoretical yield (from the limiting reactant) is 3.77 g, and the actual yield is 3.12 g
 + $ "percent yield" = (3.12 #x("g")) / (3.77 #x("g")) times 100% = #ans[82.8%] $
-
-@fig4-yield shows the two yields next to each other.
-
-#fig("figures/yield.svg", [Actual vs. theoretical yield for the barium fluoride example. Actual divided by theoretical, times 100, is the percent yield], width: 82%) <fig4-yield>
 
 If your percent yield comes out *over* 100%, something went wrong. Usually the product is still wet or has impurities mixed in (that extra mass isn't product), or there was a measurement or math mistake.
 
@@ -543,7 +537,7 @@ Two things make this work. First, the precipitate has to be really insoluble, so
 + $ #xq("0.6168", "g BaSO4") times (#q("1", "mol BaSO4"))/(#xq("233.43", "g BaSO4")) times (#q("1", "mol MgSO4"))/(#xq("1", "mol BaSO4")) times (#q("120.37", "g MgSO4"))/(#xq("1", "mol MgSO4")) = #q("0.3181", "g MgSO4") $
 + $ "percent MgSO"_4 = (0.3181 #x("g")) / (0.4550 #x("g")) times 100% = #ans[69.91% #ce("MgSO4")] $
 
-=== Combustion Analysis
+==== Combustion Analysis
 
 In *combustion analysis*, you burn a sample in excess oxygen and trap the #ce("CO2") and #ce("H2O") that come out. All the carbon ends up in the #ce("CO2") and all the hydrogen ends up in the #ce("H2O"), so weighing them tells you how much C and H were in the sample.
 
@@ -563,10 +557,6 @@ The apparatus in @fig4-comb has two traps. Each one is weighed before and after,
   $ #xq("0.00161", "g H2O") times (#q("1", "mol H2O"))/(#xq("18.02", "g H2O")) times (#q("2", "mol H"))/(#xq("1", "mol H2O")) = #q($1.79 times 10^(-4)$, "mol H") $
 + Divide both by the smaller one. C = 1 and H = 1.79 × 10#super[−4] / 8.95 × 10#super[−5] = 2.00, so the ratio is 1 C : 2 H and the #ans[empirical formula is #ce("CH2")]
 + Check: 8.95 × 10#super[−5] mol C × 12.01 = 0.00107 g C, and 1.79 × 10#super[−4] mol H × 1.008 = 0.000180 g H. Together that's 0.00125 g, which matches the 0.00126 g sample, so there's no oxygen in it. If the C and H had added up to less than the sample, the missing mass would have been oxygen (we can't measure it directly, because we added oxygen ourselves)
-
-The whole calculation is mapped out in @fig4-combmath.
-
-#fig("figures/combustion-math.svg", [Combustion analysis math. Each product's mass turns into moles of one element, and the mole ratio of the elements gives the empirical formula], width: 92%, placement: none) <fig4-combmath>
 
 #heading(level: 2, numbering: none)[Chapter 4 Summary] <summary4>
 
