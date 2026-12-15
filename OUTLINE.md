@@ -20,7 +20,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 | 8 | Advanced Theories of Covalent Bonding | done | |
 | 9 | Gases | done | |
 | 10 | Liquids and Solids | done | |
-| 11 | Solutions and Colloids | not started | |
+| 11 | Solutions and Colloids | done | |
 | 12 | Kinetics | not started | |
 | 13 | Fundamental Equilibrium Concepts | done | |
 | 14 | Acid-Base Equilibria | done | ap-ch8 p01-p57, ap-ch4 p32-p35 |
@@ -120,7 +120,7 @@ Written in the CS 225 style, with colored figures and numbered tables. No AP not
 - 10.5 The Solid State of Matter
 - 10.6 Lattice Structures in Crystalline Solids
 
-### 11. Solutions and Colloids (not started)
+### 11. Solutions and Colloids (done)
 
 - 11.1 The Dissolution Process
 - 11.2 Electrolytes
