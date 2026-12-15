@@ -27,7 +27,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 | 15 | Equilibria of Other Reaction Classes | done | ap-ch8 p01 (Lewis definition) |
 | 16 | Thermodynamics | done | |
 | 17 | Electrochemistry | done | ap-ch4 p26-p30 (balancing in acid and base) |
-| 18 | Representative Metals, Metalloids, and Nonmetals | not started | |
+| 18 | Representative Metals, Metalloids, and Nonmetals | done | |
 | 19 | Transition Metals and Coordination Chemistry | not started | |
 | 20 | Organic Chemistry | not started | ap-ch8 p46 (carboxylic acids) |
 | 21 | Nuclear Chemistry | not started | |
@@ -190,7 +190,7 @@ Written in the CS 225 style, with colored figures and numbered tables. `chapters
 - 17.6 Corrosion
 - 17.7 Electrolysis
 
-### 18. Representative Metals, Metalloids, and Nonmetals (not started)
+### 18. Representative Metals, Metalloids, and Nonmetals (done)
 
 - 18.1 Periodicity
 - 18.2 Occurrence and Preparation of the Representative Metals
