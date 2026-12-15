@@ -2,6 +2,8 @@
 
 General chemistry notes via the OpenStax Chemistry 2e textbook, written in Typst and compiled to PDF.
 
+See [OUTLINE.md](OUTLINE.md) for the chapter plan: every chapter and section, what's done, and which AP Chem notebook pages feed each one.
+
 ## Layout
 
 - `template.typ`: the book's look, the same plain setup as my CS 225 notes (US letter, 1 inch margins, New Computer Modern 11pt, numbered headings, bold "Figure 4.1:" captions, tables numbered on their own as "Table 4.1:" with the caption on top, bold blue references to both). It keeps the figures' colors in the text too: green boxed answers, red strike-through on cancelled units and soft blue table headers. It also has the chemistry helpers: `ce()` for formulas, `x()` for struck-out units, `rxn()` for a centered equation and `ans()` for a boxed answer
