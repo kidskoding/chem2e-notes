@@ -23,3 +23,4 @@
 #include "chapters/ch18/ch18.typ"
 #include "chapters/ch19/ch19.typ"
 #include "chapters/ch20/ch20.typ"
+#include "chapters/ch21/ch21.typ"

@@ -30,7 +30,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 | 18 | Representative Metals, Metalloids, and Nonmetals | done | |
 | 19 | Transition Metals and Coordination Chemistry | done | |
 | 20 | Organic Chemistry | done | ap-ch8 p46 (carboxylic acids) |
-| 21 | Nuclear Chemistry | not started | |
+| 21 | Nuclear Chemistry | done | |
 
 ## Chapters
 
@@ -220,7 +220,9 @@ Written in the CS 225 style, with colored figures and numbered tables. The AP Un
 - 20.3 Aldehydes, Ketones, Carboxylic Acids, and Esters (ap-ch8 p46: carboxylic acids, briefly)
 - 20.4 Amines and Amides
 
-### 21. Nuclear Chemistry (not started)
+### 21. Nuclear Chemistry (done)
+
+Written in the CS 225 style, with colored figures and numbered tables. None of the AP notes cover nuclear chemistry, so this chapter follows OpenStax only. `chapters/ch21/`.
 
 - 21.1 Nuclear Structure and Stability
 - 21.2 Nuclear Equations
