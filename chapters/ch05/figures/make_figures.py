@@ -279,22 +279,6 @@ def fig_exo_endo():
     save(fig, "exo-endo")
 
 
-def fig_qmcdt():
-    fig, ax = canvas(6.6, 2.4, (0, 14), (0, 5.4))
-    parts = [("q", 1.6, RED, "heat added or\nremoved (J)"), ("=", 3.6, INK, None),
-             ("m", 5.2, BLUE, "mass of the\nsample (g)"), ("×", 6.55, INK, None),
-             ("c", 7.9, GREEN, "specific heat\nJ/(g·°C)"), ("×", 9.25, INK, None),
-             ("ΔT", 11.2, VIOLET, "T(final) − T(initial)\nin °C")]
-    for t, x, col, lab in parts:
-        ax.text(x, 2.2, t, ha="center", va="center", fontsize=30, color=col, fontstyle="italic" if t in "qmc" else "normal")
-        if lab:
-            ax.text(x, 4.65, lab, ha="center", va="center", fontsize=8.8, color=col, linespacing=1.2)
-            arrow(ax, x, 4.0, x, 3.05, color=col, lw=1.1, ms=10)
-    ax.text(7.0, 0.35, "ΔT > 0 means it warmed up (q > 0).  ΔT < 0 means it cooled down (q < 0).",
-            ha="center", fontsize=8.6, color=MUTED)
-    save(fig, "qmcdt")
-
-
 SPEC = [("water (l)", 4.184, BLUE), ("aluminum", 0.897, "#8f99a8"), ("iron", 0.449, "#7a5c4e"),
         ("copper", 0.385, ORANGE), ("silver", 0.235, "#b8bcc6"), ("lead", 0.129, "#5b6170")]
 
@@ -312,26 +296,6 @@ def fig_specific_heat():
     plot_style(ax)
     ax.grid(axis="y", visible=False)
     save(fig, "specific-heat")
-
-
-def fig_metal_id():
-    fig, ax = canvas(6.8, 2.2, (0, 14.2), (-2.7, 2.6))
-    x = lambda c: 0.6 + c * 13.0
-    ax.plot([x(0.1), x(1.0)], [0, 0], color=INK, lw=1.2)
-    for t in (0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0):
-        ax.plot([x(t)] * 2, [-0.1, 0.1], color=INK, lw=1)
-        ax.text(x(t), -0.35, f"{t:.1f}", ha="center", va="top", fontsize=8, color=MUTED)
-    marks = [("lead, gold\n0.129", 0.129, 1), ("silver\n0.235", 0.235, 1), ("copper\n0.385", 0.385, 1),
-             ("iron\n0.449", 0.449, -1), ("aluminum\n0.897", 0.897, -1)]
-    for lab, c, side in marks:
-        ax.plot([x(c)], [0], "o", ms=7, color=MUTED, mec="white", mew=1, zorder=4)
-        ax.text(x(c), 0.35 if side > 0 else -1.0, lab, ha="center", va="bottom" if side > 0 else "top",
-                fontsize=8.2, linespacing=1.15)
-    ax.plot([x(0.900)], [0], "D", ms=8, color=ORANGE, mec=INK, mew=0.8, zorder=5)
-    ax.annotate("measured: 0.900", xy=(x(0.900), 0.12), xytext=(x(0.70), 1.85), fontsize=9, color=ORANGE,
-                fontweight="bold", ha="center", arrowprops=dict(arrowstyle="-|>", color=ORANGE, lw=1.1))
-    ax.text(x(0.55), -2.05, "specific heat, J/(g·°C)", ha="center", va="top", fontsize=8.8, color=MUTED)
-    save(fig, "metal-id")
 
 
 # ---------------------------------------------------------------- 5.2
@@ -416,20 +380,6 @@ def fig_cu_water():
     save(fig, "cu-water")
 
 
-def fig_heat_balance():
-    fig, ax = canvas(6.0, 2.6, (0, 13), (-3.6, 3.6))
-    ax.plot([0.5, 12.5], [0, 0], color=INK, lw=1.2)
-    ax.add_patch(Rectangle((1.9, -2.8), 3.0, 2.8, facecolor=ORANGE, edgecolor=INK, lw=1))
-    ax.add_patch(Rectangle((5.7, 0), 3.0, 2.8, facecolor=BLUE, edgecolor=INK, lw=1))
-    ax.text(3.4, -1.4, "q(copper)\n−28.2 kJ", ha="center", va="center", fontsize=8.6, color="white", fontweight="bold")
-    ax.text(7.2, 1.4, "q(water)\n+28.2 kJ", ha="center", va="center", fontsize=8.6, color="white", fontweight="bold")
-    ax.text(3.4, 0.35, "lost heat", ha="center", fontsize=8.6, color=MUTED)
-    ax.text(7.2, -0.6, "gained heat", ha="center", fontsize=8.6, color=MUTED)
-    ax.text(10.6, 0.35, "sum = 0", ha="center", fontsize=11, fontweight="bold", color=GREEN)
-    ax.text(10.6, -0.55, "no heat escapes", ha="center", fontsize=8.4, color=MUTED)
-    save(fig, "heat-balance")
-
-
 def fig_neutral_temp():
     fig, ax = plt.subplots(figsize=(6.0, 2.9))
     ts = [i * 0.02 for i in range(0, 401)]
@@ -457,25 +407,6 @@ def fig_neutral_temp():
 
 
 # ---------------------------------------------------------------- 5.3
-
-def fig_q_w_signs():
-    fig, ax = canvas(6.6, 3.2, (0, 14), (-0.6, 6.4))
-    ax.add_patch(FancyBboxPatch((4.6, 1.4), 4.8, 3.2, boxstyle="round,pad=0.05,rounding_size=0.25",
-                                facecolor=SOFT_GRAY, edgecolor=INK, lw=1.5))
-    ax.text(7.0, 3.35, "system", ha="center", va="center", fontsize=11, fontweight="bold")
-    ax.text(7.0, 2.55, "ΔU = q + w", ha="center", va="center", fontsize=11, color=VIOLET)
-    arrow(ax, 0.9, 4.0, 4.4, 4.0, color=RED, lw=2, ms=14)
-    ax.text(2.65, 4.4, "heat in: q > 0", ha="center", fontsize=9, color=RED)
-    arrow(ax, 0.9, 2.0, 4.4, 2.0, color=GREEN, lw=2, ms=14)
-    ax.text(2.65, 1.45, "work done on the\nsystem: w > 0", ha="center", va="top", fontsize=9, color=GREEN, linespacing=1.2)
-    arrow(ax, 9.6, 4.0, 13.1, 4.0, color=RED, lw=2, ms=14, ls="--")
-    ax.text(11.35, 4.4, "heat out: q < 0", ha="center", fontsize=9, color=RED)
-    arrow(ax, 9.6, 2.0, 13.1, 2.0, color=GREEN, lw=2, ms=14, ls="--")
-    ax.text(11.35, 1.45, "work done by the\nsystem: w < 0", ha="center", va="top", fontsize=9, color=GREEN, linespacing=1.2)
-    ax.text(7.0, 5.6, "Anything coming IN is positive, anything going OUT is negative", ha="center",
-            fontsize=9.2, color=INK)
-    save(fig, "q-w-signs")
-
 
 def fig_piston():
     fig, ax = canvas(6.4, 3.3, (0, 14), (-0.9, 7.0))
@@ -605,29 +536,6 @@ def fig_hess_co():
     save(fig, "hess-co")
 
 
-def fig_hess_no2():
-    fig, ax = canvas(6.4, 3.0, (0, 14), (-0.6, 6.2))
-    sc = 4.6 / 180.5
-    y0, y1, y2 = 0.4, 0.4 + 180.5 * sc, 0.4 + 66.4 * sc
-    ax.annotate("", xy=(0.5, 6.0), xytext=(0.5, -0.2), arrowprops=dict(arrowstyle="-|>", color=INK, lw=1.2))
-    ax.text(0.2, 2.9, "enthalpy, H", rotation=90, ha="center", va="center", fontsize=9)
-    level(ax, 1.3, 5.3, y0, "", lw=2.6)
-    ax.text(3.3, y0 - 0.25, "N₂(g) + 2O₂(g)", ha="center", va="top", fontsize=9.3)
-    level(ax, 4.6, 8.6, y1, "", lw=2.6)
-    ax.text(6.6, y1 + 0.2, "2NO(g) + O₂(g)", ha="center", va="bottom", fontsize=9.3)
-    level(ax, 8.6, 12.6, y2, "", lw=2.6)
-    ax.text(10.6, y2 - 0.25, "2NO₂(g)", ha="center", va="top", fontsize=9.3)
-    arrow(ax, 4.95, y0 + 0.05, 4.95, y1 - 0.05, color=BLUE, lw=2.2, ms=15)
-    ax.text(4.7, (y0 + y1) / 2 + 0.6, "+180.5 kJ", ha="right", va="center", fontsize=9, color=BLUE)
-    arrow(ax, 8.6, y1 - 0.05, 8.6, y2 + 0.05, color=ORANGE, lw=2.2, ms=15)
-    ax.text(8.85, (y1 + y2) / 2 + 0.3, "−114.1 kJ", ha="left", va="center", fontsize=9, color=ORANGE)
-    ax.plot([5.3, 12.6], [y0, y0], color=MUTED, lw=0.7, ls=":")
-    arrow(ax, 12.2, y0 + 0.05, 12.2, y2 - 0.05, color=VIOLET, lw=2.2, ms=15)
-    ax.text(12.45, (y0 + y2) / 2, "net:\n+66.4 kJ", ha="left", va="center", fontsize=9, color=VIOLET,
-            fontweight="bold", linespacing=1.2)
-    save(fig, "hess-no2")
-
-
 def fig_formation_path():
     fig, ax = canvas(7.0, 4.0, (0, 15), (-1.0, 8.4))
     sc = 7.0 / 1644.4
@@ -672,9 +580,9 @@ def fig_fuels():
     save(fig, "fuels")
 
 
-ALL = [fig_ke_pe, fig_thermal, fig_heat_flow, fig_exo_endo, fig_qmcdt, fig_specific_heat, fig_metal_id,
-       fig_coffee_cup, fig_bomb, fig_cu_water, fig_heat_balance, fig_neutral_temp, fig_q_w_signs, fig_piston,
-       fig_state_function, fig_enthalpy_levels, fig_manipulate, fig_stoich_map, fig_hess_co, fig_hess_no2,
+ALL = [fig_ke_pe, fig_thermal, fig_heat_flow, fig_exo_endo, fig_specific_heat,
+       fig_coffee_cup, fig_bomb, fig_cu_water, fig_neutral_temp, fig_piston,
+       fig_state_function, fig_enthalpy_levels, fig_manipulate, fig_stoich_map, fig_hess_co,
        fig_formation_path, fig_fuels]
 
 if __name__ == "__main__":

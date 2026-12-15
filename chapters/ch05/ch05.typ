@@ -20,6 +20,8 @@ The chapter has three parts. First we figure out what energy and heat actually a
 
 == Energy Basics
 
+=== Energy
+
 - *Energy* - the capacity to supply heat or do work
 - *Work (w)* - moving matter against a force that opposes it, like lifting a box against gravity or a gas pushing a piston up
 - *Heat (q)* - energy that moves from one thing to another because they're at different temperatures
@@ -32,7 +34,7 @@ Energy can change from one form to another, but it's never created or destroyed.
 
 Chemistry works the same way. The *chemical energy* in a substance is potential energy stored in how its atoms are arranged and bonded. When gasoline burns, the arrangement of the atoms in #ce("CO2") and #ce("H2O") has a lot less potential energy than gasoline and #ce("O2") did, and the difference comes out as heat and work that moves the car.
 
-=== Energy Units
+==== Energy Units
 
 The SI unit of energy is the *joule (J)*. One joule is $1 "kg" dot "m"^2 \/ "s"^2$, which is about the energy it takes to lift a small apple 1 meter. That's tiny for chemistry, so we usually use kilojoules (kJ).
 
@@ -51,7 +53,7 @@ The older unit is the *calorie (cal)*. It was originally the heat needed to rais
   caption: [Energy units. The food Calorie is 1000 times bigger than the calorie, which is why the capital C matters],
 ) <tab5-units>
 
-=== Thermal Energy, Temperature and Heat
+=== Thermal Energy, Temperature, and Heat
 
 - *Thermal energy* - the kinetic energy of all the atoms and molecules in a sample, moving around randomly
 - *Temperature* - a measure of the *average* kinetic energy of those particles. Hotter means the particles are moving faster on average
@@ -77,7 +79,7 @@ Notice in @fig5-exoendo that the arrows point out of the system for exothermic a
 
 The sign is always from the system's point of view. This trips a lot of people up! A reaction that makes the beaker feel hot has a *negative* q, because the reaction (the system) lost that heat to the beaker.
 
-=== Heat Capacity and Specific Heat
+==== Heat Capacity and Specific Heat
 
 Different things warm up by different amounts when you add the same heat. A metal spoon in a hot pan gets hot fast, but the water in the pan takes forever.
 
@@ -104,9 +106,7 @@ To find the heat that goes into (or out of) a sample, we use
 
 $ q = m c Delta T $
 
-where $Delta T = T_"final" - T_"initial"$. Each piece of this is labeled in @fig5-qmcdt. If the sample warms up, $Delta T$ is positive and q is positive (heat went in). If it cools down, both are negative (heat came out). Always do final minus initial, even if it gives you a negative number.
-
-#fig("figures/qmcdt.svg", [The heat equation. q is the heat in joules, m is the mass in grams, c is the specific heat and ΔT is final minus initial temperature], width: 80%) <fig5-qmcdt>
+where $Delta T = T_"final" - T_"initial"$. If the sample warms up, $Delta T$ is positive and q is positive (heat went in). If it cools down, both are negative (heat came out). Always do final minus initial, even if it gives you a negative number.
 
 Since $q = m c Delta T$, for the same heat and the same mass, a small c means a big temperature change. In @fig5-spech, I put the same 1000 J into 100 g of each substance. The water only warms up 2.4 °C, but the lead jumps up 77.5 °C! That's why a metal pan handle can burn you while the water in the pan is still cool, and why towns next to the ocean don't swing between hot and cold as much as towns in the desert. The water soaks up a ton of heat without changing temperature much.
 
@@ -142,9 +142,7 @@ We can also flip the equation around to find c, and that lets us figure out what
 + Change kJ to J, since c is in joules: 6.64 kJ = 6640 J. $Delta T$ = 43.6 °C − 22.4 °C = 21.2 °C
 + Solve $q = m c Delta T$ for c:
   $ c = q / (m Delta T) = (#q("6640", "J"))/((#q("348", "g")) (#q("21.2", "°C"))) = 0.900 "J"/("g" dot "°C") $
-+ Compare with @tab5-spec. As shown in @fig5-metalid, 0.900 is right next to aluminum (0.897), and nothing else is even close, so the metal is #ans[aluminum]
-
-#fig("figures/metal-id.svg", [Identifying a metal from its specific heat. The measured value of 0.900 #shu lands right next to aluminum], width: 85%) <fig5-metalid>
++ Compare with @tab5-spec. 0.900 is right next to aluminum (0.897), and nothing else is even close, so the metal is #ans[aluminum]
 
 == Calorimetry
 
@@ -168,11 +166,9 @@ Say you drop a hot piece of copper into some cold water. The copper cools down a
   $ -28230 "J" = (248 "g") (0.385 "J"/("g" dot "°C")) (39.9 "°C" - T_i) $
 + $248 times 0.385 = 95.48$, so $39.9 - T_i = -28230 \/ 95.48 = -295.7$, and $T_i = 39.9 + 295.7 =$ #ans[336 °C]
 
-@fig5-cuwater shows how lopsided this is. The copper dropped almost 300 degrees, but the water only went up 17.3 degrees, even though the heat was the same. The water has a bigger mass *and* about 11 times the specific heat. @fig5-balance shows the two q's side by side. One is negative, one is positive, and they add up to zero.
+@fig5-cuwater shows how lopsided this is. The copper dropped almost 300 degrees, but the water only went up 17.3 degrees, even though the heat was the same. The water has a bigger mass *and* about 11 times the specific heat. The two q's are the same size, but one is negative, one is positive, and they add up to zero.
 
 #fig("figures/cu-water.svg", [Hot copper dropped into cold water. Both end at 39.9 °C. The copper's temperature changes way more because copper has a much smaller specific heat and less mass than the water], width: 82%) <fig5-cuwater>
-
-#fig("figures/heat-balance.svg", [The heat lost by the copper and the heat gained by the water are the same size with opposite signs, so they add to zero], width: 62%) <fig5-balance>
 
 Sometimes the final temperature is the unknown instead. Then both $Delta T$'s have the same unknown in them, and you solve for it with algebra.
 
@@ -269,7 +265,7 @@ $ #xq("250", "Cal") times (#q("4.184", "kJ"))/(#xq("1", "Cal")) = #ans[$1.05 tim
 
 == Enthalpy
 
-=== The First Law of Thermodynamics
+==== The First Law of Thermodynamics
 
 - *Thermodynamics* - the study of energy and how it changes form, including heat and work
 - *Internal energy (U)* - the total of all the kinetic and potential energy of all the particles in the system. We can't measure U directly, but we can measure how much it *changes* ($Delta U$)
@@ -279,9 +275,7 @@ There are only two ways the internal energy of a system can change: heat goes in
 
 $ Delta U = q + w $
 
-The signs are all about which way the energy goes, and they're laid out in @fig5-signs. Energy coming *into* the system is positive and energy going *out* is negative. That's true for both heat and work. All the sign rules are in @tab5-signs.
-
-#fig("figures/q-w-signs.svg", [Signs for heat and work. Anything that adds energy to the system is positive, and anything that takes energy away is negative], width: 85%) <fig5-signs>
+The signs are all about which way the energy goes. Energy coming *into* the system is positive and energy going *out* is negative. That's true for both heat and work. All the sign rules are in @tab5-signs.
 
 #figure(
   table(
@@ -316,7 +310,7 @@ The minus sign is there so that an expanding gas ($Delta V > 0$) gives a negativ
 
 The gas took in 650 J but spent 304 J of it pushing the piston, so only 346 J actually stayed in the system.
 
-=== State Functions
+==== State Functions
 
 A *state function* is a property that only depends on the current state of the system (its temperature, pressure, amount and so on), not on how it got there. U, H, T, P and V are all state functions. Heat (q) and work (w) are *not*. They depend on the path.
 
@@ -326,7 +320,7 @@ Think about hiking up a mountain. In @fig5-state, there are two trails from the 
 
 This is super important for the rest of the chapter. Since $Delta H$ is a state function, it doesn't matter what steps a reaction goes through. Only the start and the end matter. That's why Hess's law works.
 
-=== What Is Enthalpy?
+==== What Is Enthalpy?
 
 Most reactions we run happen in an open container, at the constant pressure of the air. For that, chemists use a quantity called *enthalpy (H)*:
 
@@ -347,7 +341,7 @@ The easiest way to see this is with an *enthalpy diagram*, like in @fig5-levels.
 
 A bomb calorimeter works at constant *volume*, not constant pressure, so it really measures $Delta U$, not $Delta H$. The difference is just the $P Delta V$ part, and it's tiny unless the moles of gas change a lot. For glucose burning (6 #ce("O2") in, 6 #ce("CO2") out) the moles of gas don't change at all, so $Delta U$ and $Delta H$ are basically the same.
 
-=== Thermochemical Equations
+==== Thermochemical Equations
 
 A *thermochemical equation* is a balanced equation with its $Delta H$ written next to it:
 
@@ -376,7 +370,7 @@ Rules 3 and 4 are shown in @fig5-manip using water. Making 1 mol of liquid water
 
 It's positive, which makes sense, because splitting water apart takes a lot of energy (that's why you need electricity to do it).
 
-=== Using ΔH in Stoichiometry
+==== Using ΔH in Stoichiometry
 
 $Delta H$ from a thermochemical equation works just like a mole ratio from Chapter 4. Burning 1 mol of #ce("CH4") gives off 890.8 kJ, so "−890.8 kJ per 1 mol #ce("CH4")" is a conversion factor. The path is drawn in @fig5-stoich: grams to moles like always, then moles to kJ using $Delta H$.
 
@@ -433,6 +427,41 @@ Per mole, isooctane gives off the most by far, but that's mostly because one mol
 
 #fig("figures/fuels.svg", [Heat given off per gram of fuel, from the enthalpies of combustion in @tab5-comb (and glucose from its enthalpy of formation)], width: 82%) <fig5-fuels>
 
+=== Standard Enthalpy of Formation
+
+- *Standard enthalpy of formation* ($#dHf$) - the enthalpy change when *1 mole* of a compound forms from its elements, with everything in its standard state
+- The $#dHf$ of an *element in its standard state* is *zero* (like #ce("O2(g)"), #ce("H2(g)"), #ce("N2(g)"), C(s) as graphite and Na(s)). It makes sense, since it takes nothing to make an element out of itself
+
+A formation equation always makes exactly 1 mole of product, so it often needs fractions. Some values are in @tab5-form.
+
+*Ex.* Write the formation equations for ethanol (#ce("C2H5OH(l)")) and nitrogen dioxide (#ce("NO2(g)")).
+
+*Solution*
+
++ Ethanol is made of C, H and O, so start from C(s), #ce("H2(g)") and #ce("O2(g)"). 1 mol of #ce("C2H5OH") needs 2 C, 6 H (3 #ce("H2")) and 1 O (1/2 #ce("O2")):
+  #align(center, ans(ce("2C(s) + 3H2(g) + 1/2O2(g) -> C2H5OH(l)")))
+  $#dHf = -277.6$ kJ/mol
++ #ce("NO2") needs 1 N (1/2 #ce("N2")) and 2 O (1 #ce("O2")):
+  #align(center, ans(ce("1/2N2(g) + O2(g) -> NO2(g)")))
+  $#dHf = +33.2$ kJ/mol
+
+#figure(
+  table(
+    columns: (1fr, auto, 1fr, auto),
+    align: (left, right, left, right),
+    [*Substance*], [*$#dHf$ (kJ/mol)*], [*Substance*], [*$#dHf$ (kJ/mol)*],
+    [C(s), #ce("O2(g)"), #ce("H2(g)"), #ce("N2(g)")], [0], [#ce("NO(g)")], [+90.25],
+    [#ce("CO(g)")], [−110.5], [#ce("NO2(g)")], [+33.2],
+    [#ce("CO2(g)")], [−393.5], [#ce("NH3(g)")], [−45.9],
+    [#ce("H2O(l)")], [−285.8], [#ce("C2H2(g)")], [+227.4],
+    [#ce("H2O(g)")], [−241.8], [#ce("C2H5OH(l)")], [−277.6],
+    [#ce("NaCl(s)")], [−411.2], [#ce("C6H12O6(s)") (glucose)], [−1273.3],
+  ),
+  caption: [Standard enthalpies of formation at 25 °C (from Chemistry 2e). Elements in their standard states are zero],
+) <tab5-form>
+
+The two water values in @tab5-form differ by 44.0 kJ. That's the heat given off when 1 mol of water vapor condenses into liquid, which is why rule 2 of thermochemical equations says the states matter.
+
 === Hess's Law
 
 - *Hess's law* - if a reaction can be written as the sum of two or more steps, its $Delta H$ is the sum of the $Delta H$'s of the steps
@@ -483,9 +512,9 @@ These are the steps I use for Hess's law problems:
   #rxn("N2(g) + 2O2(g) -> 2NO2(g)")
 + $Delta H = +180.5 + (-114.1) =$ #ans[+66.4 kJ]
 
-@fig5-hessno2 shows this one. The first step goes way up, the second comes partway down, and the overall reaction ends up 66.4 kJ higher than it started, so it's endothermic.
+The first step goes way up, the second comes partway down, and the overall reaction ends up 66.4 kJ higher than it started, so it's endothermic.
 
-#fig("figures/hess-no2.svg", [Hess's law for nitrogen dioxide. The two steps (up 180.5 kJ, then down 114.1 kJ) add up to the overall +66.4 kJ], width: 80%) <fig5-hessno2>
+Notice the #ce("NO2") value in @tab5-form is exactly half of the +66.4 kJ we got from Hess's law for making 2 mol of #ce("NO2"). Same reaction, same answer.
 
 *Ex.* Acetylene (#ce("C2H2")) is the gas in welding torches. Find $Delta H$ for making it from its elements,
 
@@ -517,44 +546,7 @@ using the combustion reactions in @tab5-comb.
 
 The accepted value is +227.4 kJ/mol. The 0.9 kJ difference is just rounding in the measured combustion values.
 
-=== Standard Enthalpy of Formation
-
-- *Standard enthalpy of formation* ($#dHf$) - the enthalpy change when *1 mole* of a compound forms from its elements, with everything in its standard state
-- The $#dHf$ of an *element in its standard state* is *zero* (like #ce("O2(g)"), #ce("H2(g)"), #ce("N2(g)"), C(s) as graphite and Na(s)). It makes sense, since it takes nothing to make an element out of itself
-
-A formation equation always makes exactly 1 mole of product, so it often needs fractions. Some values are in @tab5-form.
-
-*Ex.* Write the formation equations for ethanol (#ce("C2H5OH(l)")) and nitrogen dioxide (#ce("NO2(g)")).
-
-*Solution*
-
-+ Ethanol is made of C, H and O, so start from C(s), #ce("H2(g)") and #ce("O2(g)"). 1 mol of #ce("C2H5OH") needs 2 C, 6 H (3 #ce("H2")) and 1 O (1/2 #ce("O2")):
-  #align(center, ans(ce("2C(s) + 3H2(g) + 1/2O2(g) -> C2H5OH(l)")))
-  $#dHf = -277.6$ kJ/mol
-+ #ce("NO2") needs 1 N (1/2 #ce("N2")) and 2 O (1 #ce("O2")):
-  #align(center, ans(ce("1/2N2(g) + O2(g) -> NO2(g)")))
-  $#dHf = +33.2$ kJ/mol
-
-Notice the #ce("NO2") value is exactly half of the +66.4 kJ we got from Hess's law for making 2 mol of #ce("NO2"). Same reaction, same answer.
-
-#figure(
-  table(
-    columns: (1fr, auto, 1fr, auto),
-    align: (left, right, left, right),
-    [*Substance*], [*$#dHf$ (kJ/mol)*], [*Substance*], [*$#dHf$ (kJ/mol)*],
-    [C(s), #ce("O2(g)"), #ce("H2(g)"), #ce("N2(g)")], [0], [#ce("NO(g)")], [+90.25],
-    [#ce("CO(g)")], [−110.5], [#ce("NO2(g)")], [+33.2],
-    [#ce("CO2(g)")], [−393.5], [#ce("NH3(g)")], [−45.9],
-    [#ce("H2O(l)")], [−285.8], [#ce("C2H2(g)")], [+227.4],
-    [#ce("H2O(g)")], [−241.8], [#ce("C2H5OH(l)")], [−277.6],
-    [#ce("NaCl(s)")], [−411.2], [#ce("C6H12O6(s)") (glucose)], [−1273.3],
-  ),
-  caption: [Standard enthalpies of formation at 25 °C (from Chemistry 2e). Elements in their standard states are zero],
-) <tab5-form>
-
-The two water values in @tab5-form differ by 44.0 kJ. That's the heat given off when 1 mol of water vapor condenses into liquid, which is why rule 2 of thermochemical equations says the states matter.
-
-=== Enthalpy of Reaction from Enthalpies of Formation
+==== Enthalpy of Reaction from Enthalpies of Formation
 
 This is the shortcut that makes the formation table so useful. With it, you can find $Delta H$ for basically any reaction without setting up Hess's law by hand:
 
