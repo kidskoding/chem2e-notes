@@ -22,7 +22,7 @@ A *chemical equation* is a way to show a chemical reaction using formulas instea
 
 The arrow shows the transformation that occurs between the reactants and products. In parentheses after each formula, we write the state of matter: (s) for solid, (l) for liquid, (g) for gas and (aq) for dissolved in water ("aqueous").
 
-To understand this better, let's use a concrete example: methane (natural gas) burning in oxygen. In @fig4-anatomy, I labeled every part of this equation.
+Let's use methane (natural gas) burning in oxygen as the example. In @fig4-anatomy, I labeled every part of this equation.
 
 #fig("figures/anatomy.svg", [The parts of a chemical equation for methane burning in oxygen. Coefficients count units, subscripts count atoms in one unit, and the state symbol is the phase of each substance], width: 92%) <fig4-anatomy>
 
@@ -145,7 +145,7 @@ There are a ton of reactions out there, so it helps to sort them. This chapter u
 - *Soluble* - a lot of it dissolves
 - *Insoluble* - barely any of it dissolves ("insoluble" doesn't literally mean zero, just very little)
 
-So why does a precipitate form at all? When an ionic compound dissolves, water molecules surround each ion and pull it away from the crystal. Some ion pairs (like #ce("Ag^+") and #ce("Cl^-")) attract each other so strongly that water can't keep them apart. The second they meet in solution, they stick together and fall out as a solid. That's exactly what happened in @fig4-ionic.
+A precipitate forms because of how ions dissolve. When an ionic compound dissolves, water molecules surround each ion and pull it away from the crystal. Some ion pairs (like #ce("Ag^+") and #ce("Cl^-")) attract each other so strongly that water can't keep them apart. The second they meet in solution, they stick together and fall out as a solid. That's exactly what happened in @fig4-ionic.
 
 To predict if a precipitate forms, we need the solubility rules in @tab4-solubility. Watch out for the chlorides, bromides and iodides. They're soluble *except* with #ce("Ag^+"), #ce("Hg2^2+") and #ce("Pb^2+"). Also remember that every nitrate is soluble!
 
@@ -249,7 +249,7 @@ Oxidation and reduction always happen together, because the electrons one thing 
 
 #fig("figures/zn-cu.svg", [Zinc giving two electrons to a copper(II) ion. Zinc is oxidized (0 to +2) and copper is reduced (+2 to 0)], width: 85%) <fig4-zncu>
 
-The part that confuses people is that "reduced" means the number goes *down* even though the atom *gained* something. That's because electrons are negative. Adding negative charges makes the number smaller, just like adding −2 to +2 gives 0.
+"Reduced" sounds backwards, since the number goes *down* even though the atom *gained* something. That's because electrons are negative. Adding negative charges makes the number smaller, just like adding −2 to +2 gives 0.
 
 An *oxidation number* is an imaginary "charge" an atom would have if all its bonds were completely ionic. It's a bookkeeping tool that keeps track of where the electrons go. These are the rules for assigning them, in this order:
 
@@ -359,7 +359,7 @@ The coefficients in a balanced equation work like a recipe, but in *moles*. In @
 
 The mole ratio only works with *moles*. You can't put grams into a mole ratio! You always go grams → moles → moles → grams.
 
-Here's why. The coefficients count *particles*, like "2 aluminum atoms for every 3 iodine molecules." Grams don't count particles, because different atoms weigh different amounts. One gram of aluminum and one gram of iodine have a totally different number of atoms in them. A mole is just a counting number, like a dozen, except it's 6.022 × 10#super[23] instead of 12. If a recipe says 2 eggs for every 3 cups of flour, then 2 dozen eggs go with 3 dozen cups. Moles work the exact same way, so the ratio of the coefficients is also the ratio of the moles.
+That's because the coefficients count *particles*, like "2 aluminum atoms for every 3 iodine molecules." Grams don't count particles, because different atoms weigh different amounts. One gram of aluminum and one gram of iodine have a totally different number of atoms in them. A mole is just a counting number, like a dozen, except it's 6.022 × 10#super[23] instead of 12. If a recipe says 2 eggs for every 3 cups of flour, then 2 dozen eggs go with 3 dozen cups. Moles work the exact same way, so the ratio of the coefficients is also the ratio of the moles.
 
 That path is drawn in @fig4-molemap. Whatever the question gives you, convert it to moles first, use the mole ratio to switch substances, and then convert to whatever the question asks for.
 
@@ -414,7 +414,7 @@ In real life, you almost never have the exact amounts the recipe calls for. One 
 - *Limiting reactant* - the reactant that runs out first. It decides (limits) how much product you can make
 - *Excess reactant* - the reactant that's left over when the reaction stops
 
-To understand this better, let's use a concrete example that has nothing to do with chemistry: making sandwiches. As shown in @fig4-sandwich, a sandwich needs 2 slices of bread and 1 slice of cheese. With 10 slices of bread and 3 slices of cheese, I can only make 3 sandwiches, because the cheese runs out first. Cheese is the limiting reactant and bread is in excess (4 slices left over).
+This is easier to see with something that has nothing to do with chemistry: making sandwiches. As shown in @fig4-sandwich, a sandwich needs 2 slices of bread and 1 slice of cheese. With 10 slices of bread and 3 slices of cheese, I can only make 3 sandwiches, because the cheese runs out first. Cheese is the limiting reactant and bread is in excess (4 slices left over).
 
 #fig("figures/sandwich.svg", [Limiting reactants as a sandwich problem. Whatever ingredient runs out first decides how many sandwiches you can make], width: 92%) <fig4-sandwich>
 
@@ -486,7 +486,7 @@ The setup is shown in @fig4-titsetup. You read the buret before and after, and t
 
 #fig("figures/titration-setup.svg", [Titration setup. The buret adds the titrant (known concentration) into the flask with the analyte and the indicator], width: 62%) <fig4-titsetup>
 
-Why does this work? At the equivalence point, the moles of titrant you added match the moles of analyte through the mole ratio. You know the titrant's concentration and how many liters you added, so you know its moles. Then the mole ratio gives you the moles of analyte, and that's the number you were looking for.
+This works because at the equivalence point, the moles of titrant you added match the moles of analyte through the mole ratio. You know the titrant's concentration and how many liters you added, so you know its moles. Then the mole ratio gives you the moles of analyte, and that's the number you were looking for.
 
 Molarity is the main tool here:
 

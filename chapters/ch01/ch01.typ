@@ -43,7 +43,7 @@ Chemists look at the same thing in three different ways, called the *domains* of
 - *Microscopic domain* - the stuff that's way too small to see, even with a normal microscope (atoms and molecules). We have to imagine it or draw it
 - *Symbolic domain* - the language of chemistry, which includes formulas, equations, graphs and drawings (#ce("H2O"), #ce("2H2 + O2 -> 2H2O"))
 
-Let's use water as a concrete example. In @fig1-domains, each column is one phase of water. The top row is what you'd see (macroscopic), the middle row is what the molecules are doing (microscopic), and the bottom row is how we write it (symbolic). Notice that the molecules are the exact same #ce("H2O") molecules in every column. The only thing that changes is how close together they are and how freely they move.
+Water is a good example. In @fig1-domains, each column is one phase of water. The top row is what you'd see (macroscopic), the middle row is what the molecules are doing (microscopic), and the bottom row is how we write it (symbolic). Notice that the molecules are the exact same #ce("H2O") molecules in every column. The only thing that changes is how close together they are and how freely they move.
 
 #fig("figures/domains.svg", [Water in the three domains of chemistry. Ice, liquid water and water vapor look different (macroscopic), but they're made of the same #ce("H2O") molecules (microscopic) and we write them as #ce("H2O") with a different phase label (symbolic)], width: 95%) <fig1-domains>
 
@@ -389,7 +389,7 @@ These are NOT the same thing! A set of measurements can be precise without being
 
 #fig("figures/targets.svg", [Accuracy and precision on a dartboard. Precise means the hits are close together, and accurate means they're close to the center], width: 95%) <fig1-targets>
 
-Here's a real example. A factory has three machines that are supposed to fill bottles of cough syrup with 296 mL each. To test them, you measure five bottles from each machine. The readings in @fig1-dispensers are made up to show the idea, but they're in the same ranges as the example in the textbook.
+Say a factory has three machines that are supposed to fill bottles of cough syrup with 296 mL each. To test them, you measure five bottles from each machine. The readings in @fig1-dispensers are made up, but they're in the same range as the textbook's example.
 
 #fig("figures/dispensers.svg", [Five test fills from each of three cough syrup dispensers (target 296 mL). The readings are illustrative], width: 85%) <fig1-dispensers>
 

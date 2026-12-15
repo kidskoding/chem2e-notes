@@ -19,7 +19,7 @@
 
 In Chapter 4 we met acids and bases as one type of reaction: an #ce("H^+") jumps from one thing to another, and a strong acid plus a strong base makes salt and water. This chapter goes a lot deeper. Most acids and bases are actually *weak*, which means they only partly react with water and sit at an equilibrium. So everything from Chapter 13 (K expressions, ICE tables) comes back here, just with #ce("H^+") as the star.
 
-By the end of this chapter you should be able to find the pH of pretty much anything: a strong acid, a weak base, a salt, a buffer, or a flask halfway through a titration. It looks like a lot of different problems, but they all come down to the same question. *What's actually in the solution, and is it strong or weak?*
+By the end of this chapter you should be able to find the pH of pretty much anything: a strong acid, a weak base, a salt, a buffer, or a flask halfway through a titration. It looks like a lot of different problems, but every one of them starts by asking *what's actually in the solution, and is it strong or weak?*
 
 == Brønsted-Lowry Acids and Bases
 
@@ -45,7 +45,7 @@ Every Brønsted-Lowry reaction has an acid giving an #ce("H^+") to a base. Once 
 - *Conjugate acid (CA)* - what a base turns into after it gains one #ce("H^+")
 - *Conjugate acid-base pair* - two species that differ by exactly one #ce("H^+")
 
-To understand this better, let's use a concrete example: hydrogen fluoride in water.
+Hydrogen fluoride in water is a good example:
 
 #rxn("HF(aq) + H2O(l) <=> H3O^+(aq) + F^-(aq)")
 
@@ -91,7 +91,7 @@ $ K_w = #ce("[H3O^+]") #ce("[OH^-]") = 1.0 times 10^(-14) "at 25 °C" $
 
 In pure water, every #ce("H3O^+") comes with one #ce("OH^-"), so the two concentrations are equal. Calling them both $x$ gives $x^2 = 1.0 times 10^(-14)$, so $x = 1.0 times 10^(-7)$ M. That's the concentration of both in pure water at 25 °C.
 
-$K_w$ is the key to this whole chapter. It's *always* true for any water solution, not just pure water. If you add acid and #ce("[H3O^+]") goes up, then #ce("[OH^-]") has to go down so that the product stays at $1.0 times 10^(-14)$.
+You'll use $K_w$ all over this chapter. It's *always* true for any water solution, not just pure water. If you add acid and #ce("[H3O^+]") goes up, then #ce("[OH^-]") has to go down so that the product stays at $1.0 times 10^(-14)$.
 
 - *Acidic solution* - #ce("[H3O^+]") > #ce("[OH^-]")
 - *Neutral solution* - #ce("[H3O^+]") = #ce("[OH^-]")
@@ -363,7 +363,7 @@ This idea shows up again in buffers and titrations, so remember it!
 
 === Why Some Acids Are Stronger Than Others
 
-Acid strength comes down to one question: once the acid gives away its #ce("H^+"), how happy is the conjugate base that's left? The more stable the conjugate base is, the more willing the acid is to let go of the #ce("H^+"), so the stronger the acid.
+Acid strength depends on how stable the conjugate base is once the acid gives away its #ce("H^+"). The more stable the conjugate base is, the more willing the acid is to let go of the #ce("H^+"), so the stronger the acid.
 
 - *Strong acids* - the conjugate base is really stable. In HCl, the Cl is very electronegative and big, so #ce("Cl^-") holds the negative charge comfortably and never wants the #ce("H^+") back
 - *Strong bases* - the strong bases are ionic hydroxides, so they just release #ce("OH^-"), which is a very strong base. Its conjugate acid (#ce("H2O")) is an extremely weak acid
@@ -492,7 +492,7 @@ A buffer can *NEVER* be made with a strong acid and its conjugate base! HCl and 
 
 === How a Buffer Works
 
-To understand this better, let's use a concrete example: a buffer made of acetic acid (HA) and acetate (#ce("A^-")), shown in the middle of @fig14-buffer-action.
+Take a buffer made of acetic acid (HA) and acetate (#ce("A^-")), shown in the middle of @fig14-buffer-action.
 
 If you add a strong acid, the #ce("A^-") grabs the #ce("H3O^+") and turns into HA:
 
@@ -645,7 +645,7 @@ Before we get into curves, we need to know what's in the flask after an acid and
   caption: [The four types of acid-base reactions. Anything with a strong acid or strong base goes to completion (single arrow)],
 ) <tab14-neutralization>
 
-First, pH will matter whether the reactants are weak or strong. Then, which one is in excess matters. Here's how to find the pH for each case.
+The pH depends first on whether each reactant is weak or strong, and then on which one is in excess. This is how to find the pH for each case.
 
 *Strong acid + strong base.* These react completely, and the net ionic equation is just #ce("H^+") and #ce("OH^-") making water. Meaning that they will always form water.
 
