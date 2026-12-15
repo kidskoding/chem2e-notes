@@ -4,6 +4,8 @@
 #let muted = rgb("#5b6170")
 #let accent = rgb("#2f5d8a")
 #let accent-soft = rgb("#eaf1f8")
+#let accent-dark = rgb("#1f4466")
+#let note-soft = rgb("#f4f5f7")
 #let warn-soft = rgb("#fff4df")
 #let warn-line = rgb("#d99a2b")
 #let answer-line = rgb("#2e7d4f")
@@ -57,26 +59,30 @@
 #let x(s) = text(fill: ink, strike(stroke: 0.75pt + strike-red, offset: -0.32em, ce(s)))
 
 // Centered display line for a chemical equation.
-#let rxn(s) = align(center, block(above: 0.9em, below: 0.9em, text(size: 1.08em, ce(s))))
+#let rxn(s) = align(center, block(above: 1.2em, below: 1.2em, text(size: 1.08em, ce(s))))
 
 // "Term: definition" line.
-#let term(name, body) = block(above: 1.35em, below: 1.35em)[*#name:* #body]
+#let term(name, body) = block(above: 1.8em, below: 1.8em)[#text(weight: "bold", fill: accent-dark)[#name:] #body]
 
 // Starred warning, the "* Make sure to ... *" lines.
 #let warn(body) = block(
-  width: 100%, fill: warn-soft, stroke: (left: 2.5pt + warn-line),
-  inset: (x: 10pt, y: 8pt), radius: (right: 3pt), above: 1em, below: 1em,
+  width: 100%, fill: warn-soft, stroke: (left: 3pt + warn-line),
+  inset: (x: 14pt, y: 11pt), radius: (right: 4pt), above: 1.8em, below: 1.8em,
 )[#text(fill: warn-line, weight: "bold")[✱] #body #text(fill: warn-line, weight: "bold")[✱]]
 
-// Small side box sitting next to a block of text, like the notebook's side legends.
-#let side(main, note, width: 34%) = grid(
-  columns: (1fr, width), column-gutter: 14pt, align: (left + top, left + top),
+// Small legend box sitting next to a block of text, like the notebook's side legends.
+#let side(main, note, width: 34%) = block(above: 1.4em, below: 1.6em, grid(
+  columns: (1fr, width), column-gutter: 20pt, align: (left + top, left + top),
   main,
   block(
-    width: 100%, stroke: 0.6pt + muted, inset: 8pt, radius: 3pt,
-    text(size: 0.88em, note),
+    width: 100%, fill: note-soft, stroke: (left: 3pt + muted.lighten(30%)),
+    inset: (x: 12pt, y: 10pt), radius: (right: 4pt),
+    {
+      set par(justify: false, leading: 0.75em, spacing: 0.9em)
+      text(size: 0.88em, note)
+    },
   ),
-)
+))
 
 // Boxed final answer.
 #let ans(body) = box(
@@ -86,13 +92,17 @@
 
 // Worked example: Ex. statement, then Solution with numbered steps.
 #let example(title: none, problem, solution) = block(
-  width: 100%, breakable: true, above: 1.3em, below: 1.3em,
-  stroke: (left: 2.5pt + accent), inset: (left: 12pt, y: 4pt),
+  width: 100%, breakable: true, above: 2.2em, below: 2.2em,
+  fill: accent-soft.lighten(55%), stroke: (left: 3pt + accent),
+  inset: (left: 16pt, right: 14pt, y: 14pt), radius: (right: 4pt),
 )[
-  #block(sticky: true, above: 0pt, below: 0.65em)[#text(fill: accent, weight: "bold")[Ex.#if title != none [ #title]] #problem]
-
-  #text(weight: "bold")[Solution:]
-  #set enum(numbering: "1)", indent: 4pt, body-indent: 6pt, spacing: 1.05em)
+  #block(sticky: true, above: 0pt, below: 1.1em)[
+    #text(font: "Inter", size: 7.5pt, weight: "bold", fill: accent, tracking: 1pt)[WORKED EXAMPLE]
+    #v(-0.3em)
+    #text(fill: accent-dark, weight: "bold")[Ex.#if title != none [ #title]] #problem
+  ]
+  #block(above: 0pt, below: 0.9em, sticky: true, text(font: "Inter", size: 9.5pt, weight: "bold", fill: accent)[Solution])
+  #set enum(numbering: "1)", indent: 2pt, body-indent: 8pt, spacing: 1.3em)
   #show math.equation.where(block: true): set text(size: 0.9em)
   #show math.equation.where(block: true): set align(left)
   #show math.equation.where(block: true): it => pad(left: 1.2em, it)
@@ -101,59 +111,88 @@
 
 // Summary box for formulas and must-know facts.
 #let summary(title, body) = block(
-  width: 100%, breakable: false, above: 1.3em, below: 1.3em,
+  width: 100%, breakable: false, above: 2.2em, below: 2.2em,
   stroke: 1pt + accent, radius: 4pt, clip: true,
 )[
   #stack(
-    block(width: 100%, fill: accent, inset: (x: 10pt, y: 6pt), text(fill: white, weight: "bold", font: "Inter", size: 9.5pt, title)),
-    block(width: 100%, inset: 10pt, fill: accent-soft.lighten(40%), body),
+    block(width: 100%, fill: accent, inset: (x: 14pt, y: 8pt), text(fill: white, weight: "bold", font: "Inter", size: 10pt, title)),
+    block(width: 100%, inset: (x: 14pt, y: 12pt), fill: accent-soft.lighten(40%), body),
   )
 ]
 
 #let shout(body) = text(weight: "black", fill: rgb("#b23a3a"), body)
 
 // Section heading, e.g. "4.1 Writing and Balancing Chemical Equations".
-#let section(num, title) = {
-  v(1.1em)
-  block(above: 0pt, below: 0.9em, sticky: true, heading(level: 2, outlined: true, bookmarked: true)[#num #title])
-}
+#let section(num, title) = heading(level: 2, outlined: true, bookmarked: true)[#num#h(0.75em)#title]
 
-#let subhead(body) = block(above: 1.2em, below: 0.7em, sticky: true, text(weight: "bold", font: "Inter", size: 10.5pt, underline(offset: 2.5pt, body)))
+// Subsection heading inside a section.
+#let subhead(body) = block(above: 2em, below: 1em, sticky: true, text(font: "Inter", weight: "semibold", size: 11.5pt, fill: accent-dark, body))
 
 // True while building the master book (chem2e.typ), false when a chapter compiles on its own.
 #let in-book = state("in-book", false)
 
-#let page-margin = (x: 1in, top: 0.95in, bottom: 0.9in)
+#let page-margin = (x: 1.15in, top: 1.1in, bottom: 1in)
 
 // Text, lists, headings, figures and refs. Shared by a standalone chapter and the book.
 #let base-style(body) = {
   set text(font: "New Computer Modern", size: 11pt, fill: ink, lang: "en")
-  set par(justify: false, leading: 0.72em, spacing: 1.2em)
-  set list(marker: [--], indent: 6pt, body-indent: 6pt, spacing: 0.75em)
-  set enum(indent: 6pt, spacing: 0.85em)
+  set par(justify: true, leading: 0.9em, spacing: 1.7em)
+  set list(marker: text(fill: accent)[--], indent: 6pt, body-indent: 8pt, spacing: 1.1em)
+  set enum(indent: 6pt, body-indent: 8pt, spacing: 1.1em)
   show math.equation: set text(font: "New Computer Modern Math")
-  show heading.where(level: 1): it => block(below: 1.6em)[
-    #text(font: "Inter", size: 9pt, fill: muted, tracking: 1pt)[OPENSTAX CHEMISTRY 2E]
-    #v(-6pt)
-    #text(font: "Inter", weight: "bold", size: 25pt, it.body)
-    #v(-4pt)
-    #line(length: 100%, stroke: 1.2pt + ink)
+  // The visible chapter title is drawn by chapter-opener; the heading only feeds the contents and bookmarks.
+  show heading.where(level: 1): it => block(above: 0pt, below: 0pt, height: 0pt)[]
+  show heading.where(level: 2): it => block(above: 2.6em, below: 1.3em, sticky: true, width: 100%)[
+    #show regex("^\d+\.\d+"): set text(fill: accent)
+    #text(font: "Inter", weight: "bold", size: 15pt, fill: ink, it.body)
+    #v(-0.6em)
+    #line(length: 100%, stroke: 0.6pt + accent.lighten(40%))
   ]
-  show heading.where(level: 2): it => text(font: "Inter", weight: "bold", size: 14pt, fill: ink, it.body)
   show figure.caption: it => {
     set text(size: 9pt, fill: muted)
-    set par(justify: false)
-    block(width: 92%)[*#it.supplement #context it.counter.display(it.numbering):* #it.body]
+    set par(justify: false, leading: 0.7em)
+    block(width: 86%)[#text(font: "Inter", weight: "bold", size: 8.5pt, fill: ink)[#it.supplement #context it.counter.display(it.numbering):] #it.body]
   }
-  show figure: set block(above: 1.4em, below: 1.4em, breakable: false)
+  show figure: set block(above: 2.6em, below: 2.6em, breakable: false)
   show ref: it => {
     if it.element != none and it.element.func() == figure {
       link(it.target, text(fill: accent)[#it.element.supplement #numbering(it.element.numbering, ..counter(figure.where(kind: it.element.kind)).at(it.target))])
     } else { it }
   }
-  set table(stroke: 0.5pt + muted.lighten(30%), inset: 6pt)
+  set table(stroke: 0.5pt + muted.lighten(30%), inset: 7pt)
   show table.cell.where(y: 0): set text(weight: "bold")
   body
+}
+
+// Chapter opener: kicker, big title, rule, then a list of the chapter's sections.
+#let chapter-opener(chapter, title) = {
+  heading(level: 1, outlined: true, bookmarked: true)[Chapter #chapter -- #title]
+  v(0.4in)
+  stack(
+    spacing: 10pt,
+    text(font: "Inter", size: 9pt, weight: "bold", fill: accent, tracking: 2pt)[CHAPTER #chapter],
+    par(justify: false, leading: 0.5em, text(font: "Inter", weight: "bold", size: 28pt, fill: ink, hyphenate: false, title)),
+    v(8pt),
+    line(length: 100%, stroke: 2pt + accent),
+  )
+  context {
+    let me = query(heading.where(level: 1).before(here())).last().location()
+    let later = query(heading.where(level: 1).after(here()))
+    let sel = heading.where(level: 2).after(me)
+    if later.len() > 0 { sel = sel.before(later.first().location()) }
+    let secs = query(sel)
+    if secs.len() > 0 {
+      block(width: 100%, inset: (x: 16pt, y: 14pt), above: 1.6em, below: 2.4em, fill: accent-soft.lighten(30%), radius: 4pt)[
+        #text(font: "Inter", size: 7.5pt, weight: "bold", fill: accent, tracking: 1pt)[IN THIS CHAPTER]
+        #v(-0.2em)
+        #set text(font: "Inter", size: 9.5pt)
+        #set par(justify: false, leading: 0.6em, spacing: 0.75em)
+        #for h in secs {
+          link(h.location(), grid(columns: (1fr, auto), h.body, text(fill: muted, counter(page).display("1", at: h.location()))))
+        }
+      ]
+    }
+  }
 }
 
 // One chapter: its own running header, figures numbered N.1, N.2, ... and the title as a level-1 heading.
@@ -162,11 +201,20 @@
     paper: "us-letter",
     margin: page-margin,
     header: context {
-      let opener = query(heading.where(level: 1)).any(h => h.location().page() == here().page())
+      let pg = here().page()
+      let opener = query(heading.where(level: 1)).any(h => h.location().page() == pg)
       if not opener {
-        set text(size: 8.5pt, fill: muted, font: "Inter")
-        grid(columns: (1fr, auto), [Chapter #chapter -- #title], [Chem 2e notes])
-        v(-4pt)
+        let chs = query(heading.where(level: 1).before(here()))
+        let secs = if chs.len() > 0 {
+          query(heading.where(level: 2).after(chs.last().location())).filter(h => h.location().page() <= pg)
+        } else { () }
+        set text(size: 8pt, fill: muted, font: "Inter")
+        grid(
+          columns: (1fr, auto),
+          [#text(weight: "bold", fill: accent)[Chapter #chapter] #h(0.4em) #title],
+          if secs.len() > 0 { secs.last().body } else { [] },
+        )
+        v(-0.5em)
         line(length: 100%, stroke: 0.4pt + muted.lighten(50%))
       }
     },
@@ -176,8 +224,8 @@
     },
   )
   for k in (image, table, raw) { counter(figure.where(kind: k)).update(0) }
-  set figure(numbering: n => str(chapter) + "." + str(n), gap: 8pt)
-  heading(level: 1, outlined: true, bookmarked: true)[Chapter #chapter -- #title]
+  set figure(numbering: n => str(chapter) + "." + str(n), gap: 12pt)
+  chapter-opener(chapter, title)
   body
 }
 
@@ -198,19 +246,20 @@
   in-book.update(true)
 
   set page(paper: "us-letter", margin: page-margin, header: none, footer: none)
-  page(margin: (x: 1.1in, y: 1.2in), background: none)[
+  page(margin: (x: 1.1in, y: 1.2in))[
     #v(2.2in)
-    #text(font: "Inter", size: 10pt, fill: muted, tracking: 1.5pt)[OPENSTAX CHEMISTRY 2E]
-    #v(-2pt)
-    #text(font: "Inter", weight: "bold", size: 40pt)[Chemistry 2e Notes]
-    #v(-10pt)
-    #line(length: 100%, stroke: 1.6pt + ink)
-    #v(4pt)
-    #text(size: 14pt, fill: muted)[General chemistry notes via the OpenStax Chemistry 2e textbook]
+    #stack(
+      spacing: 14pt,
+      text(font: "Inter", weight: "bold", size: 40pt)[Chemistry 2e Notes],
+      line(length: 100%, stroke: 2pt + accent),
+      text(size: 14pt, fill: muted)[General chemistry notes via the OpenStax Chemistry 2e textbook],
+    )
     #v(1fr)
-    #text(font: "Inter", weight: "semibold", size: 12pt)[Anirudh Konidala]
-    #v(2pt)
-    #text(size: 9pt, fill: muted)[Content follows OpenStax Chemistry 2e (CC BY 4.0). Figures are original.]
+    #stack(
+      spacing: 8pt,
+      text(font: "Inter", weight: "semibold", size: 12pt)[Anirudh Konidala],
+      text(size: 9pt, fill: muted)[Content follows OpenStax Chemistry 2e (CC BY 4.0). Figures are original.],
+    )
   ]
 
   set page(
@@ -220,13 +269,16 @@
     },
   )
   counter(page).update(1)
-  block(below: 1.6em)[
-    #text(font: "Inter", weight: "bold", size: 25pt)[Contents]
-    #v(-4pt)
-    #line(length: 100%, stroke: 1.2pt + ink)
-  ]
+  v(0.4in)
+  stack(
+    spacing: 12pt,
+    text(font: "Inter", weight: "bold", size: 28pt)[Contents],
+    line(length: 100%, stroke: 2pt + accent),
+  )
+  v(1.4em)
   {
     set text(font: "Inter", size: 10pt)
+    set par(leading: 0.65em, spacing: 0.9em)
     show outline.entry.where(level: 1): it => {
       v(1.1em, weak: true)
       text(weight: "bold", size: 11pt, it)
