@@ -57,7 +57,8 @@
 #let rxn(s) = align(center, block(above: 1.2em, below: 1.2em, ce(s)))
 
 // Boxed final answer.
-#let ans(body) = box(stroke: 1.2pt + answer-line, inset: (x: 5pt, y: 4pt), outset: (y: 1pt), radius: 2pt, body)
+// Most of the padding is outset so a boxed answer in running text doesn't push its line away from the ones around it.
+#let ans(body) = box(stroke: 1.2pt + answer-line, inset: (x: 5pt, y: 1.5pt), outset: (y: 3pt), radius: 2pt, body)
 
 #let in-book = state("in-book", false)
 
@@ -99,6 +100,19 @@
     *#it.supplement #it.counter.display(it.numbering)#it.separator*#it.body
   ]
   show ref: it => if it.element != none and it.element.func() == figure { text(fill: accent.darken(15%), strong(it)) } else { it }
+
+  // A worked step stays on one page, so a float or page break can't land between its words and its equation.
+  show enum.item: it => if it.body.func() == block { it } else { enum.item(it.number, block(breakable: false, it.body)) }
+  // "Solution" stays on the same page as the first step under it.
+  show strong.where(body: [Solution]): it => block(sticky: true, it)
+  // So does an "Ex." prompt, so the question never sits alone at the bottom of a page.
+  // Strong text inside a paragraph is already styled text by the time this runs, so look at the plain text.
+  show par: it => {
+    let kids = if it.body.has("children") { it.body.children } else { (it.body,) }
+    let first = kids.filter(k => repr(k.func()) != "tag").at(0, default: none)
+    let starts-ex = first != none and repr(first.func()) == "styled" and first.child.has("text") and first.child.text == "Ex."
+    if starts-ex { block(sticky: true, it) } else { it }
+  }
 
   // A figure that ends a list item loses its `below` spacing to the list's tight item spacing.
   show list.item: it => {
