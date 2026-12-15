@@ -144,7 +144,7 @@
   show: base
 
   align(center + horizon)[
-    #text(size: 2.4em, weight: "bold")[Chemistry 2e]
+    #link("https://openstax.org/details/books/chemistry-2e", text(size: 2.4em, weight: "bold", fill: black)[Chemistry 2e])
     #v(0.5em)
     #text(size: 1.4em)[General Chemistry Notes]
     #v(0.5em)
