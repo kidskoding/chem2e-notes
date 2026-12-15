@@ -26,7 +26,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 | 14 | Acid-Base Equilibria | done | ap-ch8 p01-p57, ap-ch4 p32-p35 |
 | 15 | Equilibria of Other Reaction Classes | done | ap-ch8 p01 (Lewis definition) |
 | 16 | Thermodynamics | done | |
-| 17 | Electrochemistry | not started | ap-ch4 p26-p30 (balancing in acid and base) |
+| 17 | Electrochemistry | done | ap-ch4 p26-p30 (balancing in acid and base) |
 | 18 | Representative Metals, Metalloids, and Nonmetals | not started | |
 | 19 | Transition Metals and Coordination Chemistry | not started | |
 | 20 | Organic Chemistry | not started | ap-ch8 p46 (carboxylic acids) |
@@ -178,7 +178,9 @@ Written in the CS 225 style, with colored figures and numbered tables. No AP not
 - 16.3 The Second and Third Laws of Thermodynamics
 - 16.4 Free Energy
 
-### 17. Electrochemistry (not started)
+### 17. Electrochemistry (done)
+
+Written in the CS 225 style, with colored figures and numbered tables. `chapters/ch17/`.
 
 - 17.1 Review of Redox Chemistry (ap-ch4 p26-p30: half-reactions in acidic and basic solution)
 - 17.2 Galvanic Cells
