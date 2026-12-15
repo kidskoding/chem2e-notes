@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="353.359853pt" height="172.08pt" viewBox="0 0 353.359853 172.08" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T14:47:28.769049</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 172.08 
+L 353.359853 172.08 
+L 353.359853 0 
+L 0 0 
+L 0 172.08 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 123.951176 143.518235 
+Q 123.951176 88.485882 123.951176 35.913204 
+" clip-path="url(#pca8a8c1cfe)" style="fill: none; stroke: #257de0; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 120.951176 41.913204 
+L 123.951176 35.913204 
+L 126.951176 41.913204 
+z
+" clip-path="url(#pca8a8c1cfe)" style="fill: #257de0; stroke: #257de0; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 213.225882 33.453529 
+Q 213.225882 67.791414 213.225882 99.669624 
+" clip-path="url(#pca8a8c1cfe)" style="fill: none; stroke: #f47230; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 216.225882 93.669624 
+L 213.225882 99.669624 
+L 210.225882 93.669624 
+z
+" clip-path="url(#pca8a8c1cfe)" style="fill: #f47230; stroke: #f47230; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 132.511765 144.741176 
+L 311.061176 144.741176 
+" clip-path="url(#pca8a8c1cfe)" style="fill: none; stroke-dasharray: 0.7,1.155; stroke-dashoffset: 0; stroke: #5b6170; stroke-width: 0.7"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 301.277647 143.518235 
+Q 301.277647 124.046708 301.277647 107.034856 
+" clip-path="url(#pca8a8c1cfe)" style="fill: none; stroke: #6a4ce2; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 298.277647 113.034856 
+L 301.277647 107.034856 
+L 304.277647 113.034856 
+z
+" clip-path="url(#pca8a8c1cfe)" style="fill: #6a4ce2; stroke: #6a4ce2; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 15.109412 157.412621 
+Q 15.109412 83.590011 15.109412 11.109043 
+" style="fill: none; stroke: #1f2430; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 13.109412 15.109043 
+L 15.109412 11.109043 
+L 17.109412 15.109043 
+z
+" style="fill: #1f2430; stroke: #1f2430; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(10.110007 109.594977) rotate(-90)">enthalpy, H</text>
+   </g>
+   <g id="line2d_2">
+    <path d="M 34.676471 144.741176 
+L 132.511765 144.741176 
+" clip-path="url(#pca8a8c1cfe)" style="fill: none; stroke: #1f2430; stroke-width: 2.6"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9.3px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="83.594118" y="157.922429" transform="rotate(-0 83.594118 157.922429)">N<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>(g) + 2O<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>(g)</text>
+   </g>
+   <g id="line2d_3">
+    <path d="M 115.390588 32.230588 
+L 213.225882 32.230588 
+" clip-path="url(#pca8a8c1cfe)" style="fill: none; stroke: #1f2430; stroke-width: 2.6"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.3px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="164.308235" y="25.104644" transform="rotate(-0 164.308235 25.104644)">2NO(g) + O<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>(g)</text>
+   </g>
+   <g id="line2d_4">
+    <path d="M 213.225882 103.35224 
+L 311.061176 103.35224 
+" clip-path="url(#pca8a8c1cfe)" style="fill: none; stroke: #1f2430; stroke-width: 2.6"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.3px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="262.143529" y="116.533493" transform="rotate(-0 262.143529 116.533493)">2NO<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>(g)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: end; fill: #257de0" x="117.836471" y="76.14883" transform="rotate(-0 117.836471 76.14883)">+180.5 kJ</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: start; fill: #f47230" x="219.340588" y="62.792009" transform="rotate(-0 219.340588 62.792009)">−114.1 kJ</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; fill: #6a4ce2" transform="translate(307.392353 121.643427)">net:</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; fill: #6a4ce2" transform="translate(307.392353 131.930146)">+66.4 kJ</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pca8a8c1cfe">
+   <rect x="2.88" y="2.88" width="342.423529" height="166.32"/>
+  </clipPath>
+ </defs>
+</svg>

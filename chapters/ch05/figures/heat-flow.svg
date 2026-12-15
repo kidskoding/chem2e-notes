@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="407.52pt" height="136.332pt" viewBox="0 0 407.52 136.332" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T14:47:27.465728</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 136.332 
+L 407.52 136.332 
+L 407.52 0 
+L 0 0 
+L 0 136.332 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 13.4262 99.0513 
+L 80.2188 99.0513 
+Q 83.9853 99.0513 83.9853 95.2848 
+L 83.9853 46.0692 
+Q 83.9853 42.3027 80.2188 42.3027 
+L 13.4262 42.3027 
+Q 9.6597 42.3027 9.6597 46.0692 
+L 9.6597 95.2848 
+Q 9.6597 99.0513 13.4262 99.0513 
+z
+" clip-path="url(#p2638ce9b7b)" style="fill: #fde1d3; stroke: #ec4647; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 86.2452 99.0513 
+L 153.0378 99.0513 
+Q 156.8043 99.0513 156.8043 95.2848 
+L 156.8043 46.0692 
+Q 156.8043 42.3027 153.0378 42.3027 
+L 86.2452 42.3027 
+Q 82.4787 42.3027 82.4787 46.0692 
+L 82.4787 95.2848 
+Q 82.4787 99.0513 86.2452 99.0513 
+z
+" clip-path="url(#p2638ce9b7b)" style="fill: #dcebfb; stroke: #257de0; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 239.4162 99.0513 
+L 306.2088 99.0513 
+Q 309.9753 99.0513 309.9753 95.2848 
+L 309.9753 46.0692 
+Q 309.9753 42.3027 306.2088 42.3027 
+L 239.4162 42.3027 
+Q 235.6497 42.3027 235.6497 46.0692 
+L 235.6497 95.2848 
+Q 235.6497 99.0513 239.4162 99.0513 
+z
+" clip-path="url(#p2638ce9b7b)" style="fill: #efe3f5; stroke: #6a4ce2; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 312.2352 99.0513 
+L 379.0278 99.0513 
+Q 382.7943 99.0513 382.7943 95.2848 
+L 382.7943 46.0692 
+Q 382.7943 42.3027 379.0278 42.3027 
+L 312.2352 42.3027 
+Q 308.4687 42.3027 308.4687 46.0692 
+L 308.4687 95.2848 
+Q 308.4687 99.0513 312.2352 99.0513 
+z
+" clip-path="url(#p2638ce9b7b)" style="fill: #efe3f5; stroke: #6a4ce2; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 58.122 33.012 
+Q 88.254 33.012 115.926325 33.012 
+" clip-path="url(#p2638ce9b7b)" style="fill: none; stroke: #ec4647; stroke-width: 2.2; stroke-linecap: round"/>
+    <path d="M 109.526325 29.812 
+L 115.926325 33.012 
+L 109.526325 36.212 
+z
+" clip-path="url(#p2638ce9b7b)" style="fill: #ec4647; stroke: #ec4647; stroke-width: 2.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 173.628 70.677 
+Q 196.227 70.677 217.260752 70.677 
+" clip-path="url(#p2638ce9b7b)" style="fill: none; stroke: #5b6170; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 212.460752 68.277 
+L 217.260752 70.677 
+L 212.460752 73.077 
+z
+" clip-path="url(#p2638ce9b7b)" style="fill: #5b6170; stroke: #5b6170; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #ec4647" x="46.8225" y="67.256922" transform="rotate(-0 46.8225 67.256922)">90 °C</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="46.8225" y="81.67384" transform="rotate(-0 46.8225 81.67384)">hot metal</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #257de0" x="119.6415" y="67.256922" transform="rotate(-0 119.6415 67.256922)">20 °C</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="119.6415" y="81.67384" transform="rotate(-0 119.6415 81.67384)">cold metal</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #ec4647" x="88.254" y="24.2235" transform="rotate(-0 88.254 24.2235)">heat (q) flows hot → cold</text>
+   </g>
+   <g id="text_6">
+    <text style="font-style: italic; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="83.232" y="114.6195" transform="rotate(-0 83.232 114.6195)">right after they touch</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="196.227" y="61.8885" transform="rotate(-0 196.227 61.8885)">wait</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #6a4ce2" x="272.8125" y="67.256922" transform="rotate(-0 272.8125 67.256922)">55 °C</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="272.8125" y="81.67384" transform="rotate(-0 272.8125 81.67384)">was hot</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #6a4ce2" x="345.6315" y="67.256922" transform="rotate(-0 345.6315 67.256922)">55 °C</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="345.6315" y="81.67384" transform="rotate(-0 345.6315 81.67384)">was cold</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #6a4ce2" x="309.222" y="33.012" transform="rotate(-0 309.222 33.012)">no more net heat flow</text>
+   </g>
+   <g id="text_13">
+    <text style="font-style: italic; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="309.222" y="114.6195" transform="rotate(-0 309.222 114.6195)">thermal equilibrium</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2638ce9b7b">
+   <rect x="2.88" y="2.88" width="401.76" height="130.572"/>
+  </clipPath>
+ </defs>
+</svg>
