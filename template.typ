@@ -86,7 +86,7 @@
 
 // Boxed final answer.
 #let ans(body) = box(
-  stroke: 1.2pt + answer-line, inset: (x: 7pt, y: 5pt), radius: 2pt, baseline: 30%,
+  stroke: 1.2pt + answer-line, inset: (x: 7pt, y: 5pt), radius: 2pt,
   body,
 )
 
