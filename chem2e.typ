@@ -9,4 +9,5 @@
 #include "chapters/ch04/ch04.typ"
 #include "chapters/ch05/ch05.typ"
 #include "chapters/ch06/ch06.typ"
+#include "chapters/ch08/ch08.typ"
 #include "chapters/ch14/ch14.typ"

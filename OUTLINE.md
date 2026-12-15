@@ -17,7 +17,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 | 5 | Thermochemistry | done | |
 | 6 | Electronic Structure and Periodic Properties of Elements | done | |
 | 7 | Chemical Bonding and Molecular Geometry | not started | |
-| 8 | Advanced Theories of Covalent Bonding | not started | |
+| 8 | Advanced Theories of Covalent Bonding | done | |
 | 9 | Gases | not started | |
 | 10 | Liquids and Solids | not started | |
 | 11 | Solutions and Colloids | not started | |
@@ -93,7 +93,7 @@ Written in the CS 225 style, with colored figures and numbered tables. `chapters
 - 7.5 Strengths of Ionic and Covalent Bonds
 - 7.6 Molecular Structure and Polarity
 
-### 8. Advanced Theories of Covalent Bonding (not started)
+### 8. Advanced Theories of Covalent Bonding (done)
 
 - 8.1 Valence Bond Theory
 - 8.2 Hybrid Atomic Orbitals
