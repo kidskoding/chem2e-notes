@@ -151,6 +151,8 @@
     #text(size: 1.2em)[from the OpenStax Chemistry 2e textbook]
     #v(2em)
     Anirudh Konidala
+    #v(0.3em)
+    #text(size: 0.9em, fill: luma(90))[Fall & Spring 2023]
   ]
   pagebreak()
   outline(title: [Table of Contents], indent: 1.5em, depth: 3)
