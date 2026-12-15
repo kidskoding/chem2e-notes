@@ -3,7 +3,7 @@
 #show: chapter.with(8)
 
 // image() resolves paths from the file that calls it, so this must live here, not in the template.
-#let fig(path, caption, width: 85%, placement: auto) = figure(image(path, width: width), caption: caption, placement: placement)
+#let fig(path, caption, width: 85%, placement: top) = figure(image(path, width: width), caption: caption, placement: placement)
 #let sp2 = [sp#super[2]]
 #let sp3 = [sp#super[3]]
 #let sp3d = [sp#super[3]d]

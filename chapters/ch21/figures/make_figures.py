@@ -78,11 +78,31 @@ def fix_svg(path):
     path.write_text(svg)
 
 
+def drawn_bbox(fig, pad=0.06):
+    # bbox_inches="tight" keeps a canvas's empty top and bottom, which shows up in the book as a gap above or below the figure.
+    import io
+
+    from matplotlib.transforms import Bbox
+
+    tight = fig.get_tightbbox(fig.canvas.get_renderer())
+    buf = io.BytesIO()
+    dpi = 200
+    fig.savefig(buf, format="png", dpi=dpi, bbox_inches=tight, pad_inches=0, transparent=True)
+    buf.seek(0)
+    rows = (plt.imread(buf)[..., 3] > 0.02).any(axis=1).nonzero()[0]
+    if len(rows) == 0:
+        return tight
+    top = tight.y1 - rows[0] / dpi
+    bottom = tight.y1 - (rows[-1] + 1) / dpi
+    return Bbox([[tight.x0 - pad, bottom - pad], [tight.x1 + pad, top + pad]])
+
+
 def save(fig, name):
-    fig.savefig(OUT / f"{name}.svg", bbox_inches="tight", pad_inches=0.04, transparent=True, metadata={"Date": None})
+    box = drawn_bbox(fig)
+    fig.savefig(OUT / f"{name}.svg", bbox_inches=box, transparent=True, metadata={"Date": None})
     fix_svg(OUT / f"{name}.svg")
     if "--png" in sys.argv:
-        fig.savefig(OUT / "_preview" / f"{name}.png", bbox_inches="tight", dpi=110, facecolor="white")
+        fig.savefig(OUT / "_preview" / f"{name}.png", bbox_inches=box, dpi=110, facecolor="white")
     plt.close(fig)
 
 

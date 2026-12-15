@@ -3,7 +3,7 @@
 #show: chapter.with(21)
 
 // image() resolves paths from the file that calls it, so this must live here, not in the template.
-#let fig(path, caption, width: 85%, placement: auto) = figure(image(path, width: width), caption: caption, placement: placement)
+#let fig(path, caption, width: 85%, placement: top) = figure(image(path, width: width), caption: caption, placement: placement)
 #let q(n, s) = [#n #ce(s)]
 #let xq(n, s) = [#n #x(s)]
 // A nuclide with its mass number on top and its atomic number (or charge) on the bottom, like ²³⁸₉₂U.

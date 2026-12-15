@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="394.14245pt" height="182.832pt" viewBox="0 0 394.14245 182.832" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="396.9612pt" height="157.68pt" viewBox="0 0 396.9612 157.68" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -20,91 +20,91 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 182.832 
-L 394.14245 182.832 
-L 394.14245 0 
+   <path d="M 0 157.68 
+L 396.9612 157.68 
+L 396.9612 0 
 L 0 0 
-L 0 182.832 
+L 0 157.68 
 z
 " style="fill: none"/>
   </g>
   <g id="axes_1">
    <g id="patch_2">
-    <path d="M 83.8272 18.0576 
-L 120.5064 54.7368 
-L 83.8272 91.416 
-L 47.148 54.7368 
+    <path d="M 85.2672 5.8176 
+L 121.9464 42.4968 
+L 85.2672 79.176 
+L 48.588 42.4968 
 z
-" clip-path="url(#pef650e11a3)" style="fill: #ec4647; stroke: #1f2430; stroke-width: 1.3; stroke-linejoin: miter"/>
+" clip-path="url(#pea493779fc)" style="fill: #ec4647; stroke: #1f2430; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
-    <path d="M 47.148 54.7368 
-L 83.8272 91.416 
-L 47.148 128.0952 
-L 10.4688 91.416 
+    <path d="M 48.588 42.4968 
+L 85.2672 79.176 
+L 48.588 115.8552 
+L 11.9088 79.176 
 z
-" clip-path="url(#pef650e11a3)" style="fill: #257de0; stroke: #1f2430; stroke-width: 1.3; stroke-linejoin: miter"/>
+" clip-path="url(#pea493779fc)" style="fill: #257de0; stroke: #1f2430; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
-    <path d="M 120.5064 54.7368 
-L 157.1856 91.416 
-L 120.5064 128.0952 
-L 83.8272 91.416 
+    <path d="M 121.9464 42.4968 
+L 158.6256 79.176 
+L 121.9464 115.8552 
+L 85.2672 79.176 
 z
-" clip-path="url(#pef650e11a3)" style="fill: #f2a600; stroke: #1f2430; stroke-width: 1.3; stroke-linejoin: miter"/>
+" clip-path="url(#pea493779fc)" style="fill: #f2a600; stroke: #1f2430; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
-    <path d="M 83.8272 91.416 
-L 120.5064 128.0952 
-L 83.8272 164.7744 
-L 47.148 128.0952 
+    <path d="M 85.2672 79.176 
+L 121.9464 115.8552 
+L 85.2672 152.5344 
+L 48.588 115.8552 
 z
-" clip-path="url(#pef650e11a3)" style="fill: #ffffff; stroke: #1f2430; stroke-width: 1.3; stroke-linejoin: miter"/>
+" clip-path="url(#pea493779fc)" style="fill: #ffffff; stroke: #1f2430; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="83.8272" y="57.4908" transform="rotate(-0 83.8272 57.4908)">fire</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="85.2672" y="45.2508" transform="rotate(-0 85.2672 45.2508)">fire</text>
    </g>
    <g id="text_2">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="47.148" y="94.17" transform="rotate(-0 47.148 94.17)">health</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="48.588" y="81.93" transform="rotate(-0 48.588 81.93)">health</text>
    </g>
    <g id="text_3">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="120.5064" y="94.143" transform="rotate(-0 120.5064 94.143)">reactivity</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="121.9464" y="81.903" transform="rotate(-0 121.9464 81.903)">reactivity</text>
    </g>
    <g id="text_4">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="83.8272" y="130.848919" transform="rotate(-0 83.8272 130.848919)">special</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="85.2672" y="118.608919" transform="rotate(-0 85.2672 118.608919)">special</text>
    </g>
    <g id="text_5">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #ec4647" x="185.0112" y="33.211819" transform="rotate(-0 185.0112 33.211819)">red (top)</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #ec4647" x="186.4512" y="20.971819" transform="rotate(-0 186.4512 20.971819)">red (top)</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="185.0112" y="44.4928" transform="rotate(-0 185.0112 44.4928)">fire hazard: how easily it catches fire</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="186.4512" y="32.2528" transform="rotate(-0 186.4512 32.2528)">fire hazard: how easily it catches fire</text>
    </g>
    <g id="text_7">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #257de0" x="185.0112" y="62.302219" transform="rotate(-0 185.0112 62.302219)">blue (left)</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #257de0" x="186.4512" y="50.062219" transform="rotate(-0 186.4512 50.062219)">blue (left)</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="185.0112" y="73.5832" transform="rotate(-0 185.0112 73.5832)">health hazard: how harmful it is to you</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="186.4512" y="61.3432" transform="rotate(-0 186.4512 61.3432)">health hazard: how harmful it is to you</text>
    </g>
    <g id="text_9">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #f2a600" x="185.0112" y="91.392619" transform="rotate(-0 185.0112 91.392619)">yellow (right)</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #f2a600" x="186.4512" y="79.152619" transform="rotate(-0 186.4512 79.152619)">yellow (right)</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="185.0112" y="102.6736" transform="rotate(-0 185.0112 102.6736)">reactivity: how likely it is to react violently</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="186.4512" y="90.4336" transform="rotate(-0 186.4512 90.4336)">reactivity: how likely it is to react violently</text>
    </g>
    <g id="text_11">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #5b6170" x="185.0112" y="120.483019" transform="rotate(-0 185.0112 120.483019)">white (bottom)</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #5b6170" x="186.4512" y="108.243019" transform="rotate(-0 186.4512 108.243019)">white (bottom)</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="185.0112" y="131.544" transform="rotate(-0 185.0112 131.544)">special: OX oxidizer, W (crossed out) reacts with water, ...</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #1f2430" x="186.4512" y="119.304" transform="rotate(-0 186.4512 119.304)">special: OX oxidizer, W (crossed out) reacts with water, ...</text>
    </g>
    <g id="text_13">
-    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #5b6170" x="185.0112" y="161.8992" transform="rotate(-0 185.0112 161.8992)">numbers in the colored squares: 0 (none) to 4 (extreme)</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #5b6170" x="186.4512" y="149.6592" transform="rotate(-0 186.4512 149.6592)">numbers in the colored squares: 0 (none) to 4 (extreme)</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pef650e11a3">
-   <rect x="2.88" y="2.88" width="379.44" height="177.072"/>
+  <clipPath id="pea493779fc">
+   <rect x="4.32" y="-9.36" width="379.44" height="177.072"/>
   </clipPath>
  </defs>
 </svg>

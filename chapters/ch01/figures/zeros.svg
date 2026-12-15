@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="378.546207pt" height="149.904pt" viewBox="0 0 378.546207 149.904" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="381.426207pt" height="146.88pt" viewBox="0 0 381.426207 146.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -20,92 +20,92 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 149.904 
-L 378.546207 149.904 
-L 378.546207 0 
+   <path d="M 0 146.88 
+L 381.426207 146.88 
+L 381.426207 0 
 L 0 0 
-L 0 149.904 
+L 0 146.88 
 z
 " style="fill: none"/>
   </g>
   <g id="axes_1">
    <g id="line2d_1">
-    <path d="M 16.797352 73.709379 
-L 16.797352 77.437241 
-L 66.974375 77.437241 
-L 66.974375 73.709379 
-" clip-path="url(#pea4d6097c1)" style="fill: none; stroke: #5b6170; stroke-linecap: square"/>
+    <path d="M 18.237352 70.829379 
+L 18.237352 74.557241 
+L 68.414375 74.557241 
+L 68.414375 70.829379 
+" clip-path="url(#p41062072c3)" style="fill: none; stroke: #5b6170; stroke-linecap: square"/>
    </g>
    <g id="text_1">
-    <text style="font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="23.010455" y="59.928828" transform="rotate(-0 23.010455 59.928828)">0</text>
+    <text style="font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="24.450455" y="57.048828" transform="rotate(-0 24.450455 57.048828)">0</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="34.181615" y="59.928828" transform="rotate(-0 34.181615 59.928828)">.</text>
+    <text style="font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="35.621615" y="57.048828" transform="rotate(-0 35.621615 57.048828)">.</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="45.352775" y="59.928828" transform="rotate(-0 45.352775 59.928828)">0</text>
+    <text style="font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="46.792775" y="57.048828" transform="rotate(-0 46.792775 57.048828)">0</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="60.761272" y="59.928828" transform="rotate(-0 60.761272 59.928828)">0</text>
+    <text style="font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="62.201272" y="57.048828" transform="rotate(-0 62.201272 57.048828)">0</text>
    </g>
    <g id="text_5">
-    <text style="font-weight: 700; font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="76.169768" y="59.928828" transform="rotate(-0 76.169768 59.928828)">8</text>
+    <text style="font-weight: 700; font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="77.609768" y="57.048828" transform="rotate(-0 77.609768 57.048828)">8</text>
    </g>
    <g id="text_6">
-    <text style="font-weight: 700; font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #008a17" x="91.578265" y="59.928828" transform="rotate(-0 91.578265 59.928828)">0</text>
+    <text style="font-weight: 700; font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #008a17" x="93.018265" y="57.048828" transform="rotate(-0 93.018265 57.048828)">0</text>
    </g>
    <g id="text_7">
-    <text style="font-weight: 700; font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="106.986761" y="59.928828" transform="rotate(-0 106.986761 59.928828)">2</text>
+    <text style="font-weight: 700; font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="108.426761" y="57.048828" transform="rotate(-0 108.426761 57.048828)">2</text>
    </g>
    <g id="text_8">
-    <text style="font-weight: 700; font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #f47230" x="122.395258" y="59.928828" transform="rotate(-0 122.395258 59.928828)">0</text>
+    <text style="font-weight: 700; font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #f47230" x="123.835258" y="57.048828" transform="rotate(-0 123.835258 57.048828)">0</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(28.326488 86.221078)">leading:</text>
-    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(21.541488 95.916578)">never count</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(29.766488 83.341078)">leading:</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(22.981488 93.036578)">never count</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #008a17" transform="translate(78.022015 12.909957)">captive:</text>
-    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #008a17" transform="translate(67.53764 22.510457)">always counts</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #008a17" transform="translate(79.462015 10.029957)">captive:</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #008a17" transform="translate(68.97764 19.630457)">always counts</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(112.717715 86.221078)">trailing after</text>
-    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(104.46959 95.916578)">a decimal: counts</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(114.157715 83.341078)">trailing after</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(105.90959 93.036578)">a decimal: counts</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="72.466759" y="132.112552" transform="rotate(-0 72.466759 132.112552)">0.008020 has 4 sig figs (8, 0, 2, 0)</text>
+    <text style="font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="73.906759" y="129.232552" transform="rotate(-0 73.906759 129.232552)">0.008020 has 4 sig figs (8, 0, 2, 0)</text>
    </g>
    <g id="text_13">
-    <text style="font-weight: 700; font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="224.315007" y="59.928828" transform="rotate(-0 224.315007 59.928828)">3</text>
+    <text style="font-weight: 700; font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="225.755007" y="57.048828" transform="rotate(-0 225.755007 57.048828)">3</text>
    </g>
    <g id="text_14">
-    <text style="font-weight: 700; font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #008a17" x="239.723503" y="59.928828" transform="rotate(-0 239.723503 59.928828)">0</text>
+    <text style="font-weight: 700; font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #008a17" x="241.163503" y="57.048828" transform="rotate(-0 241.163503 57.048828)">0</text>
    </g>
    <g id="text_15">
-    <text style="font-weight: 700; font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="255.132" y="59.928828" transform="rotate(-0 255.132 59.928828)">9</text>
+    <text style="font-weight: 700; font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="256.572" y="57.048828" transform="rotate(-0 256.572 57.048828)">9</text>
    </g>
    <g id="text_16">
-    <text style="font-weight: 700; font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #ec4647" x="270.540497" y="59.928828" transform="rotate(-0 270.540497 59.928828)">0</text>
+    <text style="font-weight: 700; font-size: 24px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #ec4647" x="271.980497" y="57.048828" transform="rotate(-0 271.980497 57.048828)">0</text>
    </g>
    <g id="text_17">
-    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #008a17" transform="translate(226.167253 12.909957)">captive:</text>
-    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #008a17" transform="translate(215.682878 22.510457)">always counts</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #008a17" transform="translate(227.607253 10.029957)">captive:</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #008a17" transform="translate(217.122878 19.630457)">always counts</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #ec4647" transform="translate(242.869346 86.173328)">trailing, no decimal:</text>
-    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #ec4647" transform="translate(259.416846 95.868828)">ambiguous</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #ec4647" transform="translate(244.309346 83.293328)">trailing, no decimal:</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #ec4647" transform="translate(260.856846 92.988828)">ambiguous</text>
    </g>
    <g id="text_19">
-    <text style="font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="273.77131" y="132.112552" transform="rotate(-0 273.77131 132.112552)">3090 has 3 or 4 sig figs</text>
+    <text style="font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="275.21131" y="129.232552" transform="rotate(-0 275.21131 129.232552)">3090 has 3 or 4 sig figs</text>
    </g>
    <g id="text_20">
-    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="273.77131" y="143.296138" transform="rotate(-0 273.77131 143.296138)">(write 3.09 × 10<tspan baseline-shift="0.4em" font-size="72%">3</tspan> or 3.090 × 10<tspan baseline-shift="0.4em" font-size="72%">3</tspan> to say which)</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="275.21131" y="140.416138" transform="rotate(-0 275.21131 140.416138)">(write 3.09 × 10<tspan baseline-shift="0.4em" font-size="72%">3</tspan> or 3.090 × 10<tspan baseline-shift="0.4em" font-size="72%">3</tspan> to say which)</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pea4d6097c1">
-   <rect x="2.88" y="2.88" width="372.786207" height="144.144"/>
+  <clipPath id="p41062072c3">
+   <rect x="4.32" y="0" width="372.786207" height="144.144"/>
   </clipPath>
  </defs>
 </svg>

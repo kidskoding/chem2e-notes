@@ -81,13 +81,15 @@
   set figure(gap: 1em, numbering: n => numbering("1.1", counter(heading).get().first(), n))
   // Tables get their own "Table 4.1" counter, with the caption above the table like a textbook.
   show figure.where(kind: table): set figure.caption(position: top)
-  // Floating figures go to the top or bottom of a page, so the text after them fills the space instead of a blank gap.
-  set figure(placement: auto)
+  // Figures float to the top of a page. At the bottom, a worked example too tall for the space left above one jumped to the next page and left a hole.
+  set figure(placement: top)
   set place(clearance: 2em)
 
   show heading.where(level: 1): it => {
     counter(figure.where(kind: image)).update(0)
     counter(figure.where(kind: table)).update(0)
+    // Figures still waiting to be placed go out with their own chapter, never above the next chapter's title.
+    if it.outlined { place.flush() }
     pagebreak(weak: true)
     v(2em)
     text(size: 1.6em, it)

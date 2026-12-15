@@ -3,7 +3,7 @@
 #show: chapter.with(4)
 
 // image() resolves paths from the file that calls it, so this must live here, not in the template.
-#let fig(path, caption, width: 85%, placement: auto) = figure(image(path, width: width), caption: caption, placement: placement)
+#let fig(path, caption, width: 85%, placement: top) = figure(image(path, width: width), caption: caption, placement: placement)
 #let q(n, s) = [#n #ce(s)]
 #let xq(n, s) = [#n #x(s)]
 
@@ -24,7 +24,7 @@ The arrow shows the transformation that occurs between the reactants and product
 
 Let's use methane (natural gas) burning in oxygen as the example. In @fig4-anatomy, I labeled every part of this equation.
 
-#fig("figures/anatomy.svg", [The parts of a chemical equation for methane burning in oxygen. Coefficients count units, subscripts count atoms in one unit, and the state symbol is the phase of each substance], width: 92%) <fig4-anatomy>
+#fig("figures/anatomy.svg", [The parts of a chemical equation for methane burning in oxygen. Coefficients count units, subscripts count atoms in one unit, and the state symbol is the phase of each substance], width: 92%, placement: bottom) <fig4-anatomy>
 
 Coefficients and subscripts are *not* the same thing! If you change a subscript, you change what the substance is. #ce("H2O") is water, but #ce("H2O2") is hydrogen peroxide. When we balance an equation, we are only allowed to change the coefficients.
 

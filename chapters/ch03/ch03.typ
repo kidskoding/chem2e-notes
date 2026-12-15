@@ -3,7 +3,7 @@
 #show: chapter.with(3)
 
 // image() resolves paths from the file that calls it, so this must live here, not in the template.
-#let fig(path, caption, width: 85%, placement: auto) = figure(image(path, width: width), caption: caption, placement: placement)
+#let fig(path, caption, width: 85%, placement: top) = figure(image(path, width: width), caption: caption, placement: placement)
 #let q(n, s) = [#n #ce(s)]
 #let xq(n, s) = [#n #x(s)]
 #let avo = $6.022 times 10^23$
@@ -36,6 +36,7 @@ These are the atomic masses we will use in this chapter. They're rounded the way
     [copper], [Cu], [63.55], [gold], [Au], [196.97],
   ),
   caption: [Average atomic masses used in this chapter. The same numbers in g/mol are the molar masses],
+  placement: bottom,
 ) <tab3-masses>
 
 To find a formula mass, count how many of each atom are in the formula, multiply each count by that element's atomic mass, and add everything up. The subscripts tell you how many of each atom there are, so this is just multiplication and addition.
@@ -569,7 +570,6 @@ All the concentration units from this chapter are summarized in @tab3-units.
     [volume percentage], [mL solute / mL solution × 100], [solution], [liquid in liquid (alcohol)],
     [mass-volume %], [g solute / mL solution × 100], [solution], [medicine (saline)],
   )},
-  placement: none,
   caption: [Concentration units. Molality is the only one with solvent on the bottom, and the rest use the whole solution],
 ) <tab3-units>
 

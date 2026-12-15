@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="362.88pt" height="194.256pt" viewBox="0 0 362.88 194.256" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="365.76pt" height="175.68pt" viewBox="0 0 365.76 175.68" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -20,92 +20,92 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 194.256 
-L 362.88 194.256 
-L 362.88 0 
+   <path d="M 0 175.68 
+L 365.76 175.68 
+L 365.76 0 
 L 0 0 
-L 0 194.256 
+L 0 175.68 
 z
 " style="fill: none"/>
   </g>
   <g id="axes_1">
    <g id="line2d_1">
-    <path d="M 20.736 138.464842 
-L 98.112 138.464842 
-" clip-path="url(#p3e2e017b6f)" style="fill: none; stroke: #1f2430; stroke-width: 2.2"/>
+    <path d="M 22.176 126.224842 
+L 99.552 126.224842 
+" clip-path="url(#p3c268d6b91)" style="fill: none; stroke: #1f2430; stroke-width: 2.2"/>
    </g>
    <g id="line2d_2">
-    <path d="M 127.872 26.193979 
-L 205.248 26.193979 
-" clip-path="url(#p3e2e017b6f)" style="fill: none; stroke: #1f2430; stroke-width: 2.2"/>
+    <path d="M 129.312 13.953979 
+L 206.688 13.953979 
+" clip-path="url(#p3c268d6b91)" style="fill: none; stroke: #1f2430; stroke-width: 2.2"/>
    </g>
    <g id="line2d_3">
-    <path d="M 235.008 169.054105 
-L 312.384 169.054105 
-" clip-path="url(#p3e2e017b6f)" style="fill: none; stroke: #1f2430; stroke-width: 2.2"/>
+    <path d="M 236.448 156.814105 
+L 313.824 156.814105 
+" clip-path="url(#p3c268d6b91)" style="fill: none; stroke: #1f2430; stroke-width: 2.2"/>
    </g>
    <g id="patch_2">
-    <path d="M 104.064 138.464842 
-Q 112.992 82.329411 121.639025 27.960629 
-" clip-path="url(#p3e2e017b6f)" style="fill: none; stroke: #f47230; stroke-width: 1.6; stroke-linecap: round"/>
-    <path d="M 118.51488 32.324082 
-L 121.639025 27.960629 
-L 123.2553 33.078017 
+    <path d="M 105.504 126.224842 
+Q 114.432 70.089411 123.079025 15.720629 
+" clip-path="url(#p3c268d6b91)" style="fill: none; stroke: #f47230; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 119.95488 20.084082 
+L 123.079025 15.720629 
+L 124.6953 20.838017 
 z
-" clip-path="url(#p3e2e017b6f)" style="fill: #f47230; stroke: #f47230; stroke-width: 1.6; stroke-linecap: round"/>
+" clip-path="url(#p3c268d6b91)" style="fill: #f47230; stroke: #f47230; stroke-width: 1.6; stroke-linecap: round"/>
    </g>
    <g id="patch_3">
-    <path d="M 211.2 26.193979 
-Q 220.128 97.624042 228.834138 167.279062 
-" clip-path="url(#p3e2e017b6f)" style="fill: none; stroke: #257de0; stroke-width: 1.6; stroke-linecap: round"/>
-    <path d="M 230.620292 162.218464 
-L 228.834138 167.279062 
-L 225.857351 162.813781 
+    <path d="M 212.64 13.953979 
+Q 221.568 85.384042 230.274138 155.039062 
+" clip-path="url(#p3c268d6b91)" style="fill: none; stroke: #257de0; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 232.060292 149.978464 
+L 230.274138 155.039062 
+L 227.297351 150.573781 
 z
-" clip-path="url(#p3e2e017b6f)" style="fill: #257de0; stroke: #257de0; stroke-width: 1.6; stroke-linecap: round"/>
+" clip-path="url(#p3c268d6b91)" style="fill: #257de0; stroke: #257de0; stroke-width: 1.6; stroke-linecap: round"/>
    </g>
    <g id="line2d_4">
-    <path d="M 59.424 183.108632 
-L 273.696 183.108632 
-" clip-path="url(#p3e2e017b6f)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #008a17"/>
+    <path d="M 60.864 170.868632 
+L 275.136 170.868632 
+" clip-path="url(#p3c268d6b91)" style="fill: none; stroke-dasharray: 3,2; stroke-dashoffset: 0; stroke: #008a17"/>
    </g>
    <g id="text_1">
-    <text style="font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="59.424" y="136.68908" transform="rotate(-0 59.424 136.68908)">H<tspan baseline-shift="-0.25em" font-size="72%">2</tspan> + Cl<tspan baseline-shift="-0.25em" font-size="72%">2</tspan></text>
+    <text style="font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="60.864" y="124.44908" transform="rotate(-0 60.864 124.44908)">H<tspan baseline-shift="-0.25em" font-size="72%">2</tspan> + Cl<tspan baseline-shift="-0.25em" font-size="72%">2</tspan></text>
    </g>
    <g id="text_2">
-    <text style="font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="166.56" y="23.824216" transform="rotate(-0 166.56 23.824216)">2H + 2Cl (separate atoms)</text>
+    <text style="font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="168" y="11.584216" transform="rotate(-0 168 11.584216)">2H + 2Cl (separate atoms)</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="273.696" y="167.278343" transform="rotate(-0 273.696 167.278343)">2HCl</text>
+    <text style="font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="275.136" y="155.038343" transform="rotate(-0 275.136 155.038343)">2HCl</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(39.693047 45.558325)">break bonds</text>
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(36.058633 55.834692)">(energy in, +)</text>
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(21.85168 67.365474)">436 + 243 = +679 kJ</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(41.133047 33.318325)">break bonds</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(37.498633 43.594692)">(energy in, +)</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(23.29168 55.125474)">436 + 243 = +679 kJ</text>
    </g>
    <g id="text_5">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #257de0" transform="translate(276.450563 54.352959)">form bonds</text>
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #257de0" transform="translate(268.565484 64.582842)">(energy out, −)</text>
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #257de0" transform="translate(264.03525 75.632842)">2(432) = −864 kJ</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #257de0" transform="translate(277.890562 42.112959)">form bonds</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #257de0" transform="translate(270.005484 52.342842)">(energy out, −)</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #257de0" transform="translate(265.47525 63.392842)">2(432) = −864 kJ</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #008a17" x="166.56" y="178.288421" transform="rotate(-0 166.56 178.288421)">ΔH = 679 − 864 = −185 kJ (exothermic)</text>
+    <text style="font-size: 9px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #008a17" x="168" y="166.048421" transform="rotate(-0 168 166.048421)">ΔH = 679 − 864 = −185 kJ (exothermic)</text>
    </g>
    <g id="patch_4">
-    <path d="M 273.696 181.108195 
-Q 273.696 176.080262 273.696 171.05233 
+    <path d="M 275.136 168.868195 
+Q 275.136 163.840262 275.136 158.81233 
 " style="fill: none; stroke: #008a17; stroke-linecap: round"/>
    </g>
    <g id="patch_5">
-    <path d="M 59.424 181.111323 
-Q 59.424 160.788911 59.424 140.466499 
+    <path d="M 60.864 168.871323 
+Q 60.864 148.548911 60.864 128.226499 
 " style="fill: none; stroke: #008a17; stroke-linecap: round"/>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p3e2e017b6f">
-   <rect x="2.88" y="2.88" width="357.12" height="188.496"/>
+  <clipPath id="p3c268d6b91">
+   <rect x="4.32" y="-9.36" width="357.12" height="188.496"/>
   </clipPath>
  </defs>
 </svg>

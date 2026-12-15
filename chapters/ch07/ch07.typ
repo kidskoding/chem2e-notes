@@ -3,7 +3,7 @@
 #show: chapter.with(7)
 
 // image() resolves paths from the file that calls it, so this must live here, not in the template.
-#let fig(path, caption, width: 85%, placement: auto) = figure(image(path, width: width), caption: caption, placement: placement)
+#let fig(path, caption, width: 85%, placement: top) = figure(image(path, width: width), caption: caption, placement: placement)
 #let q(n, s) = [#n #ce(s)]
 #let xq(n, s) = [#n #x(s)]
 
@@ -19,7 +19,7 @@ An *ionic bond* is the electrostatic attraction between oppositely charged ions.
 
 The classic example is sodium chloride. As shown in @fig7-transfer, sodium (2, 8, 1) has one lonely electron in its outer shell, and chlorine (2, 8, 7) is one electron short of a full shell. Sodium gives its electron to chlorine. Now #ce("Na^+") looks like neon and #ce("Cl^-") looks like argon, and the opposite charges pull the two ions together.
 
-#fig("figures/transfer.svg", [Sodium gives its one valence electron to chlorine. Both ions end up with a full outer shell, like the nearest noble gas, and the opposite charges attract], width: 92%) <fig7-transfer>
+#fig("figures/transfer.svg", [Sodium gives its one valence electron to chlorine. Both ions end up with a full outer shell, like the nearest noble gas, and the opposite charges attract], width: 92%, placement: bottom) <fig7-transfer>
 
 Losing an electron actually *costs* sodium energy (its first ionization energy is 496 kJ/mol), and chlorine only gets back 349 kJ/mol when it grabs that electron. So why does it happen at all? The payoff comes when the ions come together into a solid. That attraction releases a huge amount of energy, way more than the cost of making the ions. We'll put numbers on this in the Born-Haber section.
 

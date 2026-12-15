@@ -3,7 +3,7 @@
 #show: chapter.with(6)
 
 // image() resolves paths from the file that calls it, so this must live here, not in the template.
-#let fig(path, caption, width: 85%, placement: auto) = figure(image(path, width: width), caption: caption, placement: placement)
+#let fig(path, caption, width: 85%, placement: top) = figure(image(path, width: width), caption: caption, placement: placement)
 // Electron configurations from plain strings: "[Ne] 3s2 3p4".
 #let ec(s) = s.split(" ").map(t => {
   let m = t.match(regex("^(\d+[spdf])(\d+)$"))
