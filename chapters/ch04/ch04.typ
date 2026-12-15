@@ -213,7 +213,7 @@ This one uses a single arrow because a strong acid plus a strong base goes to co
 #term("Oxidizing agent")[the thing that causes something else to be oxidized. It gets reduced itself.]
 #term("Reducing agent")[the thing that causes something else to be reduced. It gets oxidized itself.]
 
-#align(center, block(stroke: 1pt + ink, inset: 8pt, radius: 2pt)[*OIL RIG*: Oxidation Is Loss, Reduction Is Gain (of electrons)])
+#warn[*OIL RIG*: Oxidation Is Loss, Reduction Is Gain (of electrons)]
 
 #term("Oxidation number")[an imaginary "charge" an atom would have if all its bonds were completely ionic. It's a bookkeeping tool to keep track of where electrons go.]
 
@@ -506,13 +506,13 @@ The whole calculation is mapped out in @fig-combmath.
 #summary[Chapter 4 Calculations][
   #set par(spacing: 0.75em)
   #grid(
-    columns: (1fr, 1fr), column-gutter: 16pt, row-gutter: 9pt,
-    [*Moles from mass:* $n = m / M$ (M = molar mass)],
-    [*Moles from solution:* $n = M times V$ (V in L)],
-    [*Mole ratio:* $"mol B" = "mol A" times ("coef B") / ("coef A")$],
-    [*Percent yield:* $"actual" / "theoretical" times 100%$],
+    columns: (auto, 1fr), column-gutter: 14pt, row-gutter: 9pt,
+    [*Moles from mass:* $n = m / M$ #box[(M = molar mass)]],
     [*Molarity:* $M = "mol solute" / "L solution"$],
-    [*Percent by mass:* $"mass part" / "mass sample" times 100%$],
+    [*Moles from solution:* $n = M times V$ #box[(V in L)]],
+    [*Percent yield:* #box[$"actual" / "theoretical" times 100%$]],
+    [*Percent by mass:* #box[$"mass part" / "mass sample" times 100%$]],
+    [*Mole ratio:* #box[$"mol B" = "mol A" times ("coef B") / ("coef A")$]],
   )
   #v(4pt)
   *Path for every problem:* given amount → moles → (mole ratio) → moles → what's asked. Limiting reactant = the one that makes the LEAST product.

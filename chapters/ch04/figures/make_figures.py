@@ -128,7 +128,7 @@ def beaker(ax, x0, y0, w, h, liquid=0.78, label=None):
 # ---------------------------------------------------------------- 4.1
 
 def fig_anatomy():
-    fig, ax = canvas(7.0, 3.0, (0, 14), (-0.4, 6.2))
+    fig, ax = canvas(7.0, 2.48, (0, 14), (0.75, 6.2))
     y = 2.3
     fig.canvas.draw()
     rend = fig.canvas.get_renderer()
