@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="440.480094pt" height="110.982857pt" viewBox="0 0 440.480094 110.982857" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T14:41:49.932220</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 110.982857 
+L 440.480094 110.982857 
+L 440.480094 -0 
+L 0 -0 
+L 0 110.982857 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 57.628406 42.338571 
+L 186.526406 42.338571 
+Q 190.472263 42.338571 190.472263 38.392714 
+L 190.472263 21.294 
+Q 190.472263 17.348143 186.526406 17.348143 
+L 57.628406 17.348143 
+Q 53.682549 17.348143 53.682549 21.294 
+L 53.682549 38.392714 
+Q 53.682549 42.338571 57.628406 42.338571 
+z
+" clip-path="url(#pb89be1c51d)" style="fill: #eaf1f8; stroke: #257de0; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 57.628406 85.743 
+L 186.526406 85.743 
+Q 190.472263 85.743 190.472263 81.797143 
+L 190.472263 64.698429 
+Q 190.472263 60.752571 186.526406 60.752571 
+L 57.628406 60.752571 
+Q 53.682549 60.752571 53.682549 64.698429 
+L 53.682549 81.797143 
+Q 53.682549 85.743 57.628406 85.743 
+z
+" clip-path="url(#pb89be1c51d)" style="fill: #fdeee5; stroke: #f47230; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 194.418121 85.743 
+L 323.316121 85.743 
+Q 327.261978 85.743 327.261978 81.797143 
+L 327.261978 64.698429 
+Q 327.261978 60.752571 323.316121 60.752571 
+L 194.418121 60.752571 
+Q 190.472263 60.752571 190.472263 64.698429 
+L 190.472263 81.797143 
+Q 190.472263 85.743 194.418121 85.743 
+z
+" clip-path="url(#pb89be1c51d)" style="fill: #fdeee5; stroke: #f47230; stroke-width: 1.2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="122.077406" y="32.44303" transform="rotate(-0 122.077406 32.44303)">C<tspan baseline-shift="-0.25em" font-size="72%">3</tspan>H<tspan baseline-shift="-0.25em" font-size="72%">4</tspan>O<tspan baseline-shift="-0.25em" font-size="72%">3</tspan>   88.06 g/mol</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: end; fill: #257de0" x="48.421406" y="32.313128" transform="rotate(-0 48.421406 32.313128)">empirical</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="122.077406" y="75.847088" transform="rotate(-0 122.077406 75.847088)">C<tspan baseline-shift="-0.25em" font-size="72%">3</tspan>H<tspan baseline-shift="-0.25em" font-size="72%">4</tspan>O<tspan baseline-shift="-0.25em" font-size="72%">3</tspan></text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="258.867121" y="75.847088" transform="rotate(-0 258.867121 75.847088)">C<tspan baseline-shift="-0.25em" font-size="72%">3</tspan>H<tspan baseline-shift="-0.25em" font-size="72%">4</tspan>O<tspan baseline-shift="-0.25em" font-size="72%">3</tspan></text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: end; fill: #f47230" x="48.421406" y="75.717556" transform="rotate(-0 48.421406 75.717556)">molecular</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #f47230" x="190.472263" y="100.048716" transform="rotate(-0 190.472263 100.048716)">C<tspan baseline-shift="-0.25em" font-size="72%">6</tspan>H<tspan baseline-shift="-0.25em" font-size="72%">8</tspan>O<tspan baseline-shift="-0.25em" font-size="72%">6</tspan>   176.12 g/mol</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9.5px; font-family: 'New Computer Modern'; fill: #008a17" transform="translate(343.045406 48.828423)">n = 176.12 ÷ 88.06</text>
+    <text style="font-size: 9.5px; font-family: 'New Computer Modern'; fill: #008a17" transform="translate(343.045406 61.178423)">= 2.000</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb89be1c51d">
+   <rect x="27.376835" y="2.88" width="368.28" height="105.222857"/>
+  </clipPath>
+ </defs>
+</svg>

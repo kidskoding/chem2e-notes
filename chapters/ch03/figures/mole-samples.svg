@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="402.968281pt" height="192.195477pt" viewBox="0 0 402.968281 192.195477" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T14:41:49.612655</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 192.195477 
+L 402.968281 192.195477 
+L 402.968281 0 
+L 0 0 
+L 0 192.195477 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 42.968281 161.910828 
+L 400.088281 161.910828 
+L 400.088281 6.678828 
+L 42.968281 6.678828 
+L 42.968281 161.910828 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 59.201009 161.910828 
+L 95.01699 161.910828 
+L 95.01699 157.249987 
+L 59.201009 157.249987 
+z
+" clip-path="url(#pa36905366e)" style="fill: #3d3d3d; stroke: #1f2430; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 116.968721 161.910828 
+L 152.784703 161.910828 
+L 152.784703 154.917627 
+L 116.968721 154.917627 
+z
+" clip-path="url(#pa36905366e)" style="fill: #257de0; stroke: #1f2430; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 174.736434 161.910828 
+L 210.552416 161.910828 
+L 210.552416 139.231433 
+L 174.736434 139.231433 
+z
+" clip-path="url(#pa36905366e)" style="fill: #6a4ce2; stroke: #1f2430; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 232.504147 161.910828 
+L 268.320129 161.910828 
+L 268.320129 137.248344 
+L 232.504147 137.248344 
+z
+" clip-path="url(#pa36905366e)" style="fill: #f47230; stroke: #1f2430; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 290.271859 161.910828 
+L 326.087841 161.910828 
+L 326.087841 91.994335 
+L 290.271859 91.994335 
+z
+" clip-path="url(#pa36905366e)" style="fill: #00b894; stroke: #1f2430; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 348.039572 161.910828 
+L 383.855554 161.910828 
+L 383.855554 29.071044 
+L 348.039572 29.071044 
+z
+" clip-path="url(#pa36905366e)" style="fill: #ee7fac; stroke: #1f2430; stroke-width: 0.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m45a21bf798" d="M 0 0 
+L 0 3.5 
+" style="stroke: #5b6170; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m45a21bf798" x="77.108999" y="161.910828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(73.857085 176.219666)">C</text>
+      <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(62.147007 186.42199)">carbon</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m45a21bf798" x="134.876712" y="161.910828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(125.982259 176.219666)">H<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>O</text>
+      <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(122.450111 186.421326)">water</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m45a21bf798" x="192.644425" y="161.910828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(181.780362 176.22033)">NaCl</text>
+      <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(172.674073 186.422654)">table salt</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m45a21bf798" x="250.412138" y="161.910828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(244.422958 176.219666)">Cu</text>
+      <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(235.485341 186.421326)">copper</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m45a21bf798" x="308.17985" y="161.910828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(290.92153 176.219666)">C<tspan baseline-shift="-0.25em" font-size="72%">6</tspan>H<tspan baseline-shift="-0.25em" font-size="72%">12</tspan>O<tspan baseline-shift="-0.25em" font-size="72%">6</tspan></text>
+      <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(291.727702 186.42199)">glucose</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m45a21bf798" x="365.947563" y="161.910828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(345.281274 176.219666)">C<tspan baseline-shift="-0.25em" font-size="72%">12</tspan>H<tspan baseline-shift="-0.25em" font-size="72%">22</tspan>O<tspan baseline-shift="-0.25em" font-size="72%">11</tspan></text>
+      <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(349.363266 186.421326)">sucrose</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <defs>
+       <path id="md1e2776d54" d="M 0 0 
+L -3.5 0 
+" style="stroke: #5b6170; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#md1e2776d54" x="42.968281" y="161.910828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end; fill: #5b6170" x="35.968281" y="165.709656" transform="rotate(-0 35.968281 165.709656)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#md1e2776d54" x="42.968281" y="123.102828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end; fill: #5b6170" x="35.968281" y="126.901656" transform="rotate(-0 35.968281 126.901656)">100</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#md1e2776d54" x="42.968281" y="84.294828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end; fill: #5b6170" x="35.968281" y="88.093656" transform="rotate(-0 35.968281 88.093656)">200</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#md1e2776d54" x="42.968281" y="45.486828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end; fill: #5b6170" x="35.968281" y="49.285656" transform="rotate(-0 35.968281 49.285656)">300</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#md1e2776d54" x="42.968281" y="6.678828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end; fill: #5b6170" x="35.968281" y="10.477656" transform="rotate(-0 35.968281 10.477656)">400</text>
+     </g>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="10.478438" y="84.294828" transform="rotate(-90 10.478438 84.294828)">mass of 1 mol (g)</text>
+    </g>
+   </g>
+   <g id="patch_9">
+    <path d="M 42.968281 161.910828 
+L 42.968281 6.678828 
+" style="fill: none; stroke: #5b6170; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 42.968281 161.910828 
+L 400.088281 161.910828 
+" style="fill: none; stroke: #5b6170; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="77.108999" y="152.103355" transform="rotate(-0 77.108999 152.103355)">12.01 g</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="134.876712" y="149.770994" transform="rotate(-0 134.876712 149.770994)">18.02 g</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="192.644425" y="134.084801" transform="rotate(-0 192.644425 134.084801)">58.44 g</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="250.412138" y="132.101712" transform="rotate(-0 250.412138 132.101712)">63.55 g</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="308.17985" y="86.847703" transform="rotate(-0 308.17985 86.847703)">180.16 g</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="365.947563" y="23.924412" transform="rotate(-0 365.947563 23.924412)">342.30 g</text>
+   </g>
+   <g id="text_19">
+    <text style="font-style: italic; font-size: 8.5px; font-family: 'New Computer Modern'; text-anchor: start; fill: #5b6170" x="59.778686" y="18.589168" transform="rotate(-0 59.778686 18.589168)">every bar is 6.022 × 10<tspan baseline-shift="0.4em" font-size="72%">23</tspan> particles</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa36905366e">
+   <rect x="42.968281" y="6.678828" width="357.12" height="155.232"/>
+  </clipPath>
+ </defs>
+</svg>
