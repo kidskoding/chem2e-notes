@@ -21,7 +21,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 | 9 | Gases | done | |
 | 10 | Liquids and Solids | done | |
 | 11 | Solutions and Colloids | done | |
-| 12 | Kinetics | not started | |
+| 12 | Kinetics | done | |
 | 13 | Fundamental Equilibrium Concepts | done | |
 | 14 | Acid-Base Equilibria | done | ap-ch8 p01-p57, ap-ch4 p32-p35 |
 | 15 | Equilibria of Other Reaction Classes | not started | ap-ch8 p01 (Lewis definition) |
@@ -128,7 +128,9 @@ Written in the CS 225 style, with colored figures and numbered tables. No AP not
 - 11.4 Colligative Properties
 - 11.5 Colloids
 
-### 12. Kinetics (not started)
+### 12. Kinetics (done)
+
+Written in the CS 225 style, with colored figures and numbered tables. No AP notes map here. `chapters/ch12/`.
 
 - 12.1 Chemical Reaction Rates
 - 12.2 Factors Affecting Reaction Rates

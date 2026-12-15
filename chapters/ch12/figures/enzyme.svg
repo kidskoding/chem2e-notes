@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="385.2pt" height="121.667229pt" viewBox="0 0 385.2 121.667229" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 121.667229 
+L 385.2 121.667229 
+L 385.2 0 
+L 0 0 
+L 0 121.667229 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 2.88 98.460086 
+L 70.637143 98.460086 
+L 70.637143 57.8058 
+L 46.922143 57.8058 
+L 36.758571 74.745086 
+L 26.595 57.8058 
+L 2.88 57.8058 
+z
+" clip-path="url(#p3a6940f9ac)" style="fill: #e6f4ea; stroke: #008a17; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 79.106786 71.357229 
+Q 89.270357 71.357229 97.980484 71.357229 
+" clip-path="url(#p3a6940f9ac)" style="fill: none; stroke: #1f2430; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 93.980484 69.357229 
+L 97.980484 71.357229 
+L 93.980484 73.357229 
+z
+" clip-path="url(#p3a6940f9ac)" style="fill: #1f2430; stroke: #1f2430; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 107.903571 98.460086 
+L 175.660714 98.460086 
+L 175.660714 57.8058 
+L 151.945714 57.8058 
+L 141.782143 74.745086 
+L 131.618571 57.8058 
+L 107.903571 57.8058 
+z
+" clip-path="url(#p3a6940f9ac)" style="fill: #e6f4ea; stroke: #008a17; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 199.375714 98.460086 
+L 267.132857 98.460086 
+L 267.132857 57.8058 
+L 243.417857 57.8058 
+L 238.336071 62.887586 
+L 233.254286 64.581514 
+L 228.1725 62.887586 
+L 223.090714 57.8058 
+L 199.375714 57.8058 
+z
+" clip-path="url(#p3a6940f9ac)" style="fill: #e6f4ea; stroke: #008a17; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 275.6025 71.357229 
+Q 285.766071 71.357229 294.476199 71.357229 
+" clip-path="url(#p3a6940f9ac)" style="fill: none; stroke: #1f2430; stroke-width: 1.3; stroke-linecap: round"/>
+    <path d="M 290.476199 69.357229 
+L 294.476199 71.357229 
+L 290.476199 73.357229 
+z
+" clip-path="url(#p3a6940f9ac)" style="fill: #1f2430; stroke: #1f2430; stroke-width: 1.3; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 304.399286 98.460086 
+L 372.156429 98.460086 
+L 372.156429 57.8058 
+L 348.441429 57.8058 
+L 338.277857 74.745086 
+L 328.114286 57.8058 
+L 304.399286 57.8058 
+z
+" clip-path="url(#p3a6940f9ac)" style="fill: #e6f4ea; stroke: #008a17; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="90.964286" y="10.3758" transform="rotate(-0 90.964286 10.3758)">(a) lock and key</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.6px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #008a17" x="36.758571" y="86.602586" transform="rotate(-0 36.758571 86.602586)">enzyme</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 26.595 17.151514 
+L 26.595 30.702943 
+L 36.758571 47.642229 
+L 46.922143 30.702943 
+L 46.922143 17.151514 
+z
+" clip-path="url(#p3a6940f9ac)" style="fill: #fdeee5; stroke: #f47230; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.4px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #f47230" x="49.463036" y="26.497629" transform="rotate(-0 49.463036 26.497629)">substrate</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.6px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #008a17" x="141.782143" y="86.602586" transform="rotate(-0 141.782143 86.602586)">enzyme</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 131.618571 44.254371 
+L 131.618571 57.8058 
+L 141.782143 74.745086 
+L 151.945714 57.8058 
+L 151.945714 44.254371 
+z
+" clip-path="url(#p3a6940f9ac)" style="fill: #fdeee5; stroke: #f47230; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9.3px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="287.46" y="10.3758" transform="rotate(-0 287.46 10.3758)">(b) induced fit</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.6px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #008a17" x="233.254286" y="86.602586" transform="rotate(-0 233.254286 86.602586)">enzyme</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 223.090714 17.151514 
+L 223.090714 30.702943 
+L 233.254286 47.642229 
+L 243.417857 30.702943 
+L 243.417857 17.151514 
+z
+" clip-path="url(#p3a6940f9ac)" style="fill: #fdeee5; stroke: #f47230; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.4px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: start; fill: #f47230" x="245.95875" y="26.497629" transform="rotate(-0 245.95875 26.497629)">substrate</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.6px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #008a17" x="338.277857" y="86.602586" transform="rotate(-0 338.277857 86.602586)">enzyme</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 328.114286 44.254371 
+L 328.114286 57.8058 
+L 338.277857 74.745086 
+L 348.441429 57.8058 
+L 348.441429 44.254371 
+z
+" clip-path="url(#p3a6940f9ac)" style="fill: #fdeee5; stroke: #f47230; stroke-width: 1.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.4px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="90.964286" y="112.853164" transform="rotate(-0 90.964286 112.853164)">the substrate already fits the pocket</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.4px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="287.46" y="112.853164" transform="rotate(-0 287.46 112.853164)">the pocket changes shape as the substrate binds</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3a6940f9ac">
+   <rect x="2.88" y="3.600086" width="379.44" height="115.187143"/>
+  </clipPath>
+ </defs>
+</svg>
