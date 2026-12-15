@@ -71,7 +71,9 @@
   show heading: set block(above: 2em, below: 1em)
   show heading: set text(hyphenate: false)
   show figure: set block(above: 2.5em, below: 2.5em)
-  show outline.entry: set block(above: 1em)
+  show outline.entry: set block(above: 0.55em)
+  show outline.entry.where(level: 1): set block(above: 1.4em)
+  show outline.entry.where(level: 1): strong
   set figure(gap: 1em, numbering: n => numbering("1.1", counter(heading).get().first(), n))
   // Tables get their own "Table 4.1" counter, with the caption above the table like a textbook.
   show figure.where(kind: table): set figure.caption(position: top)
@@ -134,7 +136,7 @@
     Anirudh Konidala
   ]
   pagebreak()
-  outline(title: [Table of Contents], indent: 1.5em, target: heading.where(level: 1))
+  outline(title: [Table of Contents], indent: 1.5em, depth: 3)
 
   in-book.update(true)
   body
