@@ -23,13 +23,11 @@ By the end of this chapter you should be able to find the pH of pretty much anyt
 
 == Brønsted-Lowry Acids and Bases
 
-There are 3 definitions of acids and bases. Each one is wider than the one before it, as shown in @fig14-definitions.
+There are 3 definitions of acids and bases. Each one is wider than the one before it.
 
 - *Arrhenius* - an acid makes #ce("H^+") in water and a base makes #ce("OH^-") in water. This only works for things dissolved in water
 - *Brønsted-Lowry* - an acid is an #ce("H^+") (proton) donor and a base is an #ce("H^+") acceptor. This is the one we use for this whole chapter
 - *Lewis* - an acid accepts an electron pair and a base donates an electron pair. This is the widest one, and it gets its own section in Chapter 15
-
-#fig("figures/definitions.svg", [The three definitions of acids and bases. Every Arrhenius acid is also a Brønsted-Lowry acid, and every Brønsted-Lowry acid is also a Lewis acid, but not the other way around], width: 88%) <fig14-definitions>
 
 Ammonia (#ce("NH3")) is the classic example of why we need Brønsted-Lowry. It doesn't have an OH in it, but it still makes a solution basic because it grabs an #ce("H^+") off of water. So a base doesn't need to contain OH. It just needs to accept #ce("H^+"), and the #ce("OH^-") is what's left of the water it took it from.
 
@@ -60,9 +58,7 @@ Some things can act as an acid *or* a base, depending on what they're mixed with
 - *Amphiprotic* - can either donate or accept an #ce("H^+")
 - *Amphoteric* - can act as either an acid or a base (amphiprotic is the Brønsted-Lowry version of this)
 
-The biggest example is water. In @fig14-water-both, water is the base when it reacts with HCl, because it takes the #ce("H^+") and becomes #ce("H3O^+"). With ammonia it flips and becomes the acid, because it gives an #ce("H^+") to #ce("NH3") and turns into #ce("OH^-").
-
-#fig("figures/water-both-ways.svg", [Water is amphiprotic. It's a base with HCl (it gains an #ce("H^+")) and an acid with #ce("NH3") (it loses an #ce("H^+")). The brackets connect each conjugate pair that water is part of], width: 88%) <fig14-water-both>
+The biggest example is water. Water is the base when it reacts with HCl, because it takes the #ce("H^+") and becomes #ce("H3O^+"). With ammonia it flips and becomes the acid, because it gives an #ce("H^+") to #ce("NH3") and turns into #ce("OH^-").
 
 Other amphiprotic species are the ions in the middle of a polyprotic acid, like #ce("HCO3^-"), #ce("HSO3^-") and #ce("H2PO4^-"). They still have an H to give away, and they also have a negative charge to grab one.
 
@@ -231,75 +227,9 @@ $ K_b = (#ce("[HB^+]") #ce("[OH^-]")) / #ce("[B]") $
 - #ce("HB^+") - its conjugate acid
 - #ce("OH^-") - the hydroxide it makes
 
-=== Finding the pH of a Weak Acid
+=== Relative Strengths of Conjugate Acid-Base Pairs <sec14-kakb>
 
-Since a weak acid doesn't ionize all the way, we need an ICE table (Initial, Change, Equilibrium) to find out how much #ce("H3O^+") it actually makes. This is the same ICE table from Chapter 13. The steps are:
-
-+ Write the ionization equation and the $K_a$ expression
-+ Make an ICE table. Start with the acid's concentration and 0 for the products, then −x for the acid and +x for each product
-+ Plug the equilibrium row into $K_a$ and solve for x
-+ x is #ce("[H3O^+]"), so take its negative log to get the pH
-
-*Ex.* A 0.065 M solution of a weak acid HA has $K_a = 1.3 times 10^(-6)$. What's the pH?
-
-*Solution*
-
-+ #rxn("HA(aq) + H2O(l) <=> H3O^+(aq) + A^-(aq)")
-+ #ice(([#ce("HA")], [#ce("H3O^+")], [#ce("A^-")]), ([0.065 M], [0], [0]), ([−x], [+x], [+x]), ([0.065 − x], [x], [x]))
-+ $ 1.3 times 10^(-6) = (x)(x) / (0.065 - x) approx x^2 / 0.065 $
-  $ x^2 = 8.45 times 10^(-8) #h(2em) x = 2.9 times 10^(-4) "M" = #ce("[H3O^+]") $
-+ $ "pH" = -log(2.9 times 10^(-4)) = #ans[3.54] $
-
-In step 3 we dropped the x in $0.065 - x$. This is the *small x approximation*. $K_a$ is so small that x ends up tiny compared to 0.065 (here it's $2.9 times 10^(-4)$, which is 0.45% of 0.065), so subtracting it barely changes anything. It saves you from doing the quadratic formula. Very Useful!
-
-The rule of thumb is that it's OK as long as x comes out to less than 5% of the starting concentration. Always check it after. If it's more than 5%, go back and solve the quadratic.
-
-=== Finding the pH of a Weak Base
-
-A weak base is the exact same process with $K_b$, except x is #ce("[OH^-]") instead of #ce("[H3O^+]"). So the steps are:
-
-+ Find $K_b$ (sometimes you're given the $K_a$ of the conjugate acid instead, see @sec14-kakb)
-+ ICE table to find x = #ce("[OH^-]")
-+ Get the pOH, then pH = 14 − pOH
-
-*Ex.* What's the pH of 0.25 M ammonia? The $K_a$ of its conjugate acid #ce("NH4^+") is $5.6 times 10^(-10)$.
-
-*Solution*
-
-+ $ K_b = K_w / K_a = (1.0 times 10^(-14)) / (5.6 times 10^(-10)) = 1.8 times 10^(-5) $
-+ #rxn("NH3(aq) + H2O(l) <=> NH4^+(aq) + OH^-(aq)")
-  #ice(([#ce("NH3")], [#ce("NH4^+")], [#ce("OH^-")]), ([0.25 M], [0], [0]), ([−x], [+x], [+x]), ([0.25 − x], [x], [x]))
-  $ 1.8 times 10^(-5) = x^2 / (0.25 - x) approx x^2 / 0.25 #h(2em) x = 2.1 times 10^(-3) "M" = #ce("[OH^-]") $
-  (x is 0.85% of 0.25, so the small x approximation is fine)
-+ $ "pOH" = -log(2.1 times 10^(-3)) = 2.68 #h(2em) "pH" = 14.00 - 2.68 = #ans[11.32] $
-
-=== Finding $K_a$ from the pH
-
-You can also go backwards. If you measure the pH of a weak acid solution, you know #ce("[H3O^+]") at equilibrium, which is x. Then you can fill in the whole ICE table and solve for $K_a$.
-
-*Ex.* A 0.0516 M solution of nitrous acid (#ce("HNO2")) has a pH of 2.34. What's its $K_a$?
-
-*Solution*
-
-+ $ #ce("[H3O^+]") = 10^(-2.34) = 4.6 times 10^(-3) "M" = x $
-+ #ice(([#ce("HNO2")], [#ce("H3O^+")], [#ce("NO2^-")]), ([0.0516 M], [0], [0]), ([−0.0046], [+0.0046], [+0.0046]), ([0.0470], [0.0046], [0.0046]))
-+ $ K_a = ((0.0046)(0.0046)) / 0.0470 = #ans[$4.4 times 10^(-4)$] $
-
-Here x is about 9% of 0.0516, which is more than 5%, so we didn't drop it. Since we already know x, there's no quadratic to solve anyway. We just subtract.
-
-=== Percent Ionization
-
-- *Percent ionization* (aka percent dissociation) - how much of the weak acid actually ionized, as a percent
-
-$ "percent ionization" = #ce("[H3O^+]")_"eq" / #ce("[HA]")_0 times 100% $
-
-For the 0.065 M HA example, it's $(2.9 times 10^(-4)) / 0.065 times 100% = 0.45%$. So less than half a percent of that acid ever gives up its #ce("H^+")! That's what "weak" means.
-
-Percent ionization goes *up* when the acid is *more dilute*. This is Le Châtelier's principle: adding water pushes the equilibrium toward the side with more dissolved particles (the ions). You can see this in @fig14-percent. Acetic acid is 0.42% ionized at 1.0 M, but 4.2% ionized at 0.010 M. The pH still goes up when you dilute (there's less acid overall), but a bigger fraction of it ionizes.
-
-#fig("figures/percent-ionization.svg", [Percent ionization of acetic acid ($K_a = 1.8 times 10^(-5)$) at different starting concentrations. The more dilute the acid, the bigger the fraction that ionizes], width: 80%) <fig14-percent>
-
-=== The Relationship Between $K_a$ and $K_b$ <sec14-kakb>
+==== The Relationship Between $K_a$ and $K_b$
 
 If you multiply the $K_a$ of an acid by the $K_b$ of its conjugate base, the HA and #ce("A^-") cancel out and you're left with $K_w$:
 
@@ -319,7 +249,7 @@ This also tells us how strong a conjugate is. The stronger the acid, the weaker 
 
 $ K_a = K_w / K_b = (1.0 times 10^(-14)) / (2.17 times 10^(-11)) = #ans[$4.61 times 10^(-4)$] $
 
-=== pH and pKa
+==== pH and pKa
 
 $K_a$ values have big negative exponents, so just like with pH, we take the negative log:
 
@@ -361,7 +291,77 @@ The two do connect in one important way. The $"p"K_a$ is the pH where the acid i
 
 This idea shows up again in buffers and titrations, so remember it!
 
-=== Why Some Acids Are Stronger Than Others
+=== Acid-Base Equilibrium Calculations
+
+==== Finding the pH of a Weak Acid
+
+Since a weak acid doesn't ionize all the way, we need an ICE table (Initial, Change, Equilibrium) to find out how much #ce("H3O^+") it actually makes. This is the same ICE table from Chapter 13. The steps are:
+
++ Write the ionization equation and the $K_a$ expression
++ Make an ICE table. Start with the acid's concentration and 0 for the products, then −x for the acid and +x for each product
++ Plug the equilibrium row into $K_a$ and solve for x
++ x is #ce("[H3O^+]"), so take its negative log to get the pH
+
+*Ex.* A 0.065 M solution of a weak acid HA has $K_a = 1.3 times 10^(-6)$. What's the pH?
+
+*Solution*
+
++ #rxn("HA(aq) + H2O(l) <=> H3O^+(aq) + A^-(aq)")
++ #ice(([#ce("HA")], [#ce("H3O^+")], [#ce("A^-")]), ([0.065 M], [0], [0]), ([−x], [+x], [+x]), ([0.065 − x], [x], [x]))
++ $ 1.3 times 10^(-6) = (x)(x) / (0.065 - x) approx x^2 / 0.065 $
+  $ x^2 = 8.45 times 10^(-8) #h(2em) x = 2.9 times 10^(-4) "M" = #ce("[H3O^+]") $
++ $ "pH" = -log(2.9 times 10^(-4)) = #ans[3.54] $
+
+In step 3 we dropped the x in $0.065 - x$. This is the *small x approximation*. $K_a$ is so small that x ends up tiny compared to 0.065 (here it's $2.9 times 10^(-4)$, which is 0.45% of 0.065), so subtracting it barely changes anything. It saves you from doing the quadratic formula. Very Useful!
+
+The rule of thumb is that it's OK as long as x comes out to less than 5% of the starting concentration. Always check it after. If it's more than 5%, go back and solve the quadratic.
+
+==== Finding the pH of a Weak Base
+
+A weak base is the exact same process with $K_b$, except x is #ce("[OH^-]") instead of #ce("[H3O^+]"). So the steps are:
+
++ Find $K_b$ (sometimes you're given the $K_a$ of the conjugate acid instead, see @sec14-kakb)
++ ICE table to find x = #ce("[OH^-]")
++ Get the pOH, then pH = 14 − pOH
+
+*Ex.* What's the pH of 0.25 M ammonia? The $K_a$ of its conjugate acid #ce("NH4^+") is $5.6 times 10^(-10)$.
+
+*Solution*
+
++ $ K_b = K_w / K_a = (1.0 times 10^(-14)) / (5.6 times 10^(-10)) = 1.8 times 10^(-5) $
++ #rxn("NH3(aq) + H2O(l) <=> NH4^+(aq) + OH^-(aq)")
+  #ice(([#ce("NH3")], [#ce("NH4^+")], [#ce("OH^-")]), ([0.25 M], [0], [0]), ([−x], [+x], [+x]), ([0.25 − x], [x], [x]))
+  $ 1.8 times 10^(-5) = x^2 / (0.25 - x) approx x^2 / 0.25 #h(2em) x = 2.1 times 10^(-3) "M" = #ce("[OH^-]") $
+  (x is 0.85% of 0.25, so the small x approximation is fine)
++ $ "pOH" = -log(2.1 times 10^(-3)) = 2.68 #h(2em) "pH" = 14.00 - 2.68 = #ans[11.32] $
+
+==== Finding $K_a$ from the pH
+
+You can also go backwards. If you measure the pH of a weak acid solution, you know #ce("[H3O^+]") at equilibrium, which is x. Then you can fill in the whole ICE table and solve for $K_a$.
+
+*Ex.* A 0.0516 M solution of nitrous acid (#ce("HNO2")) has a pH of 2.34. What's its $K_a$?
+
+*Solution*
+
++ $ #ce("[H3O^+]") = 10^(-2.34) = 4.6 times 10^(-3) "M" = x $
++ #ice(([#ce("HNO2")], [#ce("H3O^+")], [#ce("NO2^-")]), ([0.0516 M], [0], [0]), ([−0.0046], [+0.0046], [+0.0046]), ([0.0470], [0.0046], [0.0046]))
++ $ K_a = ((0.0046)(0.0046)) / 0.0470 = #ans[$4.4 times 10^(-4)$] $
+
+Here x is about 9% of 0.0516, which is more than 5%, so we didn't drop it. Since we already know x, there's no quadratic to solve anyway. We just subtract.
+
+==== Percent Ionization
+
+- *Percent ionization* (aka percent dissociation) - how much of the weak acid actually ionized, as a percent
+
+$ "percent ionization" = #ce("[H3O^+]")_"eq" / #ce("[HA]")_0 times 100% $
+
+For the 0.065 M HA example, it's $(2.9 times 10^(-4)) / 0.065 times 100% = 0.45%$. So less than half a percent of that acid ever gives up its #ce("H^+")! That's what "weak" means.
+
+Percent ionization goes *up* when the acid is *more dilute*. This is Le Châtelier's principle: adding water pushes the equilibrium toward the side with more dissolved particles (the ions). You can see this in @fig14-percent. Acetic acid is 0.42% ionized at 1.0 M, but 4.2% ionized at 0.010 M. The pH still goes up when you dilute (there's less acid overall), but a bigger fraction of it ionizes.
+
+#fig("figures/percent-ionization.svg", [Percent ionization of acetic acid ($K_a = 1.8 times 10^(-5)$) at different starting concentrations. The more dilute the acid, the bigger the fraction that ionizes], width: 80%) <fig14-percent>
+
+=== Effect of Molecular Structure on Acid-Base Strength
 
 Acid strength depends on how stable the conjugate base is once the acid gives away its #ce("H^+"). The more stable the conjugate base is, the more willing the acid is to let go of the #ce("H^+"), so the stronger the acid.
 
@@ -381,7 +381,7 @@ The best example of resonance is a *carboxylic acid*, R-COOH. R stands for the r
 
 Weak bases are mostly *nitrogenous bases*, like ammonia and amines. The lone pair on the N grabs an #ce("H^+"), the same way the carboxylate ion grabs one back.
 
-== Hydrolysis of Salt Solutions
+== Hydrolysis of Salts
 
 When you dissolve a salt in water, the ions can react with water too. That's called *hydrolysis*, and it means a salt solution doesn't have to be neutral. It all depends on where the ions came from (which acid and which base made the salt).
 
@@ -394,15 +394,28 @@ Put those together and you get the four cases in @fig14-salt-grid.
 
 #fig("figures/salt-grid.svg", [Whether a salt solution is acidic, basic or neutral depends on where its cation and anion came from. If both ions react with water, the one with the bigger K wins], width: 90%) <fig14-salt-grid>
 
+Calculating the pH is the exact same weak acid or weak base ICE table from before. The only trick is that you're usually given the $K$ of the *partner* (like the $K_a$ of acetic acid), so you have to flip it with $K_a times K_b = K_w$ first.
+
+=== Salts with Acidic Ions
+
 For example, ammonium chloride makes an acidic solution because the #ce("NH4^+") gives away an #ce("H^+") (the #ce("Cl^-") doesn't do anything):
 
 #rxn("NH4^+(aq) + H2O(l) <=> H3O^+(aq) + NH3(aq)")
 
-and sodium acetate makes a basic solution because the acetate grabs an #ce("H^+") (the #ce("Na^+") doesn't do anything):
+*Ex.* What's the pH of 0.233 M aniline hydrochloride (#ce("C6H5NH3Cl"))? The $K_a$ of #ce("C6H5NH3^+") is $2.3 times 10^(-5)$.
+
+*Solution*
+
++ #ce("Cl^-") is a spectator, and #ce("C6H5NH3^+") is the conjugate acid of a weak base, so it's a weak acid:
+  #rxn("C6H5NH3^+(aq) + H2O(l) <=> H3O^+(aq) + C6H5NH2(aq)")
++ $ 2.3 times 10^(-5) = x^2 / 0.233 #h(2em) x = 2.3 times 10^(-3) "M" = #ce("[H3O^+]") $
++ $ "pH" = -log(2.3 times 10^(-3)) = #ans[2.64] $
+
+=== Salts with Basic Ions
+
+Sodium acetate makes a basic solution because the acetate grabs an #ce("H^+") (the #ce("Na^+") doesn't do anything):
 
 #rxn("CH3COO^-(aq) + H2O(l) <=> CH3COOH(aq) + OH^-(aq)")
-
-Calculating the pH is the exact same weak acid or weak base ICE table from before. The only trick is that you're usually given the $K$ of the *partner* (like the $K_a$ of acetic acid), so you have to flip it with $K_a times K_b = K_w$ first.
 
 *Ex.* What's the pH of 0.10 M sodium acetate? $K_a$ for acetic acid is $1.8 times 10^(-5)$.
 
@@ -416,16 +429,7 @@ Calculating the pH is the exact same weak acid or weak base ICE table from befor
 
 So the solution is basic, just like @fig14-salt-grid predicts.
 
-*Ex.* What's the pH of 0.233 M aniline hydrochloride (#ce("C6H5NH3Cl"))? The $K_a$ of #ce("C6H5NH3^+") is $2.3 times 10^(-5)$.
-
-*Solution*
-
-+ #ce("Cl^-") is a spectator, and #ce("C6H5NH3^+") is the conjugate acid of a weak base, so it's a weak acid:
-  #rxn("C6H5NH3^+(aq) + H2O(l) <=> H3O^+(aq) + C6H5NH2(aq)")
-+ $ 2.3 times 10^(-5) = x^2 / 0.233 #h(2em) x = 2.3 times 10^(-3) "M" = #ce("[H3O^+]") $
-+ $ "pH" = -log(2.3 times 10^(-3)) = #ans[2.64] $
-
-=== When Both Ions React
+=== Salts with Acidic and Basic Ions
 
 In a salt like #ce("NH4F"), both ions react with water. #ce("NH4^+") makes it acidic and #ce("F^-") makes it basic, so you compare the two K values and the bigger one wins:
 
@@ -435,7 +439,7 @@ $K_a$ is bigger, so #ce("NH4F") is #ans[acidic].
 
 The same trick works for amphiprotic ions like #ce("HCO3^-"), which can act as either. In #ce("NaHCO3"), compare its $K_a$ ($4.7 times 10^(-11)$) with its $K_b$ ($K_w$ divided by the $K_a$ of #ce("H2CO3"), which is $2.3 times 10^(-8)$). $K_b$ wins, so baking soda is basic.
 
-=== Metal Ions
+=== The Ionization of Hydrated Metal Ions
 
 Small metal ions with a big charge, like #ce("Al^3+"), #ce("Fe^3+") and #ce("Cr^3+"), also make water acidic. In water they're surrounded by water molecules, like #ce("Al(H2O)6^3+"). The positive charge pulls so hard on those waters' electrons that one of them lets go of an #ce("H^+"):
 
@@ -490,7 +494,7 @@ That second answer is a neat shortcut. For a diprotic acid by itself in water, t
 
 A buffer can *NEVER* be made with a strong acid and its conjugate base! HCl and NaCl don't make a buffer, because #ce("Cl^-") is too weak to grab an #ce("H^+") back. A buffer works because *both* halves can react: the acid half eats added base, and the base half eats added acid.
 
-=== How a Buffer Works
+=== How Buffers Work
 
 Take a buffer made of acetic acid (HA) and acetate (#ce("A^-")), shown in the middle of @fig14-buffer-action.
 
@@ -502,7 +506,7 @@ If you add a strong base, the HA neutralizes the #ce("OH^-") and turns into #ce(
 
 #rxn("CH3COOH(aq) + OH^-(aq) -> CH3COO^-(aq) + H2O(l)")
 
-These use single arrows because a strong acid or base reacts completely. Either way, the strong stuff gets used up and turned into something weak. The only thing that changes is the *ratio* of HA to #ce("A^-"), and the pH only depends on that ratio (we'll see why in the next part), so the pH barely moves.
+These use single arrows because a strong acid or base reacts completely. Either way, the strong stuff gets used up and turned into something weak. The only thing that changes is the *ratio* of HA to #ce("A^-"), and the pH only depends on that ratio (we'll see why in the Henderson-Hasselbalch part), so the pH barely moves.
 
 #fig("figures/buffer-action.svg", [A buffer of a weak acid (HA) and its conjugate base (#ce("A^-")). Adding strong acid turns some #ce("A^-") into HA, and adding strong base turns some HA into #ce("A^-"). The strong acid or base gets used up instead of changing the pH much], width: 98%) <fig14-buffer-action>
 
@@ -511,6 +515,41 @@ It's honestly kind of crazy how well this works. In @fig14-buffer-compare, addin
 #fig("figures/buffer-compare.svg", [Adding 0.10 M NaOH to 100 mL of pure water vs. 100 mL of a buffer that's 0.10 M acetic acid and 0.10 M sodium acetate. The water's pH shoots up right away, but the buffer's pH barely changes], width: 80%) <fig14-buffer-compare>
 
 This connects to the *common ion effect*. If you add sodium acetate to acetic acid, the extra acetate is a "common ion" (it's already a product of the acid's ionization). By Le Châtelier, it pushes the equilibrium back toward HA, so the acid ionizes even less and the pH goes up a bit. That's exactly what's happening when you make a buffer.
+
+=== Buffer Capacity
+
+- *Buffer capacity* - how much strong acid or strong base a buffer can take before its pH starts to change a lot
+
+A buffer only works while it still has both HA and #ce("A^-") left. Once all of one of them gets used up, there's nothing left to soak up the extra acid or base, and the pH jumps. So *more concentrated* buffers have a bigger capacity. A buffer made of 2 M HF and 2 M NaF has the same pH as one made of 1 M HF and 1 M NaF (the ratio is the same), but it can handle twice as much added acid or base.
+
+The ratio matters for capacity too:
+
+- *#ce("[HA]") > #ce("[A^-]")* - more capacity against added *base* (there's more HA to eat it)
+- *#ce("[HA]") < #ce("[A^-]")* - more capacity against added *acid* (there's more #ce("A^-") to eat it)
+- *#ce("[HA]") = #ce("[A^-]")* - equal capacity both ways, which is why a 1 : 1 buffer is the best all-around
+
+=== Selection of Suitable Buffer Mixtures
+
+There are 4 ways to mix up a buffer, listed in @tab14-buffer-recipes. The first two are the obvious way: mix the weak acid (or base) with its conjugate in a 1 : 1 ratio. The last two are sneakier.
+
+#figure(
+  table(
+    columns: (1.3fr, auto, 1.6fr),
+    align: (left, center, left),
+    [*Mix*], [*Mole ratio*], [*Example*],
+    [weak acid + its conjugate base (as a salt)], [1 : 1], [HF + NaF],
+    [weak base + its conjugate acid (as a salt)], [1 : 1], [#ce("NH3") + #ce("NH4Cl")],
+    [weak acid + strong base], [2 : 1], [10 mol HF + 5 mol NaOH],
+    [weak base + strong acid], [2 : 1], [10 mol #ce("NH3") + 5 mol HCl],
+  ),
+  caption: [Four ways to make a buffer. Any ratio between about 10 : 1 and 1 : 10 still makes a buffer, but these give the best one (pH = p#h(0pt)K#sub[a])],
+) <tab14-buffer-recipes>
+
+Why does adding a strong base to a weak acid make a buffer? The strong base turns some of the weak acid into its conjugate base. If you use half as much strong base as weak acid, it converts exactly half, and you end up with equal amounts of both. For example, 10 mol of HF reacts with 5 mol of NaOH:
+
+#rxn("HF(aq) + OH^-(aq) -> F^-(aq) + H2O(l)")
+
+This uses one arrow because the #ce("OH^-") reacts completely. The 5 mol of #ce("OH^-") uses up 5 mol of HF and makes 5 mol of #ce("F^-"), so you're left with 5 mol HF and 5 mol #ce("F^-"). That's 5 : 5, which is the same as 1 : 1, so it's a perfect buffer!
 
 === The Henderson-Hasselbalch Equation
 
@@ -562,38 +601,7 @@ This is also how you pick a buffer. If you want a buffer at a certain pH, choose
 
 Same answer, just more convenient! There's more #ce("HA") than #ce("A^-") here, so the pH came out a little below the $"p"K_a$, just like the rule says.
 
-=== Making a Buffer
-
-There are 4 ways to mix up a buffer, listed in @tab14-buffer-recipes. The first two are the obvious way: mix the weak acid (or base) with its conjugate in a 1 : 1 ratio. The last two are sneakier.
-
-#figure(
-  table(
-    columns: (1.3fr, auto, 1.6fr),
-    align: (left, center, left),
-    [*Mix*], [*Mole ratio*], [*Example*],
-    [weak acid + its conjugate base (as a salt)], [1 : 1], [HF + NaF],
-    [weak base + its conjugate acid (as a salt)], [1 : 1], [#ce("NH3") + #ce("NH4Cl")],
-    [weak acid + strong base], [2 : 1], [10 mol HF + 5 mol NaOH],
-    [weak base + strong acid], [2 : 1], [10 mol #ce("NH3") + 5 mol HCl],
-  ),
-  caption: [Four ways to make a buffer. Any ratio between about 10 : 1 and 1 : 10 still makes a buffer, but these give the best one (pH = p#h(0pt)K#sub[a])],
-) <tab14-buffer-recipes>
-
-Why does adding a strong base to a weak acid make a buffer? The strong base turns some of the weak acid into its conjugate base. If you use half as much strong base as weak acid, it converts exactly half, and you end up with equal amounts of both. In @fig14-hf-naoh, 10 mol of HF reacts with 5 mol of NaOH:
-
-#rxn("HF(aq) + OH^-(aq) -> F^-(aq) + H2O(l)")
-
-This uses one arrow because the #ce("OH^-") reacts completely. The 5 mol of #ce("OH^-") uses up 5 mol of HF and makes 5 mol of #ce("F^-"), so you're left with 5 mol HF and 5 mol #ce("F^-"). That's 5 : 5, which is the same as 1 : 1, so it's a perfect buffer!
-
-#fig("figures/hf-naoh.svg", [Making a buffer from a weak acid and a strong base. Ten HF plus five #ce("OH^-") leaves five HF and five #ce("F^-") (plus water), which is the same as mixing HF and NaF 1 : 1], width: 94%) <fig14-hf-naoh>
-
-=== Buffer Capacity
-
-- *Buffer capacity* - how much strong acid or strong base a buffer can take before its pH starts to change a lot
-
-A buffer only works while it still has both HA and #ce("A^-") left. Once all of one of them gets used up, there's nothing left to soak up the extra acid or base, and the pH jumps. So *more concentrated* buffers have a bigger capacity. A buffer made of 2 M HF and 2 M NaF has the same pH as one made of 1 M HF and 1 M NaF (the ratio is the same), but it can handle twice as much added acid or base.
-
-*Ex.* Buffer 1 is 0.69 M HF and 0.69 M NaF, and buffer 2 is 0.50 M HF and 0.50 M NaF (1.0 L of each). What happens to each pH when 0.0200 mol of NaOH is added? $K_a$ for HF is $6.8 times 10^(-4)$, so $"p"K_a = 3.17$.
+*Ex.* (buffer capacity) Buffer 1 is 0.69 M HF and 0.69 M NaF, and buffer 2 is 0.50 M HF and 0.50 M NaF (1.0 L of each). What happens to each pH when 0.0200 mol of NaOH is added? $K_a$ for HF is $6.8 times 10^(-4)$, so $"p"K_a = 3.17$.
 
 *Solution*
 
@@ -607,12 +615,6 @@ A buffer only works while it still has both HA and #ce("A^-") left. Once all of 
 Both barely changed, but buffer 2 changed a little more (by 0.035 instead of 0.025), because 0.0200 mol is a bigger fraction of what it had. The difference really shows up when you keep adding base. In @fig14-capacity, buffer 2 runs out of HF at 0.50 mol of NaOH and its pH shoots up, while buffer 1 keeps going until 0.69 mol.
 
 #fig("figures/capacity.svg", [Adding NaOH to 1.0 L of two HF/NaF buffers. Both start at pH 3.17, but the more concentrated buffer can take more base before its HF runs out and the pH jumps], width: 80%) <fig14-capacity>
-
-The ratio matters for capacity too:
-
-- *#ce("[HA]") > #ce("[A^-]")* - more capacity against added *base* (there's more HA to eat it)
-- *#ce("[HA]") < #ce("[A^-]")* - more capacity against added *acid* (there's more #ce("A^-") to eat it)
-- *#ce("[HA]") = #ce("[A^-]")* - equal capacity both ways, which is why a 1 : 1 buffer is the best all-around
 
 Henderson-Hasselbalch vs. buffer capacity: H-H tells you the buffer's *pH*, which depends only on the ratio. Capacity tells you *how much* it can handle, which depends on the actual amounts. Two buffers can have the exact same pH and totally different capacities.
 
@@ -628,7 +630,7 @@ We did titrations in Chapter 4, but only for strong acids and strong bases. Now 
 
 A *titration curve* plots the pH of the analyte solution versus the volume of the titrant added as the titration progresses. On the curve, the equivalence point is in the middle of the steep jump, where the curve is the steepest (the tangent line is almost vertical).
 
-=== Acid-Base Reactions
+==== Acid-Base Reactions
 
 Before we get into curves, we need to know what's in the flask after an acid and a base react. There are 4 types of neutralization, depending on whether each reactant is strong or weak. They're all in @tab14-neutralization.
 
@@ -692,7 +694,7 @@ The shape of the curve depends on what's titrating what, as shown in @fig14-thre
 
 The weak acid curve is a lot more interesting, so let's zoom in on it.
 
-=== The Weak Acid Titration Curve
+==== The Weak Acid Titration Curve
 
 *Ex.* 25.00 mL of 0.100 M acetic acid is titrated with 0.100 M NaOH. Find the pH at the start, at the half-equivalence point, at the equivalence point, and after 37.50 mL of NaOH.
 
@@ -738,19 +740,7 @@ This gives you a cool way to *measure* a $"p"K_a$. Titrate a weak acid, find the
   caption: [Calculated pH values for the titrations of 25.00 mL of 0.100 M HCl and 25.00 mL of 0.100 M acetic acid with 0.100 M NaOH (from Chemistry 2e)],
 ) <tab14-titration-data>
 
-=== Acid-Base Indicators
-
-An *indicator* is a weak acid (written HIn) whose acid form and base form are different colors:
-
-#rxn("HIn(aq) + H2O(l) <=> H3O^+(aq) + In^-(aq)")
-
-When the pH is below the indicator's $"p"K_a$ it's mostly HIn (one color), and when it's above, it's mostly #ce("In^-") (the other color). So it changes color over about 2 pH units, from roughly $"p"K_a - 1$ to $"p"K_a + 1$. The ranges for some common indicators are in @fig14-indicators.
-
-#fig("figures/indicators.svg", [Color change ranges of some common indicators. Each one changes color over about 2 pH units, centered on its p#h(0pt)K#sub[a]], width: 86%) <fig14-indicators>
-
-To pick an indicator, choose one that changes color *on the steep part* of the curve, so the endpoint lands right at the equivalence point. For HCl with NaOH, the jump is so huge (pH 3 to 10) that almost anything works. For acetic acid with NaOH, the equivalence point is at 8.72 and the jump starts higher up, so phenolphthalein (8.2 to 10) is perfect, but methyl orange (3.1 to 4.4) would change color way too early. For a weak base titrated with a strong acid, you'd want one that changes on the acidic side, like methyl red.
-
-=== Titration Calculations
+==== Titration Calculations
 
 The main math of a titration is still the Chapter 4 stoichiometry: at the equivalence point, mol of acid = mol of base (using the mole ratio).
 
@@ -784,6 +774,18 @@ You might think you need an ICE table because HF is weak, but you don't! #ce("OH
 + $ "pH" = 14.00 - 8.76 = #ans[5.24] $
 
 Watch out for the last step on the AP exam. The question asks for pH, so stopping at the pOH loses you the point! Also, since both concentrations are in the same 30.0 mL, you could have just used the moles in the ratio (0.00050 / 0.0020). The volume cancels out.
+
+=== Acid-Base Indicators
+
+An *indicator* is a weak acid (written HIn) whose acid form and base form are different colors:
+
+#rxn("HIn(aq) + H2O(l) <=> H3O^+(aq) + In^-(aq)")
+
+When the pH is below the indicator's $"p"K_a$ it's mostly HIn (one color), and when it's above, it's mostly #ce("In^-") (the other color). So it changes color over about 2 pH units, from roughly $"p"K_a - 1$ to $"p"K_a + 1$. The ranges for some common indicators are in @fig14-indicators.
+
+#fig("figures/indicators.svg", [Color change ranges of some common indicators. Each one changes color over about 2 pH units, centered on its p#h(0pt)K#sub[a]], width: 86%) <fig14-indicators>
+
+To pick an indicator, choose one that changes color *on the steep part* of the curve, so the endpoint lands right at the equivalence point. For HCl with NaOH, the jump is so huge (pH 3 to 10) that almost anything works. For acetic acid with NaOH, the equivalence point is at 8.72 and the jump starts higher up, so phenolphthalein (8.2 to 10) is perfect, but methyl orange (3.1 to 4.4) would change color way too early. For a weak base titrated with a strong acid, you'd want one that changes on the acidic side, like methyl red.
 
 === Acid-Base Titrations TTK
 

@@ -211,57 +211,6 @@ def ph_base_titration(va_add, cb=0.100, vb=25.00, ca=0.100, ka_bh=5.6e-10):
 
 # ---------------------------------------------------------------- 14.1
 
-def fig_definitions():
-    fig, ax = canvas(7.0, 3.3, (0, 14), (0, 6.6))
-    ax.add_patch(FancyBboxPatch((0.2, 0.2), 13.6, 6.2, boxstyle="round,pad=0,rounding_size=0.5",
-                                facecolor=SOFT_GRAY, edgecolor=VIOLET, lw=1.4))
-    ax.add_patch(FancyBboxPatch((0.7, 0.7), 9.2, 4.6, boxstyle="round,pad=0,rounding_size=0.45",
-                                facecolor=SOFT_BLUE, edgecolor=BLUE, lw=1.4))
-    ax.add_patch(FancyBboxPatch((1.1, 1.2), 4.5, 2.9, boxstyle="round,pad=0,rounding_size=0.4",
-                                facecolor=SOFT_ORANGE, edgecolor=ORANGE, lw=1.4))
-    ax.text(3.35, 3.55, "Arrhenius", ha="center", fontsize=11, fontweight="bold", color=ORANGE)
-    ax.text(3.35, 2.45, "acid: makes H⁺ in water\nbase: makes OH⁻ in water", ha="center", va="center", fontsize=8.6,
-            linespacing=1.35)
-    ax.text(3.35, 1.5, "HCl, NaOH", ha="center", fontsize=8.4, color=MUTED, fontstyle="italic")
-    ax.text(7.75, 4.75, "Brønsted–Lowry", ha="center", fontsize=11, fontweight="bold", color=BLUE)
-    ax.text(7.75, 3.35, "acid: H⁺ donor\nbase: H⁺ acceptor", ha="center", va="center", fontsize=8.6,
-            linespacing=1.35)
-    ax.text(7.75, 2.05, "adds NH₃ and\nreactions with no water", ha="center", va="center", fontsize=8.4,
-            color=MUTED, fontstyle="italic", linespacing=1.25)
-    ax.text(11.7, 5.75, "Lewis", ha="center", fontsize=11, fontweight="bold", color=VIOLET)
-    ax.text(11.7, 3.7, "acid: e⁻ pair\nacceptor\n\nbase: e⁻ pair\ndonor", ha="center", va="center", fontsize=8.6,
-            linespacing=1.35)
-    ax.text(11.7, 1.4, "widest one\n(Chapter 15)", ha="center", va="center", fontsize=8.4, color=MUTED,
-            fontstyle="italic", linespacing=1.25)
-    save(fig, "definitions")
-
-
-def species_row(ax, y, items, fs=16):
-    """items: (x, text, label, color). Draws formulas with role labels under them."""
-    for x, t, lab, c in items:
-        ax.text(x, y, t, ha="center", va="center", fontsize=fs, color=c)
-        if lab:
-            ax.text(x, y - 0.75, lab, ha="center", va="top", fontsize=8.6, color=c if c != INK else MUTED,
-                    linespacing=1.15)
-
-
-def fig_water_both():
-    fig, ax = canvas(6.8, 3.4, (0, 14), (-0.6, 6.4))
-    ax.text(0.1, 5.85, "water as a base", fontsize=10, fontweight="bold", color=BLUE)
-    species_row(ax, 4.6, [(1.6, "HCl", "acid", INK), (3.1, "+", "", INK), (4.6, "H₂O", "base", BLUE),
-                          (6.9, "→", "", INK), (9.0, "H₃O⁺", "conjugate\nacid", BLUE), (10.6, "+", "", INK),
-                          (12.0, "Cl⁻", "conjugate\nbase", INK)])
-    ax.text(0.1, 2.35, "water as an acid", fontsize=10, fontweight="bold", color=ORANGE)
-    species_row(ax, 1.1, [(1.6, "NH₃", "base", INK), (3.1, "+", "", INK), (4.6, "H₂O", "acid", ORANGE),
-                          (6.9, "⇌", "", INK), (9.0, "NH₄⁺", "conjugate\nacid", INK), (10.6, "+", "", INK),
-                          (12.0, "OH⁻", "conjugate\nbase", ORANGE)])
-    ax.plot([4.6, 4.6, 9.0, 9.0], [5.15, 5.55, 5.55, 5.15], color=BLUE, lw=1.1)
-    ax.text(6.8, 5.65, "gains one H⁺", ha="center", va="bottom", fontsize=8.4, color=BLUE)
-    ax.plot([4.6, 4.6, 12.0, 12.0], [1.65, 2.05, 2.05, 1.65], color=ORANGE, lw=1.1)
-    ax.text(8.3, 2.15, "loses one H⁺", ha="center", va="bottom", fontsize=8.4, color=ORANGE)
-    save(fig, "water-both-ways")
-
-
 def fig_autoionization():
     fig, ax = canvas(6.6, 2.4, (0, 14), (-0.9, 4.2))
     molecule(ax, "H2O", 1.4, 1.9, 1.6)
@@ -560,35 +509,6 @@ def fig_hh_range():
     save(fig, "hh-range")
 
 
-def fig_hf_naoh():
-    fig, ax = canvas(7.2, 2.9, (0, 15.4), (-1.4, 5.0))
-    panel(ax, 0.2, 0, 6.2, 4.2, fc=SOFT_GRAY)
-    panel(ax, 9.0, 0, 6.2, 4.2, fc=SOFT_GRAY)
-    import random
-    rnd = random.Random(7)
-    grid = [(0.9 + (k % 5) * 1.2, 0.7 + (k // 5) * 1.2) for k in range(15)]
-    for k, (x, y) in enumerate(grid):
-        if k < 10:
-            molecule(ax, "HF", x, y + rnd.uniform(-0.1, 0.1), 1.0, rot=rnd.uniform(-1.2, 1.2))
-        else:
-            ion(ax, "OH⁻", x, y, BLUE, r=0.36, fs=6.8)
-    grid2 = [(9.7 + (k % 5) * 1.2, 0.7 + (k // 5) * 1.2) for k in range(15)]
-    for k, (x, y) in enumerate(grid2):
-        if k < 5:
-            molecule(ax, "HF", x, y + rnd.uniform(-0.1, 0.1), 1.0, rot=rnd.uniform(-1.2, 1.2))
-        elif k < 10:
-            ion(ax, "F⁻", x, y, "#6fae2a", r=0.34, fs=6.8)
-        else:
-            molecule(ax, "H2O", x, y, 0.85)
-    arrow(ax, 6.7, 2.1, 8.7, 2.1, lw=1.8, ms=15)
-    ax.text(7.7, 2.5, "reacts", ha="center", fontsize=8.6)
-    ax.text(3.3, 4.55, "10 HF + 5 OH⁻ (2 : 1)", ha="center", fontsize=9.2, fontweight="bold")
-    ax.text(12.1, 4.55, "5 HF + 5 F⁻ + 5 H₂O", ha="center", fontsize=9.2, fontweight="bold")
-    ax.text(3.3, -0.65, "weak acid + half as much strong base", ha="center", fontsize=8.5, color=MUTED)
-    ax.text(12.1, -0.65, "HF and F⁻ in a 1 : 1 ratio = buffer", ha="center", fontsize=8.5, color=MUTED)
-    save(fig, "hf-naoh")
-
-
 def fig_capacity():
     import numpy as np
     ka = 6.8e-4
@@ -710,9 +630,9 @@ def fig_indicators():
     save(fig, "indicators")
 
 
-ALL = [fig_definitions, fig_water_both, fig_autoionization, fig_ph_scale, fig_ph_map, fig_strength_ladder,
+ALL = [fig_autoionization, fig_ph_scale, fig_ph_map, fig_strength_ladder,
        fig_percent_ionization, fig_carboxylic, fig_salt_grid, fig_polyprotic, fig_buffer_action,
-       fig_buffer_compare, fig_hh_range, fig_hf_naoh, fig_capacity, fig_three_curves, fig_weak_acid_curve,
+       fig_buffer_compare, fig_hh_range, fig_capacity, fig_three_curves, fig_weak_acid_curve,
        fig_indicators]
 
 if __name__ == "__main__":
