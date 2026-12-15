@@ -21,9 +21,13 @@ Every chapter still compiles on its own too. Figure numbers restart in each chap
 Needs [Typst](https://typst.app) 0.14 or newer. From the repo root:
 
 ```sh
-just book      # chem2e.pdf
-just build 4   # one chapter
-just build-all # every chapter, then chem2e.pdf
+just build     # every chapter PDF, then chem2e.pdf
+just build 4   # only Chapter 4
+just watch     # rebuild chem2e.pdf on every save (any chapter)
+just watch 4   # rebuild only Chapter 4 on every save
+just open      # open chem2e.pdf
+just open 4    # open Chapter 4's PDF
+just all 4     # redraw Chapter 4's figures, then rebuild it and chem2e.pdf
 ```
 
 Or without `just`:

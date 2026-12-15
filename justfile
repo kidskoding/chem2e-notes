@@ -3,46 +3,38 @@
 
 set shell := ["bash", "-euo", "pipefail", "-c"]
 
+opener := if os() == "macos" { "open" } else { "xdg-open" }
+
 # list the commands
 default:
     @just --list
 
-# build one chapter's PDF (e.g. `just build 4`)
-build ch:
-    c=$(printf "%02d" {{ ch }}); typst compile --root . "chapters/ch$c/ch$c.typ"
+# build every chapter's PDF plus chem2e.pdf, or one chapter (e.g. `just build 4`)
+build ch="":
+    @if [ -z "{{ ch }}" ]; then \
+      for f in chapters/ch*/ch*.typ; do echo "building $f"; typst compile --root . "$f"; done; \
+      echo "building chem2e.typ"; typst compile --root . chem2e.typ; \
+    else \
+      c=$(printf "%02d" {{ ch }}); typst compile --root . "chapters/ch$c/ch$c.typ"; \
+    fi
 
-# rebuild a chapter's PDF every time you save (e.g. `just watch 4`)
-watch ch:
-    c=$(printf "%02d" {{ ch }}); typst watch --root . "chapters/ch$c/ch$c.typ"
+# rebuild chem2e.pdf on every save, or one chapter (e.g. `just watch 4`)
+watch ch="":
+    @if [ -z "{{ ch }}" ]; then typst watch --root . chem2e.typ; \
+    else c=$(printf "%02d" {{ ch }}); typst watch --root . "chapters/ch$c/ch$c.typ"; fi
 
-# build the master chem2e.pdf (title page, contents, every chapter)
-book:
-    typst compile --root . chem2e.typ
-
-# rebuild chem2e.pdf every time you save
-watch-book:
-    typst watch --root . chem2e.typ
-
-# build every chapter's PDF, then chem2e.pdf
-build-all:
-    for f in chapters/ch*/ch*.typ; do echo "building $f"; typst compile --root . "$f"; done
-    @echo "building chem2e.typ"
-    typst compile --root . chem2e.typ
+# open chem2e.pdf, or one chapter's PDF (e.g. `just open 4`)
+open ch="":
+    @if [ -z "{{ ch }}" ]; then {{ opener }} chem2e.pdf; \
+    else c=$(printf "%02d" {{ ch }}); {{ opener }} "chapters/ch$c/ch$c.pdf"; fi
 
 # redraw a chapter's figures (e.g. `just figures 4`, add --png for previews)
 figures ch *args:
-    c=$(printf "%02d" {{ ch }}); python3 "chapters/ch$c/figures/make_figures.py" {{ args }}
+    @c=$(printf "%02d" {{ ch }}); python3 "chapters/ch$c/figures/make_figures.py" {{ args }}
 
-# redraw figures, then build the PDF
+# redraw a chapter's figures, then build that chapter and chem2e.pdf
 all ch: (figures ch) (build ch)
-
-# open a chapter's PDF
-open ch:
-    c=$(printf "%02d" {{ ch }}); {{ if os() == "macos" { "open" } else { "xdg-open" } }} "chapters/ch$c/ch$c.pdf"
-
-# open chem2e.pdf
-open-book:
-    {{ if os() == "macos" { "open" } else { "xdg-open" } }} chem2e.pdf
+    @echo "building chem2e.typ"; typst compile --root . chem2e.typ
 
 # delete figure previews
 clean:
