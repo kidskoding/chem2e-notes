@@ -22,7 +22,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 | 10 | Liquids and Solids | done | |
 | 11 | Solutions and Colloids | not started | |
 | 12 | Kinetics | not started | |
-| 13 | Fundamental Equilibrium Concepts | not started | |
+| 13 | Fundamental Equilibrium Concepts | done | |
 | 14 | Acid-Base Equilibria | done | ap-ch8 p01-p57, ap-ch4 p32-p35 |
 | 15 | Equilibria of Other Reaction Classes | not started | ap-ch8 p01 (Lewis definition) |
 | 16 | Thermodynamics | not started | |
@@ -138,7 +138,7 @@ Written in the CS 225 style, with colored figures and numbered tables. No AP not
 - 12.6 Reaction Mechanisms
 - 12.7 Catalysis
 
-### 13. Fundamental Equilibrium Concepts (not started)
+### 13. Fundamental Equilibrium Concepts (done)
 
 - 13.1 Chemical Equilibria
 - 13.2 Equilibrium Constants
