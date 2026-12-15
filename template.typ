@@ -73,7 +73,7 @@
 // Small legend box sitting next to a block of text, like the notebook's side legends.
 #let side(main, note, width: 34%) = block(above: 1.4em, below: 1.6em, grid(
   columns: (1fr, width), column-gutter: 20pt, align: (left + top, left + top),
-  main,
+  { set par(justify: false); main },
   block(
     width: 100%, fill: note-soft, stroke: (left: 3pt + muted.lighten(30%)),
     inset: (x: 12pt, y: 10pt), radius: (right: 4pt),
@@ -92,7 +92,7 @@
 
 // Worked example: Ex. statement, then Solution with numbered steps.
 #let example(title: none, problem, solution) = block(
-  width: 100%, breakable: true, above: 2.2em, below: 2.2em,
+  width: 100%, breakable: false, above: 2.2em, below: 2.2em,
   fill: accent-soft.lighten(55%), stroke: (left: 3pt + accent),
   inset: (left: 16pt, right: 14pt, y: 14pt), radius: (right: 4pt),
 )[
@@ -102,6 +102,7 @@
     #text(fill: accent-dark, weight: "bold")[Ex.#if title != none [ #title]] #problem
   ]
   #block(above: 0pt, below: 0.9em, sticky: true, text(font: "Inter", size: 9.5pt, weight: "bold", fill: accent)[Solution])
+  #set par(justify: false)
   #set enum(numbering: "1)", indent: 2pt, body-indent: 8pt, spacing: 1.3em)
   #show math.equation.where(block: true): set text(size: 0.9em)
   #show math.equation.where(block: true): set align(left)
@@ -116,7 +117,7 @@
 )[
   #stack(
     block(width: 100%, fill: accent, inset: (x: 14pt, y: 8pt), text(fill: white, weight: "bold", font: "Inter", size: 10pt, title)),
-    block(width: 100%, inset: (x: 14pt, y: 12pt), fill: accent-soft.lighten(40%), body),
+    block(width: 100%, inset: (x: 14pt, y: 12pt), fill: accent-soft.lighten(40%), { set par(justify: false); body }),
   )
 ]
 
@@ -160,7 +161,9 @@
     } else { it }
   }
   set table(stroke: 0.5pt + muted.lighten(30%), inset: 7pt)
-  show table.cell.where(y: 0): set text(weight: "bold")
+  show table: set par(justify: false)
+  show table: set text(hyphenate: false)
+  show table.cell: it => if it.y == 0 or it.colspan > 1 { strong(it) } else { it }
   body
 }
 

@@ -271,8 +271,8 @@ def fig_precip_flow():
     rbox(ax, 3.0, 2.85, 5.4, 1.0, "Check AD and CB against\nthe solubility rules", fs=8.8)
     arrow(ax, 5.85, 2.95, 8.5, 4.9, color=GREEN)
     arrow(ax, 5.85, 2.75, 8.5, 1.3, color=RED)
-    ax.text(8.0, 3.8, "one is\ninsoluble", fontsize=8.3, color=GREEN, ha="left", va="center", linespacing=1.2)
-    ax.text(8.0, 2.45, "both are\nsoluble", fontsize=8.3, color=RED, ha="left", va="center", linespacing=1.2)
+    ax.text(7.3, 3.35, "one is insoluble", fontsize=8.3, color=GREEN, ha="left", va="center")
+    ax.text(7.3, 2.55, "both are soluble", fontsize=8.3, color=RED, ha="left", va="center")
     rbox(ax, 11.7, 4.9, 5.8, 1.6, "Precipitate forms!\nWrite it as (s) and keep it\ntogether in the net ionic equation",
          fc=SOFT_GREEN, ec=GREEN, fs=8.8)
     rbox(ax, 11.7, 1.3, 5.8, 1.3, "No reaction (NR)\nall four ions just stay dissolved", fc="#fdecec", ec=RED,

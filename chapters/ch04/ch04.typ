@@ -133,7 +133,7 @@ To predict if a precipitate forms you need the solubility rules in @fig-solubili
 
 #figure(
   table(
-    columns: (1fr, 1.25fr),
+    columns: (1.2fr, 1fr),
     align: (left, left),
     table.cell(colspan: 2, fill: accent-soft)[Soluble compounds contain...],
     [Group 1 ions (#ce("Li^+"), #ce("Na^+"), #ce("K^+"), ...) and #ce("NH4^+")], [no exceptions],
