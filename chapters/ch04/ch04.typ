@@ -31,7 +31,7 @@ In @fig-anatomy I labeled every part of the equation for burning methane (natura
 
 #term("Balanced equation")[an equation with the same number of each kind of atom on both sides. This has to be true because of the law of conservation of matter: atoms don't get created or destroyed in a reaction, they just get rearranged.]
 
-As shown in @fig-methane, one #ce("CH4") and two #ce("O2") on the left give one #ce("CO2") and two #ce("H2O") on the right, and the atom count is the same on both sides (1 C, 4 H, 4 O). It's the same atoms, just hooked up differently.
+As shown in @fig-methane, one #ce("CH4") and two #ce("O2") on the left give one #ce("CO2") and two #ce("H2O") on the right, and the atom count is the same on both sides (1 C, 4 H, 4 O).
 
 #fig("figures/methane-particles.svg", [Methane combustion drawn as particles. Counting each kind of atom on both sides shows the equation is balanced.], width: 92%) <fig-methane>
 
@@ -87,7 +87,7 @@ When ionic compounds are dissolved in water, they split up into their ions. So t
 
 #term("Molecular equation")[every substance written as a full formula, even the ones that are really split into ions.]
 #term("Complete ionic equation")[every dissolved strong electrolyte (soluble ionic compounds, strong acids, strong bases) written as its separate ions. Solids, liquids, gases and weak electrolytes stay together.]
-#term("Spectator ions")[ions that show up exactly the same on both sides. They don't do anything, they just watch.]
+#term("Spectator ions")[ions that show up exactly the same on both sides. They don't participate in the reaction. Instead, they're just watching the reaction happen.]
 #term("Net ionic equation")[the complete ionic equation with the spectator ions crossed out. It shows only what actually reacts.]
 
 #example(title: "Write the molecular, complete ionic and net ionic equations when calcium chloride and silver nitrate solutions are mixed.")[][
@@ -129,7 +129,7 @@ There are a ton of reactions, so it helps to sort them. This chapter uses three 
 #term("Solubility")[the most of a substance that can dissolve in a given amount of solvent.]
 #term("Soluble / insoluble")[soluble means a lot dissolves; insoluble means barely any dissolves. ("Insoluble" doesn't literally mean zero, just very little.)]
 
-To predict if a precipitate forms you need the solubility rules in @fig-solubility. The rows I mess up the most are the chlorides/bromides/iodides (they're soluble *except* with #ce("Ag^+"), #ce("Hg2^2+") and #ce("Pb^2+")) and the fact that every nitrate is soluble.
+To predict if a precipitate forms you need the solubility rules in @fig-solubility. Make sure to watch the chlorides/bromides/iodides (they're soluble *except* with #ce("Ag^+"), #ce("Hg2^2+") and #ce("Pb^2+")), and remember that every nitrate is soluble.
 
 #figure(
   table(
@@ -149,7 +149,7 @@ To predict if a precipitate forms you need the solubility rules in @fig-solubili
   caption: [Solubility rules for ionic compounds in water (from Chemistry 2e). Soluble compounds stay as ions in solution; insoluble ones come out as a precipitate.],
 ) <fig-solubility>
 
-The way I go through a "does it precipitate?" problem is laid out in @fig-precip-flow: swap the partners, then check both new compounds against the table.
+The steps for a "does it precipitate?" problem are in @fig-precip-flow: swap the partners, then check both new compounds against the table.
 
 #fig("figures/precip-flow.svg", [How to decide whether mixing two ionic solutions makes a precipitate.], width: 88%) <fig-precip-flow>
 
@@ -250,7 +250,7 @@ For example, to turn #ce("Co^3+") into #ce("Co^2+") it has to *gain* one electro
 #rxn("Co^3+(aq) + e^- -> Co^2+(aq)")
 A half-reaction is balanced when both the atoms AND the total charge are the same on both sides (here +3 − 1 = +2 on the left and +2 on the right). The charge doesn't have to be zero, it just has to match.
 
-The full method is in @fig-halfrxn. I keep these steps on a flashcard.
+The full method is in @fig-halfrxn.
 
 #figure(
   block(width: 96%, stroke: 0.8pt + accent, radius: 4pt, inset: 10pt)[
@@ -358,7 +358,7 @@ In real life you almost never have the exact amounts the recipe calls for. One r
 #term("Limiting reactant")[the reactant that runs out first. It decides (limits) how much product you can make.]
 #term("Excess reactant")[the reactant that's left over when the reaction stops.]
 
-The sandwich example in @fig-sandwich is how I remember this. A sandwich needs 2 slices of bread and 1 slice of cheese. With 10 bread and 3 cheese I can only make 3 sandwiches, because the cheese runs out first. Cheese is limiting and bread is in excess (4 slices left).
+The sandwich example in @fig-sandwich is an easy way to think about this. A sandwich needs 2 slices of bread and 1 slice of cheese. With 10 bread and 3 cheese I can only make 3 sandwiches, because the cheese runs out first. Cheese is limiting and bread is in excess (4 slices left).
 
 #fig("figures/sandwich.svg", [The sandwich analogy for limiting reactants. The ingredient that runs out first sets how many sandwiches you can make.], width: 92%) <fig-sandwich>
 
@@ -366,7 +366,11 @@ The same thing happens with molecules. In @fig-h2cl2, 3 #ce("H2") and 2 #ce("Cl2
 
 #fig("figures/h2-cl2.svg", [Hydrogen and chlorine reacting at the particle level. Chlorine is the limiting reactant and one hydrogen molecule is left in excess.], width: 95%) <fig-h2cl2>
 
-#warn[The limiting reactant is NOT just whichever one you have fewer grams (or fewer moles) of. You have to use the mole ratio. The easiest way: figure out how much product each reactant could make. Whichever makes LESS product is the limiting reactant.]
+#warn[The limiting reactant is NOT just whichever one you have fewer grams (or fewer moles) of. You have to use the mole ratio. Whichever reactant makes LESS product is the limiting reactant.]
+
+To find the limiting reactant, convert the grams of both reactants into the grams of one of the products. To do this, it is vital to have a balanced equation and a mole ratio.
+
+#warn[Make sure to convert both reactants to the same product (choose one product to convert to for both). If you don't do this, then it will mess up the calculations.]
 
 #subhead[Applying Stoichiometry Example]
 
