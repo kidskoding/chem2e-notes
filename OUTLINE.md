@@ -18,7 +18,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 | 6 | Electronic Structure and Periodic Properties of Elements | done | |
 | 7 | Chemical Bonding and Molecular Geometry | not started | |
 | 8 | Advanced Theories of Covalent Bonding | done | |
-| 9 | Gases | not started | |
+| 9 | Gases | done | |
 | 10 | Liquids and Solids | not started | |
 | 11 | Solutions and Colloids | not started | |
 | 12 | Kinetics | not started | |
@@ -100,7 +100,9 @@ Written in the CS 225 style, with colored figures and numbered tables. `chapters
 - 8.3 Multiple Bonds
 - 8.4 Molecular Orbital Theory
 
-### 9. Gases (not started)
+### 9. Gases (done)
+
+Written in the CS 225 style, with colored figures and numbered tables. No AP notes map here. `chapters/ch09/`.
 
 - 9.1 Gas Pressure
 - 9.2 Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law
