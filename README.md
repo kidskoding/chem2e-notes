@@ -4,7 +4,7 @@ General chemistry notes via the OpenStax Chemistry 2e textbook, written in Typst
 
 ## Layout
 
-- `template.typ`: shared look for every chapter (page setup, section headings, worked examples, chemical formulas with `ce()`, struck-out units with `x()`)
+- `template.typ`: the book's look, the same plain setup as my CS 225 notes (US letter, 1 inch margins, New Computer Modern 11pt, numbered headings, bold "Figure 4.1:" captions, bold figure references). It also has the chemistry helpers: `ce()` for formulas, `x()` for struck-out units, `rxn()` for a centered equation and `ans()` for a boxed answer
 - `chem2e.typ`: the master book. It builds `chem2e.pdf` with a title page, a table of contents and every chapter in order
 - `chapters/chNN/`: one folder per chapter with the Typst source, its figures and the compiled PDF
 
@@ -37,7 +37,7 @@ typst compile --root . chem2e.typ
 typst compile --root . chapters/ch04/ch04.typ
 ```
 
-Figures are drawn with matplotlib (`python3 chapters/ch04/figures/make_figures.py`) and saved as SVG.
+Figures are drawn with matplotlib (`python3 chapters/ch04/figures/make_figures.py`, or `just figures 4`) and saved as SVG. They use black lines, the book's serif font and yellow to highlight the part that matters, so they match the rest of the page.
 
 ## Source
 
