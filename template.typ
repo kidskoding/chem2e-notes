@@ -2,7 +2,6 @@
 
 #let ink = rgb("#1f2430")
 #let muted = rgb("#5b6170")
-#let margin-red = rgb("#e7a6a6")
 #let accent = rgb("#2f5d8a")
 #let accent-soft = rgb("#eaf1f8")
 #let warn-soft = rgb("#fff4df")
@@ -113,16 +112,10 @@
 
 #let shout(body) = text(weight: "black", fill: rgb("#b23a3a"), body)
 
-// Boxed margin label that starts each section: "Chem 4.1 - Writing and ...".
+// Section heading, e.g. "4.1 Writing and Balancing Chemical Equations".
 #let section(num, title) = {
   v(1.1em)
-  block(above: 0pt, below: 0.9em, sticky: true)[
-    #place(left + top, dx: -1.42in, dy: -2pt, block(
-      width: 1.25in, stroke: 1pt + ink, inset: 6pt, radius: 1pt,
-      text(size: 8.6pt, weight: "semibold", font: "Inter", fill: ink, hyphenate: false)[Chem #num -- #title],
-    ))
-    #heading(level: 2, outlined: true, bookmarked: true)[#num #title]
-  ]
+  block(above: 0pt, below: 0.9em, sticky: true, heading(level: 2, outlined: true, bookmarked: true)[#num #title])
 }
 
 #let subhead(body) = block(above: 1.2em, below: 0.7em, sticky: true, text(weight: "bold", font: "Inter", size: 10.5pt, underline(offset: 2.5pt, body)))
@@ -130,8 +123,7 @@
 // True while building the master book (chem2e.typ), false when a chapter compiles on its own.
 #let in-book = state("in-book", false)
 
-#let page-margin = (left: 1.75in, right: 0.9in, top: 0.95in, bottom: 0.9in)
-#let margin-line = place(left + top, dx: 1.6in, line(start: (0pt, 0pt), end: (0pt, 11in), stroke: 0.8pt + margin-red))
+#let page-margin = (x: 1in, top: 0.95in, bottom: 0.9in)
 
 // Text, lists, headings, figures and refs. Shared by a standalone chapter and the book.
 #let base-style(body) = {
@@ -169,7 +161,6 @@
   set page(
     paper: "us-letter",
     margin: page-margin,
-    background: margin-line,
     header: context {
       let opener = query(heading.where(level: 1)).any(h => h.location().page() == here().page())
       if not opener {
@@ -223,7 +214,6 @@
   ]
 
   set page(
-    background: margin-line,
     footer: context {
       set text(size: 8.5pt, fill: muted, font: "Inter")
       align(center, counter(page).display("i"))

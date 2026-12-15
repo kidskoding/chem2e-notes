@@ -4,7 +4,7 @@ General chemistry notes via the OpenStax Chemistry 2e textbook, written in Typst
 
 ## Layout
 
-- `template.typ`: shared look for every chapter (page setup, margin labels, worked examples, chemical formulas with `ce()`, struck-out units with `x()`)
+- `template.typ`: shared look for every chapter (page setup, section headings, worked examples, chemical formulas with `ce()`, struck-out units with `x()`)
 - `chem2e.typ`: the master book. It builds `chem2e.pdf` with a title page, a table of contents and every chapter in order
 - `chapters/chNN/`: one folder per chapter with the Typst source, its figures and the compiled PDF
 
