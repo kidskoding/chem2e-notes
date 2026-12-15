@@ -10,8 +10,6 @@
 #let answer-line = rgb("#2e7d4f")
 #let strike-red = rgb("#c0392b")
 
-#let chapter-no = state("chapter-no", 0)
-
 // Chemical formulas from plain strings: "2 H2O(l)", "SO4^2-", "->", "<=>".
 #let ce(s) = {
   let species(t) = {
@@ -129,32 +127,27 @@
 
 #let subhead(body) = block(above: 1.2em, below: 0.7em, sticky: true, text(weight: "bold", font: "Inter", size: 10.5pt, underline(offset: 2.5pt, body)))
 
-#let notes(chapter: 0, title: "", body) = {
-  set document(title: "Chapter " + str(chapter) + " - " + title, author: "Anirudh")
-  set page(
-    paper: "us-letter",
-    margin: (left: 1.75in, right: 0.9in, top: 0.95in, bottom: 0.9in),
-    background: place(left + top, dx: 1.6in, line(start: (0pt, 0pt), end: (0pt, 11in), stroke: 0.8pt + margin-red)),
-    header: context {
-      if counter(page).get().first() > 1 {
-        set text(size: 8.5pt, fill: muted, font: "Inter")
-        grid(columns: (1fr, auto), [Chapter #chapter -- #title], [Chem 2e notes])
-        v(-4pt)
-        line(length: 100%, stroke: 0.4pt + muted.lighten(50%))
-      }
-    },
-    footer: context {
-      set text(size: 8.5pt, fill: muted, font: "Inter")
-      align(center, counter(page).display("1"))
-    },
-  )
+// True while building the master book (chem2e.typ), false when a chapter compiles on its own.
+#let in-book = state("in-book", false)
+
+#let page-margin = (left: 1.75in, right: 0.9in, top: 0.95in, bottom: 0.9in)
+#let margin-line = place(left + top, dx: 1.6in, line(start: (0pt, 0pt), end: (0pt, 11in), stroke: 0.8pt + margin-red))
+
+// Text, lists, headings, figures and refs. Shared by a standalone chapter and the book.
+#let base-style(body) = {
   set text(font: "New Computer Modern", size: 11pt, fill: ink, lang: "en")
   set par(justify: false, leading: 0.72em, spacing: 1.05em)
   set list(marker: [--], indent: 6pt, body-indent: 6pt, spacing: 0.75em)
   set enum(indent: 6pt, spacing: 0.85em)
   show math.equation: set text(font: "New Computer Modern Math")
+  show heading.where(level: 1): it => block(below: 1.6em)[
+    #text(font: "Inter", size: 9pt, fill: muted, tracking: 1pt)[OPENSTAX CHEMISTRY 2E]
+    #v(-6pt)
+    #text(font: "Inter", weight: "bold", size: 25pt, it.body)
+    #v(-4pt)
+    #line(length: 100%, stroke: 1.2pt + ink)
+  ]
   show heading.where(level: 2): it => text(font: "Inter", weight: "bold", size: 14pt, fill: ink, it.body)
-  set figure(numbering: n => str(chapter) + "." + str(n), gap: 8pt)
   show figure.caption: it => {
     set text(size: 9pt, fill: muted)
     set par(justify: false)
@@ -168,15 +161,92 @@
   }
   set table(stroke: 0.5pt + muted.lighten(30%), inset: 6pt)
   show table.cell.where(y: 0): set text(weight: "bold")
+  body
+}
 
-  // Title block
+// One chapter: its own running header, figures numbered N.1, N.2, ... and the title as a level-1 heading.
+#let chapter-body(chapter, title, body) = {
+  set page(
+    paper: "us-letter",
+    margin: page-margin,
+    background: margin-line,
+    header: context {
+      let opener = query(heading.where(level: 1)).any(h => h.location().page() == here().page())
+      if not opener {
+        set text(size: 8.5pt, fill: muted, font: "Inter")
+        grid(columns: (1fr, auto), [Chapter #chapter -- #title], [Chem 2e notes])
+        v(-4pt)
+        line(length: 100%, stroke: 0.4pt + muted.lighten(50%))
+      }
+    },
+    footer: context {
+      set text(size: 8.5pt, fill: muted, font: "Inter")
+      align(center, counter(page).display("1"))
+    },
+  )
+  for k in (image, table, raw) { counter(figure.where(kind: k)).update(0) }
+  set figure(numbering: n => str(chapter) + "." + str(n), gap: 8pt)
+  heading(level: 1, outlined: true, bookmarked: true)[Chapter #chapter -- #title]
+  body
+}
+
+#let notes(chapter: 0, title: "", body) = context {
+  if in-book.get() {
+    chapter-body(chapter, title, body)
+  } else {
+    set document(title: "Chapter " + str(chapter) + " - " + title, author: "Anirudh")
+    show: base-style
+    chapter-body(chapter, title, body)
+  }
+}
+
+// The master book: title page, table of contents, then every chapter in order.
+#let book(body) = {
+  set document(title: "Chemistry 2e Notes", author: "Anirudh")
+  show: base-style
+  in-book.update(true)
+
+  set page(paper: "us-letter", margin: page-margin, header: none, footer: none)
+  page(margin: (x: 1.1in, y: 1.2in), background: none)[
+    #v(2.2in)
+    #text(font: "Inter", size: 10pt, fill: muted, tracking: 1.5pt)[OPENSTAX CHEMISTRY 2E]
+    #v(-2pt)
+    #text(font: "Inter", weight: "bold", size: 40pt)[Chemistry 2e Notes]
+    #v(-10pt)
+    #line(length: 100%, stroke: 1.6pt + ink)
+    #v(4pt)
+    #text(size: 14pt, fill: muted)[General chemistry notes via the OpenStax Chemistry 2e textbook]
+    #v(1fr)
+    #text(font: "Inter", weight: "semibold", size: 12pt)[Anirudh Konidala]
+    #v(2pt)
+    #text(size: 9pt, fill: muted)[Content follows OpenStax Chemistry 2e (CC BY 4.0). Figures are original.]
+  ]
+
+  set page(
+    background: margin-line,
+    footer: context {
+      set text(size: 8.5pt, fill: muted, font: "Inter")
+      align(center, counter(page).display("i"))
+    },
+  )
+  counter(page).update(1)
   block(below: 1.6em)[
-    #text(font: "Inter", size: 9pt, fill: muted, tracking: 1pt)[OPENSTAX CHEMISTRY 2E]
-    #v(-6pt)
-    #text(font: "Inter", weight: "bold", size: 25pt)[Chapter #chapter -- #title]
+    #text(font: "Inter", weight: "bold", size: 25pt)[Contents]
     #v(-4pt)
     #line(length: 100%, stroke: 1.2pt + ink)
   ]
+  {
+    set text(font: "Inter", size: 10pt)
+    show outline.entry.where(level: 1): it => {
+      v(1.1em, weak: true)
+      text(weight: "bold", size: 11pt, it)
+    }
+    show outline.entry.where(level: 2): it => text(fill: ink.lighten(15%), it)
+    outline(title: none, depth: 2, indent: 1.4em)
+  }
+
+  pagebreak()
+  counter(page).update(1)
   body
 }
 

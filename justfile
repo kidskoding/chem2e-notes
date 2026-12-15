@@ -15,9 +15,19 @@ build ch:
 watch ch:
     c=$(printf "%02d" {{ ch }}); typst watch --root . "chapters/ch$c/ch$c.typ"
 
-# build every chapter's PDF
+# build the master chem2e.pdf (title page, contents, every chapter)
+book:
+    typst compile --root . chem2e.typ
+
+# rebuild chem2e.pdf every time you save
+watch-book:
+    typst watch --root . chem2e.typ
+
+# build every chapter's PDF, then chem2e.pdf
 build-all:
     for f in chapters/ch*/ch*.typ; do echo "building $f"; typst compile --root . "$f"; done
+    @echo "building chem2e.typ"
+    typst compile --root . chem2e.typ
 
 # redraw a chapter's figures (e.g. `just figures 4`, add --png for previews)
 figures ch *args:
@@ -29,6 +39,10 @@ all ch: (figures ch) (build ch)
 # open a chapter's PDF
 open ch:
     c=$(printf "%02d" {{ ch }}); {{ if os() == "macos" { "open" } else { "xdg-open" } }} "chapters/ch$c/ch$c.pdf"
+
+# open chem2e.pdf
+open-book:
+    {{ if os() == "macos" { "open" } else { "xdg-open" } }} chem2e.pdf
 
 # delete figure previews
 clean:

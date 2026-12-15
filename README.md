@@ -5,13 +5,31 @@ General chemistry notes via the OpenStax Chemistry 2e textbook, written in Typst
 ## Layout
 
 - `template.typ`: shared look for every chapter (page setup, margin labels, worked examples, chemical formulas with `ce()`, struck-out units with `x()`)
+- `chem2e.typ`: the master book. It builds `chem2e.pdf` with a title page, a table of contents and every chapter in order
 - `chapters/chNN/`: one folder per chapter with the Typst source, its figures and the compiled PDF
+
+To add a chapter to the book, add one line to `chem2e.typ`:
+
+```typ
+#include "chapters/ch05/ch05.typ"
+```
+
+Every chapter still compiles on its own too. Figure numbers restart in each chapter (Figure 4.1, 4.2, ...). Labels have to be unique across the whole book, so start each new chapter's figure labels with its number (for example `<fig5-calorimeter>`).
 
 ## Build
 
 Needs [Typst](https://typst.app) 0.14 or newer. From the repo root:
 
 ```sh
+just book      # chem2e.pdf
+just build 4   # one chapter
+just build-all # every chapter, then chem2e.pdf
+```
+
+Or without `just`:
+
+```sh
+typst compile --root . chem2e.typ
 typst compile --root . chapters/ch04/ch04.typ
 ```
 
