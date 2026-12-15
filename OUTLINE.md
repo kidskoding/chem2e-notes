@@ -28,7 +28,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 | 16 | Thermodynamics | done | |
 | 17 | Electrochemistry | done | ap-ch4 p26-p30 (balancing in acid and base) |
 | 18 | Representative Metals, Metalloids, and Nonmetals | done | |
-| 19 | Transition Metals and Coordination Chemistry | not started | |
+| 19 | Transition Metals and Coordination Chemistry | done | |
 | 20 | Organic Chemistry | done | ap-ch8 p46 (carboxylic acids) |
 | 21 | Nuclear Chemistry | not started | |
 
@@ -205,7 +205,7 @@ Written in the CS 225 style, with colored figures and numbered tables. `chapters
 - 18.11 Occurrence, Preparation, and Properties of Halogens
 - 18.12 Occurrence, Preparation, and Properties of the Noble Gases
 
-### 19. Transition Metals and Coordination Chemistry (not started)
+### 19. Transition Metals and Coordination Chemistry (done)
 
 - 19.1 Occurrence, Preparation, and Properties of Transition Metals and Their Compounds
 - 19.2 Coordination Chemistry of Transition Metals
