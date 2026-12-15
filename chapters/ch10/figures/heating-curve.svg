@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="415.993184pt" height="225.916pt" viewBox="0 0 415.993184 225.916" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 225.916 
+L 415.993184 225.916 
+L 415.993184 0 
+L -0 0 
+L -0 225.916 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 42.319688 191.376 
+L 399.439688 191.376 
+L 399.439688 2.88 
+L 42.319688 2.88 
+L 42.319688 191.376 
+z
+" style="fill: none"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 47.926213 191.376 
+L 47.926213 2.88 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m6e0d269fa2" d="M 0 0 
+L 0 3.5 
+" style="stroke: #5b6170; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m6e0d269fa2" x="47.926213" y="191.376" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="47.926213" y="206.436" transform="rotate(-0 47.926213 206.436)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 103.991464 191.376 
+L 103.991464 2.88 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m6e0d269fa2" x="103.991464" y="191.376" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="103.991464" y="206.436" transform="rotate(-0 103.991464 206.436)">10</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 160.056716 191.376 
+L 160.056716 2.88 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m6e0d269fa2" x="160.056716" y="191.376" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="160.056716" y="206.436" transform="rotate(-0 160.056716 206.436)">20</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 216.121968 191.376 
+L 216.121968 2.88 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m6e0d269fa2" x="216.121968" y="191.376" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="216.121968" y="206.436" transform="rotate(-0 216.121968 206.436)">30</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 272.18722 191.376 
+L 272.18722 2.88 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m6e0d269fa2" x="272.18722" y="191.376" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="272.18722" y="206.436" transform="rotate(-0 272.18722 206.436)">40</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 328.252471 191.376 
+L 328.252471 2.88 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m6e0d269fa2" x="328.252471" y="191.376" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="328.252471" y="206.436" transform="rotate(-0 328.252471 206.436)">50</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 384.317723 191.376 
+L 384.317723 2.88 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m6e0d269fa2" x="384.317723" y="191.376" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #5b6170" x="384.317723" y="206.436" transform="rotate(-0 384.317723 206.436)">60</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="220.879688" y="220.436" transform="rotate(-0 220.879688 220.436)">heat added to 1 mol (18.02 g) of water (kJ)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15">
+      <path d="M 42.319688 181.9512 
+L 399.439688 181.9512 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <defs>
+       <path id="mad9a48db1c" d="M 0 0 
+L -3.5 0 
+" style="stroke: #5b6170; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mad9a48db1c" x="42.319688" y="181.9512" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: end; fill: #5b6170" x="35.319688" y="185.9812" transform="rotate(-0 35.319688 185.9812)">−20</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_17">
+      <path d="M 42.319688 158.3892 
+L 399.439688 158.3892 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mad9a48db1c" x="42.319688" y="158.3892" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: end; fill: #5b6170" x="35.319688" y="162.4192" transform="rotate(-0 35.319688 162.4192)">0</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_19">
+      <path d="M 42.319688 134.8272 
+L 399.439688 134.8272 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#mad9a48db1c" x="42.319688" y="134.8272" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: end; fill: #5b6170" x="35.319688" y="138.8572" transform="rotate(-0 35.319688 138.8572)">20</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_21">
+      <path d="M 42.319688 111.2652 
+L 399.439688 111.2652 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#mad9a48db1c" x="42.319688" y="111.2652" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: end; fill: #5b6170" x="35.319688" y="115.2952" transform="rotate(-0 35.319688 115.2952)">40</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_23">
+      <path d="M 42.319688 87.7032 
+L 399.439688 87.7032 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#mad9a48db1c" x="42.319688" y="87.7032" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: end; fill: #5b6170" x="35.319688" y="91.7332" transform="rotate(-0 35.319688 91.7332)">60</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_25">
+      <path d="M 42.319688 64.1412 
+L 399.439688 64.1412 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#mad9a48db1c" x="42.319688" y="64.1412" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: end; fill: #5b6170" x="35.319688" y="68.1712" transform="rotate(-0 35.319688 68.1712)">80</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_27">
+      <path d="M 42.319688 40.5792 
+L 399.439688 40.5792 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#mad9a48db1c" x="42.319688" y="40.5792" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: end; fill: #5b6170" x="35.319688" y="44.6092" transform="rotate(-0 35.319688 44.6092)">100</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_29">
+      <path d="M 42.319688 17.0172 
+L 399.439688 17.0172 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#mad9a48db1c" x="42.319688" y="17.0172" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: end; fill: #5b6170" x="35.319688" y="21.0472" transform="rotate(-0 35.319688 21.0472)">120</text>
+     </g>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 10px; font-family: 'New Computer Modern', 'DejaVu Serif'; text-anchor: middle; fill: #1f2430" x="10.94" y="97.128" transform="rotate(-90 10.94 97.128)">temperature (°C)</text>
+    </g>
+   </g>
+   <g id="line2d_31">
+    <path d="M 42.319688 158.3892 
+L 399.439688 158.3892 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #5b6170; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 42.319688 40.5792 
+L 399.439688 40.5792 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke-dasharray: 0.8,1.32; stroke-dashoffset: 0; stroke: #5b6170; stroke-width: 0.8"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 42.319688 191.376 
+L 42.319688 2.88 
+" style="fill: none; stroke: #5b6170; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 42.319688 191.376 
+L 399.439688 191.376 
+" style="fill: none; stroke: #5b6170; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_33">
+    <path d="M 47.926213 181.9512 
+L 52.149249 158.3892 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #257de0; stroke-width: 2.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 52.149249 158.3892 
+L 85.844466 158.3892 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #6a4ce2; stroke-width: 2.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_35">
+    <path d="M 85.844466 158.3892 
+L 128.115243 40.5792 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #00b894; stroke-width: 2.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_36">
+    <path d="M 128.115243 40.5792 
+L 356.132622 40.5792 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #f47230; stroke-width: 2.6; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 356.132622 40.5792 
+L 360.194011 17.0172 
+" clip-path="url(#p040f3ed2cf)" style="fill: none; stroke: #ec4647; stroke-width: 2.6; stroke-linecap: round"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #257de0" transform="translate(57.195122 176.295056)">ice warms</text>
+    <text style="font-size: 7.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #257de0" transform="translate(57.195122 185.042634)">q = m c<tspan baseline-shift="-0.25em" font-size="72%">ice</tspan>ΔT</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #6a4ce2" transform="translate(51.462714 142.674787)">ice melts</text>
+    <text style="font-size: 7.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #6a4ce2" transform="translate(37.373964 151.3206)">q = n ΔH<tspan baseline-shift="-0.25em" font-size="72%">fus</tspan></text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #00866b" transform="translate(112.58638 107.023444)">water warms</text>
+    <text style="font-size: 7.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #00866b" transform="translate(112.58638 115.9776)">q = m c<tspan baseline-shift="-0.25em" font-size="72%">water</tspan>ΔT</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(223.458167 53.139187)">water boils</text>
+    <text style="font-size: 7.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #f47230" transform="translate(212.00923 61.785)">q = n ΔH<tspan baseline-shift="-0.25em" font-size="72%">vap</tspan></text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #ec4647" transform="translate(329.435573 20.514478)">steam</text>
+    <text style="font-size: 7.8px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #ec4647" transform="translate(327.462417 29.223056)">warms</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7.6px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(362.436621 156.804481)">0 °C</text>
+    <text style="font-size: 7.6px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(362.436621 164.4692)">(melting point)</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7.6px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(362.436621 38.994481)">100 °C</text>
+    <text style="font-size: 7.6px; font-family: 'New Computer Modern', 'DejaVu Serif'; fill: #5b6170" transform="translate(362.436621 46.6592)">(boiling point)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p040f3ed2cf">
+   <rect x="42.319688" y="2.88" width="357.12" height="188.496"/>
+  </clipPath>
+ </defs>
+</svg>

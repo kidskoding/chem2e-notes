@@ -19,7 +19,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 | 7 | Chemical Bonding and Molecular Geometry | done | |
 | 8 | Advanced Theories of Covalent Bonding | done | |
 | 9 | Gases | done | |
-| 10 | Liquids and Solids | not started | |
+| 10 | Liquids and Solids | done | |
 | 11 | Solutions and Colloids | not started | |
 | 12 | Kinetics | not started | |
 | 13 | Fundamental Equilibrium Concepts | not started | |
@@ -111,7 +111,7 @@ Written in the CS 225 style, with colored figures and numbered tables. No AP not
 - 9.5 The Kinetic-Molecular Theory
 - 9.6 Non-Ideal Gas Behavior
 
-### 10. Liquids and Solids (not started)
+### 10. Liquids and Solids (done)
 
 - 10.1 Intermolecular Forces
 - 10.2 Properties of Liquids

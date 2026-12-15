@@ -12,4 +12,5 @@
 #include "chapters/ch07/ch07.typ"
 #include "chapters/ch08/ch08.typ"
 #include "chapters/ch09/ch09.typ"
+#include "chapters/ch10/ch10.typ"
 #include "chapters/ch14/ch14.typ"
