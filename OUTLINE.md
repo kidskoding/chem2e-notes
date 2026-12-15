@@ -25,7 +25,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 | 13 | Fundamental Equilibrium Concepts | done | |
 | 14 | Acid-Base Equilibria | done | ap-ch8 p01-p57, ap-ch4 p32-p35 |
 | 15 | Equilibria of Other Reaction Classes | done | ap-ch8 p01 (Lewis definition) |
-| 16 | Thermodynamics | not started | |
+| 16 | Thermodynamics | done | |
 | 17 | Electrochemistry | not started | ap-ch4 p26-p30 (balancing in acid and base) |
 | 18 | Representative Metals, Metalloids, and Nonmetals | not started | |
 | 19 | Transition Metals and Coordination Chemistry | not started | |
@@ -169,7 +169,9 @@ Written in the CS 225 style, with colored figures and numbered tables. `chapters
 - 15.2 Lewis Acids and Bases (ap-ch8 p01: Lewis definition)
 - 15.3 Coupled Equilibria
 
-### 16. Thermodynamics (not started)
+### 16. Thermodynamics (done)
+
+Written in the CS 225 style, with colored figures and numbered tables. No AP notes map here. `chapters/ch16/`.
 
 - 16.1 Spontaneity
 - 16.2 Entropy
