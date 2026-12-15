@@ -23,7 +23,7 @@ This chapter is all about chemical reactions: how to write them down, how to sor
 
 In @fig-anatomy I labeled every part of the equation for burning methane (natural gas). The physical state goes in parentheses after each formula: (s) solid, (l) liquid, (g) gas and (aq) dissolved in water ("aqueous").
 
-#fig("figures/anatomy.svg", [Parts of a chemical equation, using methane burning in oxygen. Coefficients (orange) count units, subscripts count atoms inside one unit, and the state symbol says what phase each substance is in.], width: 92%) <fig-anatomy>
+#fig("figures/anatomy.svg", [Parts of a chemical equation for methane burning in oxygen. Coefficients (orange) count units, subscripts count atoms in one unit, and the state symbol is the phase of each substance.], width: 92%) <fig-anatomy>
 
 #warn[Coefficients and subscripts are NOT the same thing. If you change a subscript you change what the substance is (#ce("H2O") is water, #ce("H2O2") is hydrogen peroxide). When you balance, you are only allowed to change coefficients.]
 
@@ -33,7 +33,7 @@ In @fig-anatomy I labeled every part of the equation for burning methane (natura
 
 As shown in @fig-methane, one #ce("CH4") and two #ce("O2") on the left give one #ce("CO2") and two #ce("H2O") on the right, and the atom count is the same on both sides (1 C, 4 H, 4 O).
 
-#fig("figures/methane-particles.svg", [Methane combustion drawn as particles. Counting each kind of atom on both sides shows the equation is balanced.], width: 92%) <fig-methane>
+#fig("figures/methane-particles.svg", [Methane combustion drawn as particles. There's 1 C, 4 H and 4 O on each side, so the equation is balanced.], width: 92%) <fig-methane>
 
 Steps I use to balance:
 + Write the correct formulas for every reactant and product (don't touch these again).
@@ -63,7 +63,7 @@ Steps I use to balance:
     [O], [7 × 2 = 14], [(4 × 2) + (6 × 1) = 14], [yes],
   ),
   kind: image,
-  caption: [Atom tally for #ce("2C2H6 + 7O2 -> 4CO2 + 6H2O"). Every row has to match before the equation counts as balanced.],
+  caption: [Atom tally for #ce("2C2H6 + 7O2 -> 4CO2 + 6H2O"). Every row has to match for the equation to be balanced.],
 ) <fig-ethane-tally>
 
 Another quick one from my old notes: magnesium burning in air. Magnesium reacts with oxygen *molecules* (#ce("O2"), since oxygen is diatomic), not with loose O atoms:
@@ -103,7 +103,7 @@ When ionic compounds are dissolved in water, they split up into their ions. So t
 
 In @fig-ionic you can see what this looks like in the beaker. The #ce("Ca^2+") and #ce("NO3^-") ions are still floating around after mixing, and the only thing that changed is that #ce("Ag^+") and #ce("Cl^-") found each other and dropped out as a solid.
 
-#fig("figures/ionic-beakers.svg", [Mixing calcium chloride and silver nitrate solutions. Silver chloride falls out as a solid while calcium and nitrate ions stay dissolved as spectators.], width: 95%) <fig-ionic>
+#fig("figures/ionic-beakers.svg", [Mixing calcium chloride and silver nitrate solutions. Silver chloride comes out as a solid, and the calcium and nitrate ions just stay dissolved (spectators).], width: 95%) <fig-ionic>
 
 #example(title: "Chlorine gas bubbled into sodium hydroxide makes bleach. Write the net ionic equation.")[
   #rxn("2NaOH(aq) + Cl2(g) -> NaCl(aq) + NaClO(aq) + H2O(l)")
@@ -120,7 +120,7 @@ In @fig-ionic you can see what this looks like in the beaker. The #ce("Ca^2+") a
 
 There are a ton of reactions, so it helps to sort them. This chapter uses three big types, shown in @fig-types: precipitation, acid–base and oxidation–reduction (redox).
 
-#fig("figures/reaction-types.svg", [The three main reaction types in this chapter, what happens in each, and an example net ionic equation for each one.], width: 95%) <fig-types>
+#fig("figures/reaction-types.svg", [The three main reaction types in this chapter, with what happens in each and an example net ionic equation.], width: 95%) <fig-types>
 
 #subhead[Precipitation reactions]
 
@@ -146,7 +146,7 @@ To predict if a precipitate forms you need the solubility rules in @fig-solubili
     [hydroxide #ce("OH^-")], [except with Group 1 ions and #ce("Ba^2+")],
   ),
   kind: image,
-  caption: [Solubility rules for ionic compounds in water (from Chemistry 2e). Soluble compounds stay as ions in solution; insoluble ones come out as a precipitate.],
+  caption: [Solubility rules for ionic compounds in water (from Chemistry 2e). Soluble ones stay as ions in solution, and insoluble ones come out as a precipitate.],
 ) <fig-solubility>
 
 The steps for a "does it precipitate?" problem are in @fig-precip-flow: swap the partners, then check both new compounds against the table.
@@ -198,7 +198,7 @@ Weak base in water (ammonia grabs an #ce("H^+") from water):
 This one uses a single arrow because a strong acid plus a strong base goes to completion. In @fig-neutral you can see the only real change: the #ce("H^+") jumps from hydronium onto hydroxide and makes two waters, while #ce("Na^+") and #ce("Cl^-") are spectators. So the net ionic equation for *any* strong acid + strong base is
 #rxn("H3O^+(aq) + OH^-(aq) -> 2H2O(l)")
 
-#fig("figures/neutralization.svg", [Neutralization of HCl by NaOH. Hydroxide accepts an #ce("H^+") from hydronium to give water; sodium and chloride ions are spectators.], width: 95%) <fig-neutral>
+#fig("figures/neutralization.svg", [HCl neutralized by NaOH. Hydroxide takes an #ce("H^+") from hydronium to make water, and the sodium and chloride ions are spectators.], width: 95%) <fig-neutral>
 
 #example(title: "Write the balanced molecular equation for barium hydroxide reacting with nitric acid.")[][
   + Acid + base → salt + water. The salt is #ce("Ba^2+") with #ce("NO3^-"), which is #ce("Ba(NO3)2").
@@ -235,7 +235,7 @@ Now let's use oxidation numbers on iron rusting:
 #rxn("4Fe(s) + 3O2(g) -> 2Fe2O3(s)")
 Iron starts at 0 (element) and ends at +3 in #ce("Fe2O3"). Oxygen starts at 0 and ends at −2. As shown in @fig-oxline, iron went *up*, so iron is oxidized (it's the reducing agent), and oxygen went *down*, so oxygen is reduced (it's the oxidizing agent).
 
-#fig("figures/oxnum-line.svg", [Oxidation numbers for iron rusting on a number line. Iron goes up from 0 to +3 (oxidized); oxygen goes down from 0 to −2 (reduced).], width: 85%) <fig-oxline>
+#fig("figures/oxnum-line.svg", [Oxidation numbers for iron rusting. Iron goes from 0 to +3 (oxidized) and oxygen goes from 0 to −2 (reduced).], width: 85%) <fig-oxline>
 
 Some redox reactions with their own names:
 - *Combustion:* something reacts quickly with #ce("O2") and gives off heat and light, like #ce("CH4 + 2O2 -> CO2 + 2H2O") (carbon goes from −4 to +4).
@@ -310,13 +310,13 @@ The full method is in @fig-halfrxn.
 
 The coefficients in a balanced equation work like a recipe, but in *moles*. In @fig-ratio the equation #ce("2Al + 3I2 -> 2AlI3") says that 2 mol of Al react with exactly 3 mol of #ce("I2") to make 2 mol of #ce("AlI3"). Any two coefficients can be turned into a conversion factor (and flipped if you need the other way).
 
-#fig("figures/mole-ratio.svg", [A balanced equation read as a mole recipe. Every pair of coefficients gives a stoichiometric factor.], width: 92%) <fig-ratio>
+#fig("figures/mole-ratio.svg", [Mole ratios from a balanced equation. Each pair of coefficients gives you one stoichiometric factor.], width: 92%) <fig-ratio>
 
 #warn[The mole ratio only works with MOLES. You can't put grams into a mole ratio. You always go grams → moles → moles → grams.]
 
 That path is drawn in @fig-molemap. Whatever the question gives you, convert it to moles first, use the mole ratio to switch substances, and then convert to whatever the question asks for.
 
-#fig("figures/mole-map.svg", [The stoichiometry map. Every problem goes through moles, and the mole ratio from the balanced equation is the only bridge between substance A and substance B.], width: 92%) <fig-molemap>
+#fig("figures/mole-map.svg", [The stoichiometry map. Every problem goes through moles, and the only way to get from substance A to substance B is the mole ratio from the balanced equation.], width: 92%) <fig-molemap>
 
 For the dimensional analysis, I write the conversion factors as fractions multiplied in a row and cross out every unit that cancels. Whatever unit is left at the end should be what the question asked for.
 
@@ -360,11 +360,11 @@ In real life you almost never have the exact amounts the recipe calls for. One r
 
 The sandwich example in @fig-sandwich is an easy way to think about this. A sandwich needs 2 slices of bread and 1 slice of cheese. With 10 bread and 3 cheese I can only make 3 sandwiches, because the cheese runs out first. Cheese is limiting and bread is in excess (4 slices left).
 
-#fig("figures/sandwich.svg", [The sandwich analogy for limiting reactants. The ingredient that runs out first sets how many sandwiches you can make.], width: 92%) <fig-sandwich>
+#fig("figures/sandwich.svg", [Limiting reactants as a sandwich problem. Whatever ingredient runs out first decides how many sandwiches you can make.], width: 92%) <fig-sandwich>
 
 The same thing happens with molecules. In @fig-h2cl2, 3 #ce("H2") and 2 #ce("Cl2") are mixed. Each #ce("Cl2") needs one #ce("H2"), so the 2 #ce("Cl2") get used up after making 4 HCl, and 1 #ce("H2") is left over.
 
-#fig("figures/h2-cl2.svg", [Hydrogen and chlorine reacting at the particle level. Chlorine is the limiting reactant and one hydrogen molecule is left in excess.], width: 95%) <fig-h2cl2>
+#fig("figures/h2-cl2.svg", [Hydrogen and chlorine reacting as particles. Chlorine runs out first (limiting reactant), so one hydrogen molecule is left over.], width: 95%) <fig-h2cl2>
 
 #warn[The limiting reactant is NOT just whichever one you have fewer grams (or fewer moles) of. You have to use the mole ratio. Whichever reactant makes LESS product is the limiting reactant.]
 
@@ -390,7 +390,7 @@ To find the limiting reactant, convert the grams of both reactants into the gram
   + Left over: 7.10 g − 4.47 g = #ans[2.63 g #ce("BaCl2") in excess]
 ]
 
-#fig("figures/limiting-bars.svg", [How much barium fluoride each reactant could make on its own. The reactant that makes less product (AgF) is the limiting reactant.], width: 82%) <fig-limiting>
+#fig("figures/limiting-bars.svg", [How much barium fluoride each reactant could make by itself. AgF makes less, so it's the limiting reactant.], width: 82%) <fig-limiting>
 
 #subhead[Theoretical, actual and percent yield]
 
@@ -409,7 +409,7 @@ Usually the actual yield is less than the theoretical yield. Some product sticks
 
 @fig-yield shows the two yields next to each other.
 
-#fig("figures/yield.svg", [Actual yield compared with theoretical yield for the barium fluoride example. The ratio of the two bars is the percent yield.], width: 82%) <fig-yield>
+#fig("figures/yield.svg", [Actual vs. theoretical yield for the barium fluoride example. Actual divided by theoretical, times 100, is the percent yield.], width: 82%) <fig-yield>
 
 #warn[If your percent yield comes out OVER 100%, something went wrong. Usually the product is still wet or has impurities mixed in (that extra mass isn't product), or there was a measurement or math mistake.]
 
@@ -428,7 +428,7 @@ This section uses stoichiometry to figure out how much of something is in a samp
 
 The setup is in @fig-titsetup. You read the buret before and after, and the difference is the volume of titrant you used.
 
-#fig("figures/titration-setup.svg", [Titration setup. The buret delivers titrant of known concentration into the flask holding the analyte and indicator.], width: 62%) <fig-titsetup>
+#fig("figures/titration-setup.svg", [Titration setup. The buret adds the titrant (known concentration) into the flask with the analyte and the indicator.], width: 62%) <fig-titsetup>
 
 #side[
   Molarity is the main tool here:
@@ -454,7 +454,7 @@ The setup is in @fig-titsetup. You read the buret before and after, and the diff
 
 The titration curve for this exact example is in @fig-titcurve. The pH stays low while there's still extra HCl, shoots up really fast right at the equivalence point (35.2 mL), and then levels off high once there's extra NaOH. For a strong acid with a strong base the equivalence point is at pH 7, and phenolphthalein changes color on the steep part, so the end point lines up with it.
 
-#fig("figures/titration-curve.svg", [Calculated titration curve for 50.00 mL of 0.176 M HCl titrated with 0.250 M NaOH. The steep jump marks the equivalence point, and the shaded band is where phenolphthalein changes color.], width: 82%) <fig-titcurve>
+#fig("figures/titration-curve.svg", [Calculated titration curve for 50.00 mL of 0.176 M HCl titrated with 0.250 M NaOH. The steep jump is the equivalence point, and the shaded band is where phenolphthalein changes color.], width: 82%) <fig-titcurve>
 
 #example(title: [A redox titration: 14.56 mL of 0.135 M #ce("KMnO4") was needed to react with all the oxalate in 50.0 mL of a #ce("Na2C2O4") solution. What's the oxalate concentration?])[
   #rxn("2MnO4^-(aq) + 5C2O4^2-(aq) + 16H^+(aq) -> 2Mn^2+(aq) + 10CO2(g) + 8H2O(l)")
@@ -487,7 +487,7 @@ The steps are in @fig-grav. The only numbers come from the two weighings; the ba
 
 The apparatus in @fig-comb has two traps. Each one is weighed before and after, and the mass it gained is the mass of #ce("H2O") or #ce("CO2") it caught.
 
-#fig("figures/combustion.svg", [Combustion analysis apparatus. The sample burns in oxygen, then water and carbon dioxide are caught in separate absorbers that are weighed before and after.], width: 95%) <fig-comb>
+#fig("figures/combustion.svg", [Combustion analysis setup. The sample burns in oxygen, and the water and carbon dioxide get caught in separate absorbers that are weighed before and after.], width: 95%) <fig-comb>
 
 #example(title: [Burning 0.00126 g of polyethylene (contains only C and H) gives 0.00394 g of #ce("CO2") and 0.00161 g of #ce("H2O"). What's the empirical formula?])[][
   + Moles of C (one C per #ce("CO2")):
@@ -500,7 +500,7 @@ The apparatus in @fig-comb has two traps. Each one is weighed before and after, 
 
 The whole calculation is mapped out in @fig-combmath.
 
-#fig("figures/combustion-math.svg", [Combustion analysis math. Each product's mass converts to moles of one element, and the mole ratio of the elements gives the empirical formula.], width: 92%) <fig-combmath>
+#fig("figures/combustion-math.svg", [Combustion analysis math. Each product's mass turns into moles of one element, and the mole ratio of the elements gives the empirical formula.], width: 92%) <fig-combmath>
 
 #v(0.6em)
 #summary[Chapter 4 Calculations][

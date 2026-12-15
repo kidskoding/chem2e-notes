@@ -375,7 +375,7 @@ def fig_mole_ratio():
     ax.text(10.1, 3.4, "Stoichiometric factors you can make:", fontsize=8.8, color=INK, fontweight="bold")
     ax.text(10.1, 2.95, "3 mol I₂ / 2 mol Al\n2 mol AlI₃ / 3 mol I₂\n2 mol AlI₃ / 2 mol Al  (and all flipped)",
             fontsize=8.6, color=MUTED, va="top", linespacing=1.45)
-    ax.text(7.5, -0.35, "2Al(s) + 3I₂(s) → 2AlI₃(s)     coefficients = mole recipe", ha="center", fontsize=9,
+    ax.text(7.5, -0.35, "2Al(s) + 3I₂(s) → 2AlI₃(s)     coefficients = mole ratio", ha="center", fontsize=9,
             color=ORANGE, fontweight="semibold")
     save(fig, "mole-ratio")
 

@@ -60,7 +60,7 @@
 #let rxn(s) = align(center, block(above: 0.9em, below: 0.9em, text(size: 1.08em, ce(s))))
 
 // "Term: definition" line.
-#let term(name, body) = block(above: 0.85em, below: 0.85em)[*#name:* #body]
+#let term(name, body) = block(above: 1.35em, below: 1.35em)[*#name:* #body]
 
 // Starred warning, the "* Make sure to ... *" lines.
 #let warn(body) = block(
@@ -128,7 +128,7 @@
 // Text, lists, headings, figures and refs. Shared by a standalone chapter and the book.
 #let base-style(body) = {
   set text(font: "New Computer Modern", size: 11pt, fill: ink, lang: "en")
-  set par(justify: false, leading: 0.72em, spacing: 1.05em)
+  set par(justify: false, leading: 0.72em, spacing: 1.2em)
   set list(marker: [--], indent: 6pt, body-indent: 6pt, spacing: 0.75em)
   set enum(indent: 6pt, spacing: 0.85em)
   show math.equation: set text(font: "New Computer Modern Math")
@@ -143,7 +143,7 @@
   show figure.caption: it => {
     set text(size: 9pt, fill: muted)
     set par(justify: false)
-    block(width: 92%)[*#it.supplement #context it.counter.display(it.numbering).* #it.body]
+    block(width: 92%)[*#it.supplement #context it.counter.display(it.numbering):* #it.body]
   }
   show figure: set block(above: 1.4em, below: 1.4em, breakable: false)
   show ref: it => {
