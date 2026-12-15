@@ -16,7 +16,7 @@ The AP column points to pages from my AP Chem notebook. The pages are named `ap-
 | 4 | Stoichiometry of Chemical Reactions | done | ap-ch4 p01-p39 |
 | 5 | Thermochemistry | done | |
 | 6 | Electronic Structure and Periodic Properties of Elements | done | |
-| 7 | Chemical Bonding and Molecular Geometry | not started | |
+| 7 | Chemical Bonding and Molecular Geometry | done | |
 | 8 | Advanced Theories of Covalent Bonding | done | |
 | 9 | Gases | done | |
 | 10 | Liquids and Solids | not started | |
