@@ -42,17 +42,22 @@
   box(res.join(" "))
 }
 
+// Colors shared with the figures (make_figures.py uses the same palette).
+#let accent = rgb("#257de0")
+#let accent-soft = rgb("#eaf1f8")
+#let warn-soft = rgb("#fdeee5")
+#let warn-line = rgb("#f47230")
+#let answer-line = rgb("#008a17")
+#let strike-red = rgb("#ec4647")
+
 // A unit that cancels in a dimensional-analysis chain, struck through like in my notebook.
-#let x(s) = strike(stroke: 0.6pt, offset: -0.32em, ce(s))
+#let x(s) = strike(stroke: 0.75pt + strike-red, offset: -0.32em, ce(s))
 
 // Centered display line for a chemical equation.
 #let rxn(s) = align(center, block(above: 1.2em, below: 1.2em, ce(s)))
 
 // Boxed final answer.
-#let ans(body) = box(stroke: 0.8pt, inset: (x: 5pt, y: 4pt), outset: (y: 1pt), body)
-
-// Same highlight as the CS 225 diagrams.
-#let marked = yellow.lighten(60%)
+#let ans(body) = box(stroke: 1.2pt + answer-line, inset: (x: 5pt, y: 4pt), outset: (y: 1pt), radius: 2pt, body)
 
 #let in-book = state("in-book", false)
 
@@ -61,19 +66,22 @@
   set text(font: "New Computer Modern", size: 11pt)
   set par(justify: true)
   set heading(numbering: "1.1")
-  set table(inset: 6pt, stroke: 0.5pt + luma(170))
+  set table(inset: 6pt, stroke: 0.5pt + luma(170), fill: (_, y) => if y == 0 { accent-soft })
 
   show heading: set block(above: 2em, below: 1em)
   show heading: set text(hyphenate: false)
   show figure: set block(above: 2.5em, below: 2.5em)
   show outline.entry: set block(above: 1em)
-  set figure(kind: image, gap: 1em, numbering: n => numbering("1.1", counter(heading).get().first(), n))
+  set figure(gap: 1em, numbering: n => numbering("1.1", counter(heading).get().first(), n))
+  // Tables get their own "Table 4.1" counter, with the caption above the table like a textbook.
+  show figure.where(kind: table): set figure.caption(position: top)
   // Floating figures go to the top or bottom of a page, so the text after them fills the space instead of a blank gap.
   set figure(placement: auto)
   set place(clearance: 2em)
 
   show heading.where(level: 1): it => {
     counter(figure.where(kind: image)).update(0)
+    counter(figure.where(kind: table)).update(0)
     pagebreak(weak: true)
     v(2em)
     text(size: 1.6em, it)
@@ -82,13 +90,13 @@
   show quote.where(block: true): block.with(
     width: 100%,
     inset: (left: 12pt, y: 6pt),
-    stroke: (left: 2pt + blue.lighten(40%)),
+    stroke: (left: 2pt + accent),
   )
-  show link: set text(fill: blue.darken(20%))
+  show link: set text(fill: accent.darken(20%))
   show figure.caption: it => context [
     *#it.supplement #it.counter.display(it.numbering)#it.separator*#it.body
   ]
-  show ref: it => if it.element != none and it.element.func() == figure { strong(it) } else { it }
+  show ref: it => if it.element != none and it.element.func() == figure { text(fill: accent.darken(15%), strong(it)) } else { it }
 
   // A figure that ends a list item loses its `below` spacing to the list's tight item spacing.
   show list.item: it => {

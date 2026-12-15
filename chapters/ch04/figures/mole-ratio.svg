@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-15T07:25:44.386322</dc:date>
+    <dc:date>2026-12-15T07:31:45.497112</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -41,7 +41,7 @@ C 16.723122 40.485042 15.9 42.472233 15.9 44.544
 C 15.9 46.615767 16.723122 48.602958 18.188082 50.067918 
 C 19.653042 51.532878 21.640233 52.356 23.712 52.356 
 z
-" clip-path="url(#pd6d6f2e7e1)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pf18cc34eed)" style="fill: #b8bcc6; stroke: #1f2430; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 43.242 52.356 
@@ -54,7 +54,7 @@ C 36.253122 40.485042 35.43 42.472233 35.43 44.544
 C 35.43 46.615767 36.253122 48.602958 37.718082 50.067918 
 C 39.183042 51.532878 41.170233 52.356 43.242 52.356 
 z
-" clip-path="url(#pd6d6f2e7e1)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pf18cc34eed)" style="fill: #b8bcc6; stroke: #1f2430; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 91.416 52.356 
@@ -67,7 +67,7 @@ C 84.427122 40.485042 83.604 42.472233 83.604 44.544
 C 83.604 46.615767 84.427122 48.602958 85.892082 50.067918 
 C 87.357042 51.532878 89.344233 52.356 91.416 52.356 
 z
-" clip-path="url(#pd6d6f2e7e1)" style="fill: #8c8c8c; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pf18cc34eed)" style="fill: #6a4ce2; stroke: #1f2430; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 110.946 52.356 
@@ -80,7 +80,7 @@ C 103.957122 40.485042 103.134 42.472233 103.134 44.544
 C 103.134 46.615767 103.957122 48.602958 105.422082 50.067918 
 C 106.887042 51.532878 108.874233 52.356 110.946 52.356 
 z
-" clip-path="url(#pd6d6f2e7e1)" style="fill: #8c8c8c; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pf18cc34eed)" style="fill: #6a4ce2; stroke: #1f2430; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 130.476 52.356 
@@ -93,7 +93,7 @@ C 123.487122 40.485042 122.664 42.472233 122.664 44.544
 C 122.664 46.615767 123.487122 48.602958 124.952082 50.067918 
 C 126.417042 51.532878 128.404233 52.356 130.476 52.356 
 z
-" clip-path="url(#pd6d6f2e7e1)" style="fill: #8c8c8c; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pf18cc34eed)" style="fill: #6a4ce2; stroke: #1f2430; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 208.596 52.356 
@@ -106,7 +106,7 @@ C 201.607122 40.485042 200.784 42.472233 200.784 44.544
 C 200.784 46.615767 201.607122 48.602958 203.072082 50.067918 
 C 204.537042 51.532878 206.524233 52.356 208.596 52.356 
 z
-" clip-path="url(#pd6d6f2e7e1)" style="fill: #fff199; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pf18cc34eed)" style="fill: #f2a600; stroke: #1f2430; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 228.126 52.356 
@@ -119,45 +119,45 @@ C 221.137122 40.485042 220.314 42.472233 220.314 44.544
 C 220.314 46.615767 221.137122 48.602958 222.602082 50.067918 
 C 224.067042 51.532878 226.054233 52.356 228.126 52.356 
 z
-" clip-path="url(#pd6d6f2e7e1)" style="fill: #fff199; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pf18cc34eed)" style="fill: #f2a600; stroke: #1f2430; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
     <path d="M 151.308 44.544 
 Q 170.838 44.544 188.131932 44.544 
-" clip-path="url(#pd6d6f2e7e1)" style="fill: none; stroke: #000000; stroke-width: 2; stroke-linecap: round"/>
+" clip-path="url(#pf18cc34eed)" style="fill: none; stroke: #1f2430; stroke-width: 2; stroke-linecap: round"/>
     <path d="M 181.731932 41.344 
 L 188.131932 44.544 
 L 181.731932 47.744 
 z
-" clip-path="url(#pd6d6f2e7e1)" style="stroke: #000000; stroke-width: 2; stroke-linecap: round"/>
+" clip-path="url(#pf18cc34eed)" style="fill: #1f2430; stroke: #1f2430; stroke-width: 2; stroke-linecap: round"/>
    </g>
    <g id="text_1">
-    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle" x="33.477" y="64.074" transform="rotate(-0 33.477 64.074)">2 mol Al</text>
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="33.477" y="64.074" transform="rotate(-0 33.477 64.074)">2 mol Al</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 15px; font-family: 'New Computer Modern'; text-anchor: middle" x="69.282" y="48.440484" transform="rotate(-0 69.282 48.440484)">+</text>
+    <text style="font-size: 15px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="69.282" y="48.440484" transform="rotate(-0 69.282 48.440484)">+</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle" x="110.946" y="64.074" transform="rotate(-0 110.946 64.074)">3 mol I<tspan baseline-shift="-0.25em" font-size="72%">2</tspan></text>
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="110.946" y="64.074" transform="rotate(-0 110.946 64.074)">3 mol I<tspan baseline-shift="-0.25em" font-size="72%">2</tspan></text>
    </g>
    <g id="text_4">
-    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle" x="218.361" y="64.074" transform="rotate(-0 218.361 64.074)">2 mol AlI<tspan baseline-shift="-0.25em" font-size="72%">3</tspan></text>
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="218.361" y="64.074" transform="rotate(-0 218.361 64.074)">2 mol AlI<tspan baseline-shift="-0.25em" font-size="72%">3</tspan></text>
    </g>
    <g id="text_5">
-    <text style="font-weight: 700; font-size: 8.8px; font-family: 'New Computer Modern'; text-anchor: start" x="265.884" y="23.712" transform="rotate(-0 265.884 23.712)">Stoichiometric factors you can make:</text>
+    <text style="font-weight: 700; font-size: 8.8px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="265.884" y="23.712" transform="rotate(-0 265.884 23.712)">Stoichiometric factors you can make:</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 8.6px; font-family: 'New Computer Modern'; fill: #4d4d4d" transform="translate(265.884 44.533234)">3 mol I<tspan baseline-shift="-0.25em" font-size="72%">2</tspan> / 2 mol Al</text>
-    <text style="font-size: 8.6px; font-family: 'New Computer Modern'; fill: #4d4d4d" transform="translate(265.884 57.003234)">2 mol AlI<tspan baseline-shift="-0.25em" font-size="72%">3</tspan> / 3 mol I<tspan baseline-shift="-0.25em" font-size="72%">2</tspan></text>
-    <text style="font-size: 8.6px; font-family: 'New Computer Modern'; fill: #4d4d4d" transform="translate(265.884 68.978062)">2 mol AlI<tspan baseline-shift="-0.25em" font-size="72%">3</tspan> / 2 mol Al  (and all flipped)</text>
+    <text style="font-size: 8.6px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(265.884 44.533234)">3 mol I<tspan baseline-shift="-0.25em" font-size="72%">2</tspan> / 2 mol Al</text>
+    <text style="font-size: 8.6px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(265.884 57.003234)">2 mol AlI<tspan baseline-shift="-0.25em" font-size="72%">3</tspan> / 3 mol I<tspan baseline-shift="-0.25em" font-size="72%">2</tspan></text>
+    <text style="font-size: 8.6px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(265.884 68.978062)">2 mol AlI<tspan baseline-shift="-0.25em" font-size="72%">3</tspan> / 2 mol Al  (and all flipped)</text>
    </g>
    <g id="text_7">
-    <text style="font-size: 9.5px; font-family: 'New Computer Modern'; text-anchor: middle" x="198.18" y="121.362" transform="rotate(-0 198.18 121.362)">2Al(s) + 3I<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>(s) → 2AlI<tspan baseline-shift="-0.25em" font-size="72%">3</tspan>(s)</text>
+    <text style="font-size: 9.5px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="198.18" y="121.362" transform="rotate(-0 198.18 121.362)">2Al(s) + 3I<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>(s) → 2AlI<tspan baseline-shift="-0.25em" font-size="72%">3</tspan>(s)</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pd6d6f2e7e1">
+  <clipPath id="pf18cc34eed">
    <rect x="2.88" y="2.88" width="390.6" height="124.992"/>
   </clipPath>
  </defs>

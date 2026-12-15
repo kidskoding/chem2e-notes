@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-15T07:25:44.738434</dc:date>
+    <dc:date>2026-12-15T07:31:45.878071</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -44,114 +44,114 @@ z
      <g id="line2d_1">
       <path d="M 35.605703 206.262828 
 L 35.605703 6.678828 
-" clip-path="url(#pc77c283c45)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#pbe86b8316a)" style="fill: none; stroke: #d9dce3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_2">
       <defs>
-       <path id="mfd57309e56" d="M 0 0 
+       <path id="m3b395cbca1" d="M 0 0 
 L 0 3.5 
-" style="stroke: #000000; stroke-width: 0.8"/>
+" style="stroke: #5b6170; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#mfd57309e56" x="35.605703" y="206.262828" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m3b395cbca1" x="35.605703" y="206.262828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle" x="35.605703" y="220.860484" transform="rotate(-0 35.605703 220.860484)">0</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="35.605703" y="220.860484" transform="rotate(-0 35.605703 220.860484)">0</text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_3">
       <path d="M 93.265703 206.262828 
 L 93.265703 6.678828 
-" clip-path="url(#pc77c283c45)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#pbe86b8316a)" style="fill: none; stroke: #d9dce3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_4">
       <g>
-       <use xlink:href="#mfd57309e56" x="93.265703" y="206.262828" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m3b395cbca1" x="93.265703" y="206.262828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle" x="93.265703" y="220.860484" transform="rotate(-0 93.265703 220.860484)">10</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="93.265703" y="220.860484" transform="rotate(-0 93.265703 220.860484)">10</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_5">
       <path d="M 150.925703 206.262828 
 L 150.925703 6.678828 
-" clip-path="url(#pc77c283c45)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#pbe86b8316a)" style="fill: none; stroke: #d9dce3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_6">
       <g>
-       <use xlink:href="#mfd57309e56" x="150.925703" y="206.262828" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m3b395cbca1" x="150.925703" y="206.262828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle" x="150.925703" y="220.860484" transform="rotate(-0 150.925703 220.860484)">20</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="150.925703" y="220.860484" transform="rotate(-0 150.925703 220.860484)">20</text>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_7">
       <path d="M 208.585703 206.262828 
 L 208.585703 6.678828 
-" clip-path="url(#pc77c283c45)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#pbe86b8316a)" style="fill: none; stroke: #d9dce3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_8">
       <g>
-       <use xlink:href="#mfd57309e56" x="208.585703" y="206.262828" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m3b395cbca1" x="208.585703" y="206.262828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle" x="208.585703" y="220.860484" transform="rotate(-0 208.585703 220.860484)">30</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="208.585703" y="220.860484" transform="rotate(-0 208.585703 220.860484)">30</text>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_9">
       <path d="M 266.245703 206.262828 
 L 266.245703 6.678828 
-" clip-path="url(#pc77c283c45)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#pbe86b8316a)" style="fill: none; stroke: #d9dce3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_10">
       <g>
-       <use xlink:href="#mfd57309e56" x="266.245703" y="206.262828" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m3b395cbca1" x="266.245703" y="206.262828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle" x="266.245703" y="220.860484" transform="rotate(-0 266.245703 220.860484)">40</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="266.245703" y="220.860484" transform="rotate(-0 266.245703 220.860484)">40</text>
      </g>
     </g>
     <g id="xtick_6">
      <g id="line2d_11">
       <path d="M 323.905703 206.262828 
 L 323.905703 6.678828 
-" clip-path="url(#pc77c283c45)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#pbe86b8316a)" style="fill: none; stroke: #d9dce3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_12">
       <g>
-       <use xlink:href="#mfd57309e56" x="323.905703" y="206.262828" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m3b395cbca1" x="323.905703" y="206.262828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_6">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle" x="323.905703" y="220.860484" transform="rotate(-0 323.905703 220.860484)">50</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="323.905703" y="220.860484" transform="rotate(-0 323.905703 220.860484)">50</text>
      </g>
     </g>
     <g id="xtick_7">
      <g id="line2d_13">
       <path d="M 381.565703 206.262828 
 L 381.565703 6.678828 
-" clip-path="url(#pc77c283c45)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#pbe86b8316a)" style="fill: none; stroke: #d9dce3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_14">
       <g>
-       <use xlink:href="#mfd57309e56" x="381.565703" y="206.262828" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m3b395cbca1" x="381.565703" y="206.262828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_7">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle" x="381.565703" y="220.860484" transform="rotate(-0 381.565703 220.860484)">60</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="381.565703" y="220.860484" transform="rotate(-0 381.565703 220.860484)">60</text>
      </g>
     </g>
     <g id="text_8">
-     <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle" x="208.585703" y="234.101422" transform="rotate(-0 208.585703 234.101422)">volume of 0.250 M NaOH added (mL)</text>
+     <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="208.585703" y="234.101422" transform="rotate(-0 208.585703 234.101422)">volume of 0.250 M NaOH added (mL)</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
@@ -159,129 +159,129 @@ L 381.565703 6.678828
      <g id="line2d_15">
       <path d="M 35.605703 206.262828 
 L 381.565703 206.262828 
-" clip-path="url(#pc77c283c45)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#pbe86b8316a)" style="fill: none; stroke: #d9dce3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_16">
       <defs>
-       <path id="mc029a31f29" d="M 0 0 
+       <path id="mc35d6214e9" d="M 0 0 
 L -3.5 0 
-" style="stroke: #000000; stroke-width: 0.8"/>
+" style="stroke: #5b6170; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#mc029a31f29" x="35.605703" y="206.262828" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mc35d6214e9" x="35.605703" y="206.262828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_9">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end" x="28.605703" y="210.061656" transform="rotate(-0 28.605703 210.061656)">0</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end; fill: #5b6170" x="28.605703" y="210.061656" transform="rotate(-0 28.605703 210.061656)">0</text>
      </g>
     </g>
     <g id="ytick_2">
      <g id="line2d_17">
       <path d="M 35.605703 177.750828 
 L 381.565703 177.750828 
-" clip-path="url(#pc77c283c45)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#pbe86b8316a)" style="fill: none; stroke: #d9dce3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_18">
       <g>
-       <use xlink:href="#mc029a31f29" x="35.605703" y="177.750828" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mc35d6214e9" x="35.605703" y="177.750828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_10">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end" x="28.605703" y="181.549656" transform="rotate(-0 28.605703 181.549656)">2</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end; fill: #5b6170" x="28.605703" y="181.549656" transform="rotate(-0 28.605703 181.549656)">2</text>
      </g>
     </g>
     <g id="ytick_3">
      <g id="line2d_19">
       <path d="M 35.605703 149.238828 
 L 381.565703 149.238828 
-" clip-path="url(#pc77c283c45)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#pbe86b8316a)" style="fill: none; stroke: #d9dce3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_20">
       <g>
-       <use xlink:href="#mc029a31f29" x="35.605703" y="149.238828" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mc35d6214e9" x="35.605703" y="149.238828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_11">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end" x="28.605703" y="153.037656" transform="rotate(-0 28.605703 153.037656)">4</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end; fill: #5b6170" x="28.605703" y="153.037656" transform="rotate(-0 28.605703 153.037656)">4</text>
      </g>
     </g>
     <g id="ytick_4">
      <g id="line2d_21">
       <path d="M 35.605703 120.726828 
 L 381.565703 120.726828 
-" clip-path="url(#pc77c283c45)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#pbe86b8316a)" style="fill: none; stroke: #d9dce3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_22">
       <g>
-       <use xlink:href="#mc029a31f29" x="35.605703" y="120.726828" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mc35d6214e9" x="35.605703" y="120.726828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_12">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end" x="28.605703" y="124.525656" transform="rotate(-0 28.605703 124.525656)">6</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end; fill: #5b6170" x="28.605703" y="124.525656" transform="rotate(-0 28.605703 124.525656)">6</text>
      </g>
     </g>
     <g id="ytick_5">
      <g id="line2d_23">
       <path d="M 35.605703 92.214828 
 L 381.565703 92.214828 
-" clip-path="url(#pc77c283c45)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#pbe86b8316a)" style="fill: none; stroke: #d9dce3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_24">
       <g>
-       <use xlink:href="#mc029a31f29" x="35.605703" y="92.214828" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mc35d6214e9" x="35.605703" y="92.214828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_13">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end" x="28.605703" y="96.013656" transform="rotate(-0 28.605703 96.013656)">8</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end; fill: #5b6170" x="28.605703" y="96.013656" transform="rotate(-0 28.605703 96.013656)">8</text>
      </g>
     </g>
     <g id="ytick_6">
      <g id="line2d_25">
       <path d="M 35.605703 63.702828 
 L 381.565703 63.702828 
-" clip-path="url(#pc77c283c45)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#pbe86b8316a)" style="fill: none; stroke: #d9dce3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_26">
       <g>
-       <use xlink:href="#mc029a31f29" x="35.605703" y="63.702828" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mc35d6214e9" x="35.605703" y="63.702828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_14">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end" x="28.605703" y="67.501656" transform="rotate(-0 28.605703 67.501656)">10</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end; fill: #5b6170" x="28.605703" y="67.501656" transform="rotate(-0 28.605703 67.501656)">10</text>
      </g>
     </g>
     <g id="ytick_7">
      <g id="line2d_27">
       <path d="M 35.605703 35.190828 
 L 381.565703 35.190828 
-" clip-path="url(#pc77c283c45)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#pbe86b8316a)" style="fill: none; stroke: #d9dce3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_28">
       <g>
-       <use xlink:href="#mc029a31f29" x="35.605703" y="35.190828" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mc35d6214e9" x="35.605703" y="35.190828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_15">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end" x="28.605703" y="38.989656" transform="rotate(-0 28.605703 38.989656)">12</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end; fill: #5b6170" x="28.605703" y="38.989656" transform="rotate(-0 28.605703 38.989656)">12</text>
      </g>
     </g>
     <g id="ytick_8">
      <g id="line2d_29">
       <path d="M 35.605703 6.678828 
 L 381.565703 6.678828 
-" clip-path="url(#pc77c283c45)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.6; stroke-linecap: square"/>
+" clip-path="url(#pbe86b8316a)" style="fill: none; stroke: #d9dce3; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_30">
       <g>
-       <use xlink:href="#mc029a31f29" x="35.605703" y="6.678828" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#mc35d6214e9" x="35.605703" y="6.678828" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_16">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end" x="28.605703" y="10.477656" transform="rotate(-0 28.605703 10.477656)">14</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: end; fill: #5b6170" x="28.605703" y="10.477656" transform="rotate(-0 28.605703 10.477656)">14</text>
      </g>
     </g>
     <g id="text_17">
-     <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle" x="9.718594" y="106.470828" transform="rotate(-90 9.718594 106.470828)">pH of the flask</text>
+     <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="9.718594" y="106.470828" transform="rotate(-90 9.718594 106.470828)">pH of the flask</text>
     </g>
    </g>
    <g id="patch_3">
@@ -290,7 +290,7 @@ L 381.565703 89.363628
 L 381.565703 63.702828 
 L 35.605703 63.702828 
 z
-" clip-path="url(#pc77c283c45)" style="fill: #fff199"/>
+" clip-path="url(#pbe86b8316a)" style="fill: #ee7fac; opacity: 0.18"/>
    </g>
    <g id="line2d_31">
     <path d="M 35.605703 195.506857 
@@ -347,47 +347,47 @@ L 354.350183 25.520159
 L 378.221423 24.598372 
 L 381.565703 24.484586 
 L 381.565703 24.484586 
-" clip-path="url(#pc77c283c45)" style="fill: none; stroke: #000000; stroke-width: 1.6; stroke-linecap: square"/>
+" clip-path="url(#pbe86b8316a)" style="fill: none; stroke: #257de0; stroke-width: 2; stroke-linecap: square"/>
    </g>
    <g id="line2d_32">
     <path d="M 238.568903 206.262828 
 L 238.568903 6.678828 
-" clip-path="url(#pc77c283c45)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #4d4d4d"/>
+" clip-path="url(#pbe86b8316a)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #5b6170"/>
    </g>
    <g id="patch_4">
     <path d="M 35.605703 206.262828 
 L 35.605703 6.678828 
-" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+" style="fill: none; stroke: #5b6170; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="patch_5">
     <path d="M 35.605703 206.262828 
 L 381.565703 206.262828 
-" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+" style="fill: none; stroke: #5b6170; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_18">
-    <text style="font-size: 8px; font-family: 'New Computer Modern'" transform="translate(305.344453 69.140728)">phenolphthalein</text>
-    <text style="font-size: 8px; font-family: 'New Computer Modern'" transform="translate(317.485078 78.740728)">turns pink</text>
-    <text style="font-size: 8px; font-family: 'New Computer Modern'" transform="translate(314.428203 88.340728)">(pH 8.2–10)</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #b3477a" transform="translate(305.344453 69.140728)">phenolphthalein</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #b3477a" transform="translate(317.485078 78.740728)">turns pink</text>
+    <text style="font-size: 8px; font-family: 'New Computer Modern'; fill: #b3477a" transform="translate(314.428203 88.340728)">(pH 8.2–10)</text>
    </g>
    <g id="patch_6">
     <path d="M 281.89601 128.612032 
 Q 261.122323 117.996174 240.348636 107.380315 
-" style="fill: none; stroke: #4d4d4d; stroke-width: 0.8; stroke-linecap: round"/>
+" style="fill: none; stroke: #5b6170; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="text_19">
-    <text style="font-size: 8.6px; font-family: 'New Computer Modern'" transform="translate(269.128703 138.917148)">equivalence point</text>
-    <text style="font-size: 8.6px; font-family: 'New Computer Modern'" transform="translate(269.128703 149.238828)">35.2 mL, pH = 7</text>
+    <text style="font-size: 8.6px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(269.128703 138.917148)">equivalence point</text>
+    <text style="font-size: 8.6px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(269.128703 149.238828)">35.2 mL, pH = 7</text>
    </g>
    <g id="text_20">
-    <text style="font-size: 8.3px; font-family: 'New Computer Modern'; fill: #4d4d4d" transform="translate(64.435703 168.147469)">lots of HCl left,</text>
-    <text style="font-size: 8.3px; font-family: 'New Computer Modern'; fill: #4d4d4d" transform="translate(64.435703 177.750828)">pH stays low</text>
+    <text style="font-size: 8.3px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(64.435703 168.147469)">lots of HCl left,</text>
+    <text style="font-size: 8.3px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(64.435703 177.750828)">pH stays low</text>
    </g>
    <g id="text_21">
-    <text style="font-size: 8.3px; font-family: 'New Computer Modern'; text-anchor: start; fill: #4d4d4d" x="272.011703" y="50.872428" transform="rotate(-0 272.011703 50.872428)">extra NaOH, pH high</text>
+    <text style="font-size: 8.3px; font-family: 'New Computer Modern'; text-anchor: start; fill: #5b6170" x="272.011703" y="50.872428" transform="rotate(-0 272.011703 50.872428)">extra NaOH, pH high</text>
    </g>
    <g id="line2d_33">
     <defs>
-     <path id="mbada074e98" d="M 0 3.5 
+     <path id="m2a463f97c0" d="M 0 3.5 
 C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
 C 3.131218 1.81853 3.5 0.928211 3.5 0 
 C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
@@ -397,16 +397,16 @@ C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0
 C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
 C -1.81853 3.131218 -0.928211 3.5 0 3.5 
 z
-" style="stroke: #000000"/>
+" style="stroke: #ffffff; stroke-width: 1.5"/>
     </defs>
-    <g clip-path="url(#pc77c283c45)">
-     <use xlink:href="#mbada074e98" x="238.568903" y="106.470828" style="fill: #fff199; stroke: #000000"/>
+    <g clip-path="url(#pbe86b8316a)">
+     <use xlink:href="#m2a463f97c0" x="238.568903" y="106.470828" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
     </g>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pc77c283c45">
+  <clipPath id="pbe86b8316a">
    <rect x="35.605703" y="6.678828" width="345.96" height="199.584"/>
   </clipPath>
  </defs>

@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-15T07:25:44.603030</dc:date>
+    <dc:date>2026-12-15T07:31:45.725663</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -44,112 +44,112 @@ z
      <g id="line2d_1">
       <path d="M 84.869297 113.76 
 L 84.869297 2.88 
-" clip-path="url(#pb071337b1a)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.7; stroke-linecap: square"/>
+" clip-path="url(#pbcb68b499d)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_2">
       <defs>
-       <path id="m127c0bab30" d="M 0 0 
+       <path id="m7ff5daf0ce" d="M 0 0 
 L 0 3.5 
-" style="stroke: #000000; stroke-width: 0.8"/>
+" style="stroke: #5b6170; stroke-width: 0.8"/>
       </defs>
       <g>
-       <use xlink:href="#m127c0bab30" x="84.869297" y="113.76" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m7ff5daf0ce" x="84.869297" y="113.76" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_1">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle" x="84.869297" y="128.357656" transform="rotate(-0 84.869297 128.357656)">0</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="84.869297" y="128.357656" transform="rotate(-0 84.869297 128.357656)">0</text>
      </g>
     </g>
     <g id="xtick_2">
      <g id="line2d_3">
       <path d="M 146.647868 113.76 
 L 146.647868 2.88 
-" clip-path="url(#pb071337b1a)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.7; stroke-linecap: square"/>
+" clip-path="url(#pbcb68b499d)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_4">
       <g>
-       <use xlink:href="#m127c0bab30" x="146.647868" y="113.76" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m7ff5daf0ce" x="146.647868" y="113.76" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle" x="146.647868" y="128.357656" transform="rotate(-0 146.647868 128.357656)">1</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="146.647868" y="128.357656" transform="rotate(-0 146.647868 128.357656)">1</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_5">
       <path d="M 208.42644 113.76 
 L 208.42644 2.88 
-" clip-path="url(#pb071337b1a)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.7; stroke-linecap: square"/>
+" clip-path="url(#pbcb68b499d)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_6">
       <g>
-       <use xlink:href="#m127c0bab30" x="208.42644" y="113.76" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m7ff5daf0ce" x="208.42644" y="113.76" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle" x="208.42644" y="128.357656" transform="rotate(-0 208.42644 128.357656)">2</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="208.42644" y="128.357656" transform="rotate(-0 208.42644 128.357656)">2</text>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_7">
       <path d="M 270.205011 113.76 
 L 270.205011 2.88 
-" clip-path="url(#pb071337b1a)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.7; stroke-linecap: square"/>
+" clip-path="url(#pbcb68b499d)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_8">
       <g>
-       <use xlink:href="#m127c0bab30" x="270.205011" y="113.76" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m7ff5daf0ce" x="270.205011" y="113.76" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle" x="270.205011" y="128.357656" transform="rotate(-0 270.205011 128.357656)">3</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="270.205011" y="128.357656" transform="rotate(-0 270.205011 128.357656)">3</text>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_9">
       <path d="M 331.983583 113.76 
 L 331.983583 2.88 
-" clip-path="url(#pb071337b1a)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.7; stroke-linecap: square"/>
+" clip-path="url(#pbcb68b499d)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_10">
       <g>
-       <use xlink:href="#m127c0bab30" x="331.983583" y="113.76" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m7ff5daf0ce" x="331.983583" y="113.76" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle" x="331.983583" y="128.357656" transform="rotate(-0 331.983583 128.357656)">4</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="331.983583" y="128.357656" transform="rotate(-0 331.983583 128.357656)">4</text>
      </g>
     </g>
     <g id="xtick_6">
      <g id="line2d_11">
       <path d="M 393.762154 113.76 
 L 393.762154 2.88 
-" clip-path="url(#pb071337b1a)" style="fill: none; stroke: #d4d4d4; stroke-width: 0.7; stroke-linecap: square"/>
+" clip-path="url(#pbcb68b499d)" style="fill: none; stroke: #d9dce3; stroke-width: 0.7; stroke-linecap: square"/>
      </g>
      <g id="line2d_12">
       <g>
-       <use xlink:href="#m127c0bab30" x="393.762154" y="113.76" style="stroke: #000000; stroke-width: 0.8"/>
+       <use xlink:href="#m7ff5daf0ce" x="393.762154" y="113.76" style="fill: #5b6170; stroke: #5b6170; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_6">
-      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle" x="393.762154" y="128.357656" transform="rotate(-0 393.762154 128.357656)">5</text>
+      <text style="font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="393.762154" y="128.357656" transform="rotate(-0 393.762154 128.357656)">5</text>
      </g>
     </g>
     <g id="text_7">
-     <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle" x="257.849297" y="141.598594" transform="rotate(-0 257.849297 141.598594)">grams of BaF<tspan baseline-shift="-0.25em" font-size="72%">2</tspan></text>
+     <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="257.849297" y="141.598594" transform="rotate(-0 257.849297 141.598594)">grams of BaF<tspan baseline-shift="-0.25em" font-size="72%">2</tspan></text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
     <g id="ytick_1">
      <g id="line2d_13"/>
      <g id="text_8">
-      <text style="font-size: 9.5px; font-family: 'New Computer Modern'; text-anchor: end" x="81.369297" y="27.170637" transform="rotate(-0 81.369297 27.170637)">theoretical yield</text>
+      <text style="font-size: 9.5px; font-family: 'New Computer Modern'; text-anchor: end; fill: #5b6170" x="81.369297" y="27.170637" transform="rotate(-0 81.369297 27.170637)">theoretical yield</text>
      </g>
     </g>
     <g id="ytick_2">
      <g id="line2d_14"/>
      <g id="text_9">
-      <text style="font-size: 9.5px; font-family: 'New Computer Modern'; text-anchor: end" x="81.369297" y="96.687879" transform="rotate(-0 81.369297 96.687879)">actual yield</text>
+      <text style="font-size: 9.5px; font-family: 'New Computer Modern'; text-anchor: end; fill: #5b6170" x="81.369297" y="96.687879" transform="rotate(-0 81.369297 96.687879)">actual yield</text>
      </g>
     </g>
    </g>
@@ -159,7 +159,7 @@ L 317.774511 39.202759
 L 317.774511 7.92 
 L 84.869297 7.92 
 z
-" clip-path="url(#pb071337b1a)" style="fill: #ffffff; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pbcb68b499d)" style="fill: #c9cdd6; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 84.869297 108.72 
@@ -167,23 +167,23 @@ L 277.61844 108.72
 L 277.61844 77.437241 
 L 84.869297 77.437241 
 z
-" clip-path="url(#pb071337b1a)" style="fill: #fff199; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#pbcb68b499d)" style="fill: #008a17; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 84.869297 113.76 
 L 430.829297 113.76 
-" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+" style="fill: none; stroke: #5b6170; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_10">
-    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: start" x="321.481225" y="25.899621" transform="rotate(-0 321.481225 25.899621)">3.77 g (calculated)</text>
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="321.481225" y="25.899621" transform="rotate(-0 321.481225 25.899621)">3.77 g (calculated)</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: start" x="281.325154" y="95.416863" transform="rotate(-0 281.325154 95.416863)">3.12 g (weighed in lab)</text>
+    <text style="font-size: 9px; font-family: 'New Computer Modern'; text-anchor: start; fill: #1f2430" x="281.325154" y="95.416863" transform="rotate(-0 281.325154 95.416863)">3.12 g (weighed in lab)</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pb071337b1a">
+  <clipPath id="pbcb68b499d">
    <rect x="84.869297" y="2.88" width="345.96" height="110.88"/>
   </clipPath>
  </defs>

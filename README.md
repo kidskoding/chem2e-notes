@@ -4,7 +4,7 @@ General chemistry notes via the OpenStax Chemistry 2e textbook, written in Typst
 
 ## Layout
 
-- `template.typ`: the book's look, the same plain setup as my CS 225 notes (US letter, 1 inch margins, New Computer Modern 11pt, numbered headings, bold "Figure 4.1:" captions, bold figure references). It also has the chemistry helpers: `ce()` for formulas, `x()` for struck-out units, `rxn()` for a centered equation and `ans()` for a boxed answer
+- `template.typ`: the book's look, the same plain setup as my CS 225 notes (US letter, 1 inch margins, New Computer Modern 11pt, numbered headings, bold "Figure 4.1:" captions, tables numbered on their own as "Table 4.1:" with the caption on top, bold blue references to both). It keeps the figures' colors in the text too: green boxed answers, red strike-through on cancelled units and soft blue table headers. It also has the chemistry helpers: `ce()` for formulas, `x()` for struck-out units, `rxn()` for a centered equation and `ans()` for a boxed answer
 - `chem2e.typ`: the master book. It builds `chem2e.pdf` with a title page, a table of contents and every chapter in order
 - `chapters/chNN/`: one folder per chapter with the Typst source, its figures and the compiled PDF
 
@@ -37,7 +37,7 @@ typst compile --root . chem2e.typ
 typst compile --root . chapters/ch04/ch04.typ
 ```
 
-Figures are drawn with matplotlib (`python3 chapters/ch04/figures/make_figures.py`, or `just figures 4`) and saved as SVG. They use black lines, the book's serif font and yellow to highlight the part that matters, so they match the rest of the page.
+Figures are drawn with matplotlib (`python3 chapters/ch04/figures/make_figures.py`, or `just figures 4`) and saved as SVG. Text in them is set in the book's serif font, and they keep color (CPK-style atoms, colored ions and arrows) so the parts are easy to tell apart.
 
 ## Source
 

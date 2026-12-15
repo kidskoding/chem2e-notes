@@ -41,7 +41,7 @@ Notice in @fig4-methane how one #ce("CH4") and two #ce("O2") on the left give on
 These are the steps I use to balance an equation:
 
 + Write the correct formulas for every reactant and product, and don't touch them again
-+ Count the atoms of each element on both sides. A table like the one in @fig4-ethane-tally makes this easy
++ Count the atoms of each element on both sides. A table like @tab4-ethane-tally makes this easy
 + Change the coefficients one element at a time. Save elements that show up by themselves (like #ce("O2")) for last
 + If you end up with a fraction, multiply *everything* by the denominator so all the coefficients are whole numbers
 + Recount everything at the end to check
@@ -57,7 +57,7 @@ These are the steps I use to balance an equation:
 + Oxygen last. The right side now has (2 × 2) + (3 × 1) = 7 O atoms, so we need 7/2 #ce("O2") on the left
 + A fraction isn't allowed in the final answer, so multiply every coefficient by 2:
   #rxn("2C2H6(g) + 7O2(g) -> 4CO2(g) + 6H2O(g)")
-+ Recount using @fig4-ethane-tally. C is 4 = 4, H is 12 = 12 and O is 14 = 14, so the equation is #ans[balanced]
++ Recount using @tab4-ethane-tally. C is 4 = 4, H is 12 = 12 and O is 14 = 14, so the equation is #ans[balanced]
 
 #figure(
   table(
@@ -68,9 +68,8 @@ These are the steps I use to balance an equation:
     [H], [2 × 6 = 12], [6 × 2 = 12], [yes],
     [O], [7 × 2 = 14], [(4 × 2) + (6 × 1) = 14], [yes],
   ),
-  kind: image,
   caption: [Atom tally for #ce("2C2H6 + 7O2 -> 4CO2 + 6H2O"). Every row has to match for the equation to be balanced],
-) <fig4-ethane-tally>
+) <tab4-ethane-tally>
 
 Let's look at one more: magnesium burning in air. Magnesium reacts with oxygen *molecules* (#ce("O2")), not with loose O atoms, because oxygen is diatomic:
 
@@ -148,25 +147,24 @@ There are a ton of reactions out there, so it helps to sort them. This chapter u
 
 So why does a precipitate form at all? When an ionic compound dissolves, water molecules surround each ion and pull it away from the crystal. Some ion pairs (like #ce("Ag^+") and #ce("Cl^-")) attract each other so strongly that water can't keep them apart. The second they meet in solution, they stick together and fall out as a solid. That's exactly what happened in @fig4-ionic.
 
-To predict if a precipitate forms, we need the solubility rules in @fig4-solubility. Watch out for the chlorides, bromides and iodides. They're soluble *except* with #ce("Ag^+"), #ce("Hg2^2+") and #ce("Pb^2+"). Also remember that every nitrate is soluble!
+To predict if a precipitate forms, we need the solubility rules in @tab4-solubility. Watch out for the chlorides, bromides and iodides. They're soluble *except* with #ce("Ag^+"), #ce("Hg2^2+") and #ce("Pb^2+"). Also remember that every nitrate is soluble!
 
 #figure(
   table(
     columns: (1.2fr, 1fr),
     align: (left, left),
-    table.cell(colspan: 2)[*Soluble compounds contain*],
+    table.cell(colspan: 2, fill: accent-soft)[*Soluble compounds contain*],
     [Group 1 ions (#ce("Li^+"), #ce("Na^+"), #ce("K^+"), ...) and #ce("NH4^+")], [no exceptions],
     [nitrate #ce("NO3^-"), acetate #ce("CH3COO^-"), hydrogen carbonate #ce("HCO3^-"), chlorate #ce("ClO3^-")], [no exceptions],
     [chloride #ce("Cl^-"), bromide #ce("Br^-"), iodide #ce("I^-")], [except with #ce("Ag^+"), #ce("Hg2^2+"), #ce("Pb^2+")],
     [fluoride #ce("F^-")], [except with Group 2 ions, #ce("Pb^2+"), #ce("Fe^3+")],
     [sulfate #ce("SO4^2-")], [except with #ce("Ag^+"), #ce("Ba^2+"), #ce("Ca^2+"), #ce("Hg2^2+"), #ce("Pb^2+"), #ce("Sr^2+")],
-    table.cell(colspan: 2)[*Insoluble compounds contain*],
+    table.cell(colspan: 2, fill: warn-soft)[*Insoluble compounds contain*],
     [carbonate #ce("CO3^2-"), chromate #ce("CrO4^2-"), phosphate #ce("PO4^3-"), sulfide #ce("S^2-")], [except with Group 1 ions and #ce("NH4^+")],
     [hydroxide #ce("OH^-")], [except with Group 1 ions and #ce("Ba^2+")],
   ),
-  kind: image,
   caption: [Solubility rules for ionic compounds in water (from Chemistry 2e). Soluble ones stay as ions in solution, and insoluble ones come out as a precipitate],
-) <fig4-solubility>
+) <tab4-solubility>
 
 For a "does it precipitate?" problem, follow the steps in @fig4-precip-flow: swap the partners, then check both new compounds against the table.
 
@@ -177,7 +175,7 @@ For a "does it precipitate?" problem, follow the steps in @fig4-precip-flow: swa
 *Solution*
 
 + Swap partners. #ce("Pb^2+") with #ce("I^-") gives #ce("PbI2"), and #ce("K^+") with #ce("NO3^-") gives #ce("KNO3")
-+ Check the table in @fig4-solubility. #ce("KNO3") is soluble (Group 1 and nitrate). #ce("PbI2") is an iodide with #ce("Pb^2+"), which is one of the exceptions, so it's insoluble
++ Check @tab4-solubility. #ce("KNO3") is soluble (Group 1 and nitrate). #ce("PbI2") is an iodide with #ce("Pb^2+"), which is one of the exceptions, so it's insoluble
 + The molecular equation is #ce("Pb(NO3)2(aq) + 2KI(aq) -> PbI2(s) + 2KNO3(aq)")
 + #ce("K^+") and #ce("NO3^-") are spectators, so the net ionic equation is
   #align(center, ans(ce("Pb^2+(aq) + 2I^-(aq) -> PbI2(s)")))
@@ -294,7 +292,7 @@ For example, to turn #ce("Co^3+") into #ce("Co^2+"), it has to *gain* one electr
 
 A half-reaction is balanced when both the atoms *and* the total charge are the same on both sides. Here it's +3 − 1 = +2 on the left and +2 on the right. The charge doesn't have to be zero, it just has to match!
 
-The full method is laid out step by step in @fig4-halfrxn.
+The full method is laid out step by step in @tab4-halfrxn.
 
 #figure(
   table(
@@ -310,11 +308,10 @@ The full method is laid out step by step in @fig4-halfrxn.
     [7], [Add the half-reactions together and cancel the electrons],
     [8], [Cancel anything else that shows up on both sides (#ce("H2O"), #ce("H^+"))],
     [9], [Check atoms and charge one more time],
-    [basic], [After step 8, add #ce("OH^-") to *both* sides, one for every #ce("H^+"). Combine #ce("H^+ + OH^-") into #ce("H2O") and cancel the extra water],
+    table.cell(fill: warn-soft)[basic], table.cell(fill: warn-soft)[After step 8, add #ce("OH^-") to *both* sides, one for every #ce("H^+"). Combine #ce("H^+ + OH^-") into #ce("H2O") and cancel the extra water],
   ),
-  kind: image,
   caption: [The half-reaction method for balancing redox equations in acidic solution, with the extra step for basic solution],
-) <fig4-halfrxn>
+) <tab4-halfrxn>
 
 *Ex.* Balance in acidic solution:
 
@@ -532,7 +529,7 @@ In *gravimetric analysis*, the substance you're measuring gets turned into a pre
 
 The steps are shown in @fig4-grav. The only numbers come from the two weighings, and the balanced equation connects them.
 
-Two things make this work. First, the precipitate has to be really insoluble, so basically none of it stays dissolved (#ce("BaSO4") is one of the sulfate exceptions in @fig4-solubility). Second, we add the other reactant in *excess*. That makes sure the substance we're measuring is the limiting reactant, so every bit of it ends up in the solid we weigh.
+Two things make this work. First, the precipitate has to be really insoluble, so basically none of it stays dissolved (#ce("BaSO4") is one of the sulfate exceptions in @tab4-solubility). Second, we add the other reactant in *excess*. That makes sure the substance we're measuring is the limiting reactant, so every bit of it ends up in the solid we weigh.
 
 #fig("figures/gravimetric.svg", [Steps in a gravimetric analysis for the magnesium sulfate example below], width: 95%) <fig4-grav>
 
@@ -589,6 +586,6 @@ The things to *MEMORIZE!!!*
 - *Diatomics* - #ce("H2"), #ce("N2"), #ce("O2"), #ce("F2"), #ce("Cl2"), #ce("Br2"), #ce("I2")
 - *Strong acids* - HCl, HBr, HI, #ce("HNO3"), #ce("HClO4"), #ce("H2SO4")
 - *Strong bases* - Group 1 hydroxides, #ce("Ca(OH)2"), #ce("Sr(OH)2"), #ce("Ba(OH)2")
-- *Always soluble* - Group 1, #ce("NH4^+"), nitrates and acetates (@fig4-solubility has the rest)
+- *Always soluble* - Group 1, #ce("NH4^+"), nitrates and acetates (@tab4-solubility has the rest)
 - *Oxidation numbers* - an element is 0, F is −1, O is usually −2, H is +1 (−1 with metals), and everything adds up to the charge
 - *OIL RIG* - oxidation is loss, reduction is gain

@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-15T07:25:44.120577</dc:date>
+    <dc:date>2026-12-15T07:31:45.216169</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -41,12 +41,12 @@ Q 122.510871 10.45944 122.510871 13.59576
 L 122.510871 33.98184 
 Q 122.510871 37.11816 125.647191 37.11816 
 z
-" clip-path="url(#p7bc2749407)" style="fill: #fff199; stroke: #000000; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#pa47cdabee4)" style="fill: #1f2430; stroke: #1f2430; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 205.100631 36.8568 
 Q 138.453831 46.6578 71.807031 56.4588 
-" clip-path="url(#p7bc2749407)" style="fill: none; stroke: #4d4d4d; stroke-width: 1.1; stroke-linecap: round"/>
+" clip-path="url(#pa47cdabee4)" style="fill: none; stroke: #5b6170; stroke-width: 1.1; stroke-linecap: round"/>
    </g>
    <g id="patch_4">
     <path d="M 17.182791 80.89596 
@@ -59,12 +59,12 @@ Q 14.046471 55.54404 14.046471 58.68036
 L 14.046471 77.75964 
 Q 14.046471 80.89596 17.182791 80.89596 
 z
-" clip-path="url(#p7bc2749407)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#pa47cdabee4)" style="fill: #fdeee5; stroke: #f47230; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 205.100631 36.8568 
 Q 205.100631 46.6578 205.100631 56.4588 
-" clip-path="url(#p7bc2749407)" style="fill: none; stroke: #4d4d4d; stroke-width: 1.1; stroke-linecap: round"/>
+" clip-path="url(#pa47cdabee4)" style="fill: none; stroke: #5b6170; stroke-width: 1.1; stroke-linecap: round"/>
    </g>
    <g id="patch_6">
     <path d="M 150.476391 80.89596 
@@ -77,12 +77,12 @@ Q 147.340071 55.54404 147.340071 58.68036
 L 147.340071 77.75964 
 Q 147.340071 80.89596 150.476391 80.89596 
 z
-" clip-path="url(#p7bc2749407)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#pa47cdabee4)" style="fill: #e3f6f1; stroke: #00b894; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 205.100631 36.8568 
 Q 271.747431 46.6578 338.394231 56.4588 
-" clip-path="url(#p7bc2749407)" style="fill: none; stroke: #4d4d4d; stroke-width: 1.1; stroke-linecap: round"/>
+" clip-path="url(#pa47cdabee4)" style="fill: none; stroke: #5b6170; stroke-width: 1.1; stroke-linecap: round"/>
    </g>
    <g id="patch_8">
     <path d="M 283.769991 80.89596 
@@ -95,57 +95,57 @@ Q 280.633671 55.54404 280.633671 58.68036
 L 280.633671 77.75964 
 Q 280.633671 80.89596 283.769991 80.89596 
 z
-" clip-path="url(#p7bc2749407)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.1; stroke-linejoin: miter"/>
+" clip-path="url(#pa47cdabee4)" style="fill: #eeeafc; stroke: #6a4ce2; stroke-width: 1.1; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle" x="205.100631" y="27.516925" transform="rotate(-0 205.100631 27.516925)">Chemical reactions in Ch. 4</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #ffffff" x="205.100631" y="27.516925" transform="rotate(-0 205.100631 27.516925)">Chemical reactions in Ch. 4</text>
    </g>
    <g id="text_2">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle" x="71.807031" y="70.979375" transform="rotate(-0 71.807031 70.979375)">Precipitation</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="71.807031" y="70.979375" transform="rotate(-0 71.807031 70.979375)">Precipitation</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 8.8px; font-family: 'New Computer Modern'" transform="translate(23.029594 93.22355)">two solutions mix and</text>
-    <text style="font-size: 8.8px; font-family: 'New Computer Modern'" transform="translate(18.588344 104.66355)">an insoluble solid forms</text>
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(23.029594 93.22355)">two solutions mix and</text>
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(18.588344 104.66355)">an insoluble solid forms</text>
    </g>
    <g id="text_4">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle" x="71.807031" y="126.750642" transform="rotate(-0 71.807031 126.750642)">Ag<tspan baseline-shift="0.4em" font-size="72%">+</tspan> + Cl<tspan baseline-shift="0.4em" font-size="72%">−</tspan> → AgCl(s)</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #f47230" x="71.807031" y="126.750642" transform="rotate(-0 71.807031 126.750642)">Ag<tspan baseline-shift="0.4em" font-size="72%">+</tspan> + Cl<tspan baseline-shift="0.4em" font-size="72%">−</tspan> → AgCl(s)</text>
    </g>
    <g id="text_5">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle" x="205.100631" y="71.948125" transform="rotate(-0 205.100631 71.948125)">Acid–base</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="205.100631" y="71.948125" transform="rotate(-0 205.100631 71.948125)">Acid–base</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 8.8px; font-family: 'New Computer Modern'" transform="translate(156.277819 93.22355)">an H<tspan baseline-shift="0.4em" font-size="72%">+</tspan> ion moves from</text>
-    <text style="font-size: 8.8px; font-family: 'New Computer Modern'" transform="translate(161.063506 104.66355)">the acid to the base</text>
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(156.277819 93.22355)">an H<tspan baseline-shift="0.4em" font-size="72%">+</tspan> ion moves from</text>
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(161.063506 104.66355)">the acid to the base</text>
    </g>
    <g id="text_7">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle" x="205.100631" y="126.750291" transform="rotate(-0 205.100631 126.750291)">H<tspan baseline-shift="-0.25em" font-size="72%">3</tspan>O<tspan baseline-shift="0.4em" font-size="72%">+</tspan> + OH<tspan baseline-shift="0.4em" font-size="72%">−</tspan> → 2H<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>O</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #00b894" x="205.100631" y="126.750291" transform="rotate(-0 205.100631 126.750291)">H<tspan baseline-shift="-0.25em" font-size="72%">3</tspan>O<tspan baseline-shift="0.4em" font-size="72%">+</tspan> + OH<tspan baseline-shift="0.4em" font-size="72%">−</tspan> → 2H<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>O</text>
    </g>
    <g id="text_8">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle" x="338.394231" y="71.948125" transform="rotate(-0 338.394231 71.948125)">Oxidation–reduction</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="338.394231" y="71.948125" transform="rotate(-0 338.394231 71.948125)">Oxidation–reduction</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 8.8px; font-family: 'New Computer Modern'" transform="translate(296.689106 92.686612)">electrons move, so</text>
-    <text style="font-size: 8.8px; font-family: 'New Computer Modern'" transform="translate(279.163356 103.748487)">oxidation numbers change</text>
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(296.689106 92.686612)">electrons move, so</text>
+    <text style="font-size: 8.8px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(279.163356 103.748487)">oxidation numbers change</text>
    </g>
    <g id="text_10">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle" x="338.394231" y="126.750291" transform="rotate(-0 338.394231 126.750291)">Zn + Cu<tspan baseline-shift="0.4em" font-size="72%">2+</tspan> → Zn<tspan baseline-shift="0.4em" font-size="72%">2+</tspan> + Cu</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #6a4ce2" x="338.394231" y="126.750291" transform="rotate(-0 338.394231 126.750291)">Zn + Cu<tspan baseline-shift="0.4em" font-size="72%">2+</tspan> → Zn<tspan baseline-shift="0.4em" font-size="72%">2+</tspan> + Cu</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #4d4d4d" transform="translate(173.550358 148.192306)">neutralization:</text>
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #4d4d4d" transform="translate(147.158522 159.242306)">acid + base → salt + water</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(173.550358 148.192306)">neutralization:</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(147.158522 159.242306)">acid + base → salt + water</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #4d4d4d" transform="translate(284.739973 148.192306)">includes combustion and</text>
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #4d4d4d" transform="translate(295.409466 158.358439)">single displacement</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(284.739973 148.192306)">includes combustion and</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(295.409466 158.358439)">single displacement</text>
    </g>
    <g id="text_13">
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #4d4d4d" transform="translate(2.88 147.368869)">also called double displacement</text>
-    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #4d4d4d" transform="translate(42.397031 159.242306)">or metathesis</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(2.88 147.368869)">also called double displacement</text>
+    <text style="font-size: 8.5px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(42.397031 159.242306)">or metathesis</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p7bc2749407">
+  <clipPath id="pa47cdabee4">
    <rect x="9.080631" y="2.88" width="392.04" height="182.952"/>
   </clipPath>
  </defs>

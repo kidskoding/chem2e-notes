@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-15T07:25:44.889795</dc:date>
+    <dc:date>2026-12-15T07:31:46.039611</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -41,7 +41,7 @@ Q 59.6565 69.9795 59.6565 77.72175
 L 59.6565 98.36775 
 Q 59.6565 106.11 67.39875 106.11 
 z
-" clip-path="url(#pb23ffd36f6)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.3; stroke-linejoin: miter"/>
+" clip-path="url(#p568f2f3cc5)" style="fill: #fde3d6; stroke: #f47230; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 103.52925 97.077375 
@@ -49,7 +49,7 @@ L 139.65975 97.077375
 L 139.65975 88.04475 
 L 103.52925 88.04475 
 z
-" clip-path="url(#pb23ffd36f6)" style="fill: #fff199; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter"/>
+" clip-path="url(#p568f2f3cc5)" style="fill: #c9cdd6; stroke: #1f2430; stroke-width: 0.8; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 214.5015 111.2715 
@@ -57,7 +57,7 @@ L 271.278 111.2715
 L 271.278 64.818 
 L 214.5015 64.818 
 z
-" clip-path="url(#pb23ffd36f6)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.3; stroke-linejoin: miter"/>
+" clip-path="url(#p568f2f3cc5)" style="fill: #e6f0fb; stroke: #257de0; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 297.0855 111.2715 
@@ -65,72 +65,72 @@ L 353.862 111.2715
 L 353.862 64.818 
 L 297.0855 64.818 
 z
-" clip-path="url(#pb23ffd36f6)" style="fill: #ffffff; stroke: #000000; stroke-width: 1.3; stroke-linejoin: miter"/>
+" clip-path="url(#p568f2f3cc5)" style="fill: #eef7ee; stroke: #008a17; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 8.0415 88.04475 
 Q 33.203813 88.04475 56.353664 88.04475 
-" clip-path="url(#pb23ffd36f6)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: round"/>
+" clip-path="url(#p568f2f3cc5)" style="fill: none; stroke: #257de0; stroke-width: 1.8; stroke-linecap: round"/>
     <path d="M 51.553664 85.64475 
 L 56.353664 88.04475 
 L 51.553664 90.44475 
 z
-" clip-path="url(#pb23ffd36f6)" style="stroke: #000000; stroke-width: 1.8; stroke-linecap: round"/>
+" clip-path="url(#p568f2f3cc5)" style="fill: #257de0; stroke: #257de0; stroke-width: 1.8; stroke-linecap: round"/>
    </g>
    <g id="line2d_1">
     <path d="M 188.694 88.04475 
 L 214.5015 88.04475 
-" clip-path="url(#pb23ffd36f6)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+" clip-path="url(#p568f2f3cc5)" style="fill: none; stroke: #1f2430; stroke-width: 1.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
     <path d="M 271.278 88.04475 
 L 297.0855 88.04475 
-" clip-path="url(#pb23ffd36f6)" style="fill: none; stroke: #000000; stroke-width: 1.8; stroke-linecap: square"/>
+" clip-path="url(#p568f2f3cc5)" style="fill: none; stroke: #1f2430; stroke-width: 1.8; stroke-linecap: square"/>
    </g>
    <g id="patch_7">
     <path d="M 353.862 88.04475 
 Q 377.08875 88.04475 398.638449 88.04475 
-" clip-path="url(#pb23ffd36f6)" style="fill: none; stroke: #4d4d4d; stroke-width: 1.5; stroke-linecap: round"/>
+" clip-path="url(#p568f2f3cc5)" style="fill: none; stroke: #5b6170; stroke-width: 1.5; stroke-linecap: round"/>
     <path d="M 393.838449 85.64475 
 L 398.638449 88.04475 
 L 393.838449 90.44475 
 z
-" clip-path="url(#pb23ffd36f6)" style="fill: #4d4d4d; stroke: #4d4d4d; stroke-width: 1.5; stroke-linecap: round"/>
+" clip-path="url(#p568f2f3cc5)" style="fill: #5b6170; stroke: #5b6170; stroke-width: 1.5; stroke-linecap: round"/>
    </g>
    <g id="text_1">
-    <text style="font-size: 8.6px; font-family: 'New Computer Modern'; text-anchor: middle" x="124.17525" y="58.366125" transform="rotate(-0 124.17525 58.366125)">furnace (sample burns)</text>
+    <text style="font-size: 8.6px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #f47230" x="124.17525" y="58.366125" transform="rotate(-0 124.17525 58.366125)">furnace (sample burns)</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 8.4px; font-family: 'New Computer Modern'; text-anchor: middle" x="121.5945" y="116.433" transform="rotate(-0 121.5945 116.433)">sample (C and H)</text>
+    <text style="font-size: 8.4px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #1f2430" x="121.5945" y="116.433" transform="rotate(-0 121.5945 116.433)">sample (C and H)</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 8.6px; font-family: 'New Computer Modern'; text-anchor: middle" x="31.26825" y="79.012125" transform="rotate(-0 31.26825 79.012125)">O<tspan baseline-shift="-0.25em" font-size="72%">2</tspan> in</text>
+    <text style="font-size: 8.6px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #257de0" x="31.26825" y="79.012125" transform="rotate(-0 31.26825 79.012125)">O<tspan baseline-shift="-0.25em" font-size="72%">2</tspan> in</text>
    </g>
    <g id="text_4">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'" transform="translate(232.747172 84.981762)">H<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>O</text>
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'" transform="translate(232.378031 95.78352)">trap</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(232.747172 84.981762)">H<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>O</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(232.378031 95.78352)">trap</text>
    </g>
    <g id="text_5">
-    <text style="font-size: 7.8px; font-family: 'New Computer Modern'; fill: #4d4d4d" transform="translate(217.955344 36.429563)">absorbs H<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>O</text>
-    <text style="font-size: 7.8px; font-family: 'New Computer Modern'; fill: #4d4d4d" transform="translate(215.457516 44.978484)">(weigh before</text>
-    <text style="font-size: 7.8px; font-family: 'New Computer Modern'; fill: #4d4d4d" transform="translate(223.286156 54.597469)">and after)</text>
+    <text style="font-size: 7.8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(217.955344 36.429563)">absorbs H<tspan baseline-shift="-0.25em" font-size="72%">2</tspan>O</text>
+    <text style="font-size: 7.8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(215.457516 44.978484)">(weigh before</text>
+    <text style="font-size: 7.8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(223.286156 54.597469)">and after)</text>
    </g>
    <g id="text_6">
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'" transform="translate(316.00125 84.981762)">CO<tspan baseline-shift="-0.25em" font-size="72%">2</tspan></text>
-    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'" transform="translate(314.962031 95.78352)">trap</text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(316.00125 84.981762)">CO<tspan baseline-shift="-0.25em" font-size="72%">2</tspan></text>
+    <text style="font-weight: 700; font-size: 9px; font-family: 'New Computer Modern'; fill: #1f2430" transform="translate(314.962031 95.78352)">trap</text>
    </g>
    <g id="text_7">
-    <text style="font-size: 7.8px; font-family: 'New Computer Modern'; fill: #4d4d4d" transform="translate(300.956156 36.429563)">absorbs CO<tspan baseline-shift="-0.25em" font-size="72%">2</tspan></text>
-    <text style="font-size: 7.8px; font-family: 'New Computer Modern'; fill: #4d4d4d" transform="translate(298.041516 44.978484)">(weigh before</text>
-    <text style="font-size: 7.8px; font-family: 'New Computer Modern'; fill: #4d4d4d" transform="translate(305.870156 54.597469)">and after)</text>
+    <text style="font-size: 7.8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(300.956156 36.429563)">absorbs CO<tspan baseline-shift="-0.25em" font-size="72%">2</tspan></text>
+    <text style="font-size: 7.8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(298.041516 44.978484)">(weigh before</text>
+    <text style="font-size: 7.8px; font-family: 'New Computer Modern'; fill: #5b6170" transform="translate(305.870156 54.597469)">and after)</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 8.4px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #4d4d4d" x="377.08875" y="79.012125" transform="rotate(-0 377.08875 79.012125)">out</text>
+    <text style="font-size: 8.4px; font-family: 'New Computer Modern'; text-anchor: middle; fill: #5b6170" x="377.08875" y="79.012125" transform="rotate(-0 377.08875 79.012125)">out</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pb23ffd36f6">
+  <clipPath id="p568f2f3cc5">
    <rect x="2.88" y="2.88" width="412.92" height="154.845"/>
   </clipPath>
  </defs>
